@@ -2278,12 +2278,6 @@
           if (tab === 'ros-health') {
             const frame = document.getElementById('ros-health-frame');
             if (!frame.hasAttribute('src')) {
-              frame.addEventListener('load', () => {
-                frame.contentDocument.querySelectorAll('a[href^="https://"], a[href^="http://"]').forEach((link) => {
-                  link.target = '_blank';
-                  link.rel = 'noopener noreferrer';
-                });
-              }, { once: true });
               frame.src = frame.dataset.src;
             }
           }
