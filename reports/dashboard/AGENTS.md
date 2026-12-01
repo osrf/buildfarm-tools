@@ -14,9 +14,10 @@
 ## Architecture
 - All UI, styles, and behavior live in [index.html](index.html).
 - Runtime data is provided by `window.DASHBOARD_DATA` from [dashboard_data.js](dashboard_data.js).
-- The dashboard has two main views:
+- The dashboard has three main views:
   - Regressions (`#view-regressions`)
   - Known Issues (`#view-known-issues`)
+  - ROS Health (`#view-ros-health`), embedding the locally generated `health/index.html`
 - Modal flows are handled in-place in [index.html](index.html):
   - History modal
   - Suspect commits modal
@@ -44,7 +45,7 @@
   - count labels and empty states
 
 ## Manual Validation Checklist
-- Open dashboard and confirm both tabs render.
+- Open dashboard and confirm all three tabs render, including the ROS Health frame.
 - Validate filters update table contents and counts.
 - Validate `project` URL param preselects project filter.
 - Open both modals (history and suspects) and confirm close via:
