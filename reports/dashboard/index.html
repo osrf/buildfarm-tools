@@ -690,6 +690,16 @@
       font-size: 0.78rem;
     }
 
+    .health-frame {
+      display: block;
+      width: 100%;
+      height: 78vh;
+      min-height: 600px;
+      border: 0;
+      border-radius: 10px;
+      background: #111;
+    }
+
     .group-badge {
       display: inline-flex;
       align-items: center;
@@ -947,6 +957,10 @@
           <span class="tab-icon" aria-hidden="true"></span>
           Known Issues
         </button>
+        <button class="tab-btn" data-tab="ros-health">
+          <span class="tab-icon" aria-hidden="true"></span>
+          ROS Health
+        </button>
       </div>
     </nav>
   </header>
@@ -1032,6 +1046,17 @@
           <span class="count-pill" id="issues-count">0</span>
         </div>
         <div class="table-wrap" id="issues-table"></div>
+      </section>
+    </section>
+    <section class="view" id="view-ros-health">
+      <section class="panel">
+        <div class="panel-head">
+          <h2 class="section-title">ROS Health</h2>
+          <a href="health/index.html" target="_blank" rel="noreferrer">Open full page</a>
+        </div>
+        <p class="legend">Nightly builds, package status, build queues, and GitHub activity. Stored in buildfarmer.db.</p>
+        <iframe class="health-frame" id="ros-health-frame" title="ROS Health dashboard"
+          data-src="health/index.html" loading="lazy"></iframe>
       </section>
     </section>
   </main>
@@ -2241,8 +2266,7 @@
 
     function setupTabs() {
       const tabs = document.querySelectorAll('.tab-btn');
-      const regressionView = document.getElementById('view-regressions');
-      const issuesView = document.getElementById('view-known-issues');
+      const views = document.querySelectorAll('main > .view');
 
       tabs.forEach((button) => {
         button.addEventListener('click', () => {
@@ -2250,12 +2274,18 @@
           tabs.forEach((item) => item.classList.remove('active'));
           button.classList.add('active');
 
-          if (tab === 'known-issues') {
-            regressionView.classList.remove('active');
-            issuesView.classList.add('active');
-          } else {
-            issuesView.classList.remove('active');
-            regressionView.classList.add('active');
+          views.forEach((view) => view.classList.toggle('active', view.id === 'view-' + tab));
+          if (tab === 'ros-health') {
+            const frame = document.getElementById('ros-health-frame');
+            if (!frame.hasAttribute('src')) {
+              frame.addEventListener('load', () => {
+                frame.contentDocument.querySelectorAll('a[href^="https://"], a[href^="http://"]').forEach((link) => {
+                  link.target = '_blank';
+                  link.rel = 'noopener noreferrer';
+                });
+              }, { once: true });
+              frame.src = frame.dataset.src;
+            }
           }
         });
       });
