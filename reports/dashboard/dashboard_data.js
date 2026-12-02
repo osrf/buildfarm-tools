@@ -1,22 +1,49 @@
 window.DASHBOARD_DATA = {
   "buildfarm_statistics": {
-    "consistent_failures": 40,
-    "flaky_issues": 85,
-    "known_issues": 18,
-    "reported_regressions": 31,
-    "reported_regressions_pct": 24.8,
-    "total_regressions": 125
+    "consistent_failures": 35,
+    "flaky_issues": 84,
+    "known_issues": 22,
+    "reported_regressions": 42,
+    "reported_regressions_pct": 35.3,
+    "total_regressions": 119
   },
-  "generated_at": "2026-12-01T11:19:44Z",
+  "generated_at": "2026-12-02T11:21:15Z",
   "known_issues": [
+    {
+      "assignee": "fgallegosalido",
+      "issue_id": "https://github.com/ros2/rmw_connextdds/issues/273",
+      "last_activity_date": "2026-12-01",
+      "last_seen_in_build_date": "2026-12-02",
+      "priority": 3.844,
+      "status": "INVESTIGATING",
+      "title": "ros2/rmw_connextdds#273"
+    },
+    {
+      "assignee": null,
+      "issue_id": "https://github.com/ros2/ros2cli/issues/1390",
+      "last_activity_date": "2026-12-01",
+      "last_seen_in_build_date": "2026-11-30",
+      "priority": 0.64,
+      "status": "NOT ASSIGNED",
+      "title": "ros2/ros2cli#1390"
+    },
     {
       "assignee": "j-rivero",
       "issue_id": "https://github.com/gazebo-tooling/release-tools/issues/1572",
       "last_activity_date": "2026-11-30",
-      "last_seen_in_build_date": "2026-11-30",
-      "priority": 0.649,
+      "last_seen_in_build_date": "2026-12-02",
+      "priority": 0.681,
       "status": "INVESTIGATING",
       "title": "gazebo-tooling/release-tools#1572"
+    },
+    {
+      "assignee": "j-rivero",
+      "issue_id": "https://github.com/gazebosim/gz-fuel-tools/issues/534",
+      "last_activity_date": "2026-11-30",
+      "last_seen_in_build_date": "2026-11-28",
+      "priority": 0.14,
+      "status": "INVESTIGATING",
+      "title": "gazebosim/gz-fuel-tools#534"
     },
     {
       "assignee": "oliviadorenczrti",
@@ -31,8 +58,8 @@ window.DASHBOARD_DATA = {
       "assignee": "clalancette",
       "issue_id": "https://github.com/ros2/rmw_implementation/issues/320",
       "last_activity_date": "2026-11-24",
-      "last_seen_in_build_date": "2026-11-22",
-      "priority": 0.88,
+      "last_seen_in_build_date": "2026-11-27",
+      "priority": 0.943,
       "status": "INVESTIGATING",
       "title": "ros2/rmw_implementation#320"
     },
@@ -40,8 +67,8 @@ window.DASHBOARD_DATA = {
       "assignee": "clalancette",
       "issue_id": "https://github.com/ros2/rosbag2/issues/2560",
       "last_activity_date": "2026-11-24",
-      "last_seen_in_build_date": "2026-12-01",
-      "priority": 0.27,
+      "last_seen_in_build_date": "2026-12-02",
+      "priority": 0.3,
       "status": "INVESTIGATING",
       "title": "ros2/rosbag2#2560"
     },
@@ -58,8 +85,8 @@ window.DASHBOARD_DATA = {
       "assignee": null,
       "issue_id": "https://github.com/ros2/rcl/issues/1364",
       "last_activity_date": "2026-11-19",
-      "last_seen_in_build_date": "2026-12-01",
-      "priority": 0.63,
+      "last_seen_in_build_date": "2026-12-02",
+      "priority": 0.66,
       "status": "NOT ASSIGNED",
       "title": "ros2/rcl#1364"
     },
@@ -85,7 +112,7 @@ window.DASHBOARD_DATA = {
       "assignee": null,
       "issue_id": "https://github.com/ros2/rcl/issues/1359",
       "last_activity_date": "2026-11-09",
-      "last_seen_in_build_date": "2026-11-30",
+      "last_seen_in_build_date": "2026-12-02",
       "priority": 0.3,
       "status": "NOT ASSIGNED",
       "title": "ros2/rcl#1359"
@@ -103,8 +130,8 @@ window.DASHBOARD_DATA = {
       "assignee": null,
       "issue_id": "https://github.com/ros2/rosbag2/issues/2555",
       "last_activity_date": "2026-11-09",
-      "last_seen_in_build_date": "2026-12-01",
-      "priority": 0.36,
+      "last_seen_in_build_date": "2026-12-02",
+      "priority": 0.33,
       "status": "NOT ASSIGNED",
       "title": "ros2/rosbag2#2555"
     },
@@ -112,8 +139,8 @@ window.DASHBOARD_DATA = {
       "assignee": null,
       "issue_id": "https://github.com/ros2/rmw_cyclonedds/issues/639",
       "last_activity_date": "2026-11-05",
-      "last_seen_in_build_date": "2026-12-01",
-      "priority": 0.54,
+      "last_seen_in_build_date": "2026-12-02",
+      "priority": 0.57,
       "status": "NOT ASSIGNED",
       "title": "ros2/rmw_cyclonedds#639"
     },
@@ -130,7 +157,7 @@ window.DASHBOARD_DATA = {
       "assignee": null,
       "issue_id": "https://github.com/ros2/rclpy/issues/1648",
       "last_activity_date": "2026-10-28",
-      "last_seen_in_build_date": "2026-12-01",
+      "last_seen_in_build_date": "2026-12-02",
       "priority": 0.9,
       "status": "NOT ASSIGNED",
       "title": "ros2/rclpy#1648"
@@ -139,7 +166,7 @@ window.DASHBOARD_DATA = {
       "assignee": "fgallegosalido",
       "issue_id": "https://github.com/ros2/rmw_connextdds/issues/263",
       "last_activity_date": "2026-10-21",
-      "last_seen_in_build_date": "2026-12-01",
+      "last_seen_in_build_date": "2026-12-02",
       "priority": 0.42,
       "status": "INVESTIGATING",
       "title": "ros2/rmw_connextdds#263"
@@ -148,17 +175,26 @@ window.DASHBOARD_DATA = {
       "assignee": null,
       "issue_id": "https://github.com/ros2/rclcpp/issues/3273",
       "last_activity_date": "2026-09-17",
-      "last_seen_in_build_date": "2026-11-30",
+      "last_seen_in_build_date": "2026-12-01",
       "priority": 0.75,
       "status": "NOT ASSIGNED",
       "title": "ros2/rclcpp#3273"
     },
     {
+      "assignee": null,
+      "issue_id": "https://github.com/ros2/rclpy/issues/1659",
+      "last_activity_date": "2026-05-15",
+      "last_seen_in_build_date": "2026-11-30",
+      "priority": 0.64,
+      "status": "NOT ASSIGNED",
+      "title": "ros2/rclpy#1659"
+    },
+    {
       "assignee": "fgallegosalido",
       "issue_id": "https://github.com/ros2/demos/issues/693",
       "last_activity_date": "2026-04-06",
-      "last_seen_in_build_date": "2026-12-01",
-      "priority": 1.73,
+      "last_seen_in_build_date": "2026-12-02",
+      "priority": 1.71,
       "status": "INVESTIGATING",
       "title": "ros2/demos#693"
     },
@@ -167,7 +203,7 @@ window.DASHBOARD_DATA = {
       "issue_id": "https://github.com/ros2/rmw_connextdds/issues/136",
       "last_activity_date": "2026-04-06",
       "last_seen_in_build_date": "2026-11-30",
-      "priority": 0.49,
+      "priority": 0.46,
       "status": "INVESTIGATING",
       "title": "ros2/rmw_connextdds#136"
     }
@@ -177,8 +213,8 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           }
         ],
         "consecutive_failures": 172,
@@ -188,8 +224,8 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 172,
@@ -213,44 +249,8 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
-            "os": "linux"
-          }
-        ],
-        "consecutive_failures": 171,
-        "first_seen_date": "2026-11-29",
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              }
-            ],
-            "consecutive_failures": 171,
-            "first_seen_date": "2026-11-29",
-            "job_name": "Kci__nightly-connext_ubuntu_noble_amd64",
-            "linked_issue": null,
-            "package": "ros2topic",
-            "suspect_commits": null,
-            "test_name": "ros2topic.pytest.missing_result"
-          }
-        ],
-        "job_name": "Kci__nightly-connext_ubuntu_noble_amd64",
-        "job_names": [
-          "Kci__nightly-connext_ubuntu_noble_amd64"
-        ],
-        "linked_issue": null,
-        "package": "ros2topic",
-        "suspect_commits": null,
-        "test_name": "ros2topic.pytest.missing_result"
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           }
         ],
         "consecutive_failures": 169,
@@ -260,8 +260,8 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 169,
@@ -289,8 +289,8 @@ window.DASHBOARD_DATA = {
             "os": "linux"
           }
         ],
-        "consecutive_failures": 145,
-        "first_seen_date": "2026-11-30",
+        "consecutive_failures": 146,
+        "first_seen_date": "2026-12-01",
         "group_size": 1,
         "grouped_tests": [
           {
@@ -300,8 +300,8 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 145,
-            "first_seen_date": "2026-11-30",
+            "consecutive_failures": 146,
+            "first_seen_date": "2026-12-01",
             "job_name": "Rci__benchmark_ubuntu_resolute_amd64",
             "linked_issue": "https://github.com/ros2/rclcpp/issues/3273",
             "package": "projectroot",
@@ -325,8 +325,8 @@ window.DASHBOARD_DATA = {
                 "repo": "eProsima/Fast-CDR"
               },
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/4c06c89...aebba99",
-                "first_failure_sha": "aebba99",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/4c06c89...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "4c06c89",
                 "repo": "eProsima/Fast-DDS"
               },
@@ -367,8 +367,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...798f437",
-                "first_failure_sha": "798f437",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...13fe400",
+                "first_failure_sha": "13fe400",
                 "last_success_sha": "e469bf6",
                 "repo": "ros-visualization/rqt_bag"
               },
@@ -379,8 +379,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...201f0cc",
-                "first_failure_sha": "201f0cc",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...917c177",
+                "first_failure_sha": "917c177",
                 "last_success_sha": "1e05af4",
                 "repo": "ros/pluginlib"
               },
@@ -409,8 +409,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/71a5734...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/71a5734...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "71a5734",
                 "repo": "ros2/launch"
               },
@@ -427,8 +427,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/1e0e0ce...5f252cf",
-                "first_failure_sha": "5f252cf",
+                "compare_url": "https://github.com/ros2/rcl/compare/1e0e0ce...eb69bbc",
+                "first_failure_sha": "eb69bbc",
                 "last_success_sha": "1e0e0ce",
                 "repo": "ros2/rcl"
               },
@@ -451,38 +451,38 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/0932be4...3bb9e87",
-                "first_failure_sha": "3bb9e87",
+                "compare_url": "https://github.com/ros2/rmw/compare/0932be4...1247b0f",
+                "first_failure_sha": "1247b0f",
                 "last_success_sha": "0932be4",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...2aca2ce",
+                "first_failure_sha": "2aca2ce",
                 "last_success_sha": "3d227c5",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/5fd1b9c...546bd02",
-                "first_failure_sha": "546bd02",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/5fd1b9c...5a469bc",
+                "first_failure_sha": "5a469bc",
                 "last_success_sha": "5fd1b9c",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...7e24ed8",
+                "first_failure_sha": "7e24ed8",
                 "last_success_sha": "06b0549",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...1b9653c",
+                "first_failure_sha": "1b9653c",
                 "last_success_sha": "e3fbd05",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/4ce6521...c51b302",
-                "first_failure_sha": "c51b302",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/4ce6521...5ceb831",
+                "first_failure_sha": "5ceb831",
                 "last_success_sha": "4ce6521",
                 "repo": "ros2/rmw_zenoh"
               },
@@ -505,8 +505,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/fb7429f...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/fb7429f...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "fb7429f",
                 "repo": "ros2/rosidl"
               },
@@ -570,8 +570,8 @@ window.DASHBOARD_DATA = {
             "repo": "eProsima/Fast-CDR"
           },
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/4c06c89...aebba99",
-            "first_failure_sha": "aebba99",
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/4c06c89...5fffb06",
+            "first_failure_sha": "5fffb06",
             "last_success_sha": "4c06c89",
             "repo": "eProsima/Fast-DDS"
           },
@@ -612,8 +612,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros-visualization/rqt"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...798f437",
-            "first_failure_sha": "798f437",
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...13fe400",
+            "first_failure_sha": "13fe400",
             "last_success_sha": "e469bf6",
             "repo": "ros-visualization/rqt_bag"
           },
@@ -624,8 +624,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros/class_loader"
           },
           {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...201f0cc",
-            "first_failure_sha": "201f0cc",
+            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...917c177",
+            "first_failure_sha": "917c177",
             "last_success_sha": "1e05af4",
             "repo": "ros/pluginlib"
           },
@@ -654,8 +654,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/geometry2"
           },
           {
-            "compare_url": "https://github.com/ros2/launch/compare/71a5734...759a2f6",
-            "first_failure_sha": "759a2f6",
+            "compare_url": "https://github.com/ros2/launch/compare/71a5734...879edbd",
+            "first_failure_sha": "879edbd",
             "last_success_sha": "71a5734",
             "repo": "ros2/launch"
           },
@@ -672,8 +672,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rcl/compare/1e0e0ce...5f252cf",
-            "first_failure_sha": "5f252cf",
+            "compare_url": "https://github.com/ros2/rcl/compare/1e0e0ce...eb69bbc",
+            "first_failure_sha": "eb69bbc",
             "last_success_sha": "1e0e0ce",
             "repo": "ros2/rcl"
           },
@@ -696,38 +696,38 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rcutils"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw/compare/0932be4...3bb9e87",
-            "first_failure_sha": "3bb9e87",
+            "compare_url": "https://github.com/ros2/rmw/compare/0932be4...1247b0f",
+            "first_failure_sha": "1247b0f",
             "last_success_sha": "0932be4",
             "repo": "ros2/rmw"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...2aca2ce",
+            "first_failure_sha": "2aca2ce",
             "last_success_sha": "3d227c5",
             "repo": "ros2/rmw_connextdds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/5fd1b9c...546bd02",
-            "first_failure_sha": "546bd02",
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/5fd1b9c...5a469bc",
+            "first_failure_sha": "5a469bc",
             "last_success_sha": "5fd1b9c",
             "repo": "ros2/rmw_cyclonedds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...7e24ed8",
+            "first_failure_sha": "7e24ed8",
             "last_success_sha": "06b0549",
             "repo": "ros2/rmw_fastrtps"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...1b9653c",
+            "first_failure_sha": "1b9653c",
             "last_success_sha": "e3fbd05",
             "repo": "ros2/rmw_implementation"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/4ce6521...c51b302",
-            "first_failure_sha": "c51b302",
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/4ce6521...5ceb831",
+            "first_failure_sha": "5ceb831",
             "last_success_sha": "4ce6521",
             "repo": "ros2/rmw_zenoh"
           },
@@ -750,8 +750,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rosbag2"
           },
           {
-            "compare_url": "https://github.com/ros2/rosidl/compare/fb7429f...01e75e0",
-            "first_failure_sha": "01e75e0",
+            "compare_url": "https://github.com/ros2/rosidl/compare/fb7429f...bf0a193",
+            "first_failure_sha": "bf0a193",
             "last_success_sha": "fb7429f",
             "repo": "ros2/rosidl"
           },
@@ -795,8 +795,8 @@ window.DASHBOARD_DATA = {
             "os": "linux"
           }
         ],
-        "consecutive_failures": 145,
-        "first_seen_date": "2026-11-30",
+        "consecutive_failures": 146,
+        "first_seen_date": "2026-12-01",
         "group_size": 1,
         "grouped_tests": [
           {
@@ -806,8 +806,8 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 145,
-            "first_seen_date": "2026-11-30",
+            "consecutive_failures": 146,
+            "first_seen_date": "2026-12-01",
             "job_name": "Rci__benchmark_ubuntu_resolute_amd64",
             "linked_issue": "https://github.com/ros2/rclcpp/issues/3273",
             "package": "projectroot",
@@ -831,8 +831,8 @@ window.DASHBOARD_DATA = {
                 "repo": "eProsima/Fast-CDR"
               },
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/4c06c89...aebba99",
-                "first_failure_sha": "aebba99",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/4c06c89...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "4c06c89",
                 "repo": "eProsima/Fast-DDS"
               },
@@ -873,8 +873,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...798f437",
-                "first_failure_sha": "798f437",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...13fe400",
+                "first_failure_sha": "13fe400",
                 "last_success_sha": "e469bf6",
                 "repo": "ros-visualization/rqt_bag"
               },
@@ -885,8 +885,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...201f0cc",
-                "first_failure_sha": "201f0cc",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...917c177",
+                "first_failure_sha": "917c177",
                 "last_success_sha": "1e05af4",
                 "repo": "ros/pluginlib"
               },
@@ -915,8 +915,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/71a5734...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/71a5734...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "71a5734",
                 "repo": "ros2/launch"
               },
@@ -933,8 +933,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/1e0e0ce...5f252cf",
-                "first_failure_sha": "5f252cf",
+                "compare_url": "https://github.com/ros2/rcl/compare/1e0e0ce...eb69bbc",
+                "first_failure_sha": "eb69bbc",
                 "last_success_sha": "1e0e0ce",
                 "repo": "ros2/rcl"
               },
@@ -957,38 +957,38 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/0932be4...3bb9e87",
-                "first_failure_sha": "3bb9e87",
+                "compare_url": "https://github.com/ros2/rmw/compare/0932be4...1247b0f",
+                "first_failure_sha": "1247b0f",
                 "last_success_sha": "0932be4",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...2aca2ce",
+                "first_failure_sha": "2aca2ce",
                 "last_success_sha": "3d227c5",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/5fd1b9c...546bd02",
-                "first_failure_sha": "546bd02",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/5fd1b9c...5a469bc",
+                "first_failure_sha": "5a469bc",
                 "last_success_sha": "5fd1b9c",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...7e24ed8",
+                "first_failure_sha": "7e24ed8",
                 "last_success_sha": "06b0549",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...1b9653c",
+                "first_failure_sha": "1b9653c",
                 "last_success_sha": "e3fbd05",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/4ce6521...c51b302",
-                "first_failure_sha": "c51b302",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/4ce6521...5ceb831",
+                "first_failure_sha": "5ceb831",
                 "last_success_sha": "4ce6521",
                 "repo": "ros2/rmw_zenoh"
               },
@@ -1011,8 +1011,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/fb7429f...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/fb7429f...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "fb7429f",
                 "repo": "ros2/rosidl"
               },
@@ -1076,8 +1076,8 @@ window.DASHBOARD_DATA = {
             "repo": "eProsima/Fast-CDR"
           },
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/4c06c89...aebba99",
-            "first_failure_sha": "aebba99",
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/4c06c89...5fffb06",
+            "first_failure_sha": "5fffb06",
             "last_success_sha": "4c06c89",
             "repo": "eProsima/Fast-DDS"
           },
@@ -1118,8 +1118,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros-visualization/rqt"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...798f437",
-            "first_failure_sha": "798f437",
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...13fe400",
+            "first_failure_sha": "13fe400",
             "last_success_sha": "e469bf6",
             "repo": "ros-visualization/rqt_bag"
           },
@@ -1130,8 +1130,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros/class_loader"
           },
           {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...201f0cc",
-            "first_failure_sha": "201f0cc",
+            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...917c177",
+            "first_failure_sha": "917c177",
             "last_success_sha": "1e05af4",
             "repo": "ros/pluginlib"
           },
@@ -1160,8 +1160,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/geometry2"
           },
           {
-            "compare_url": "https://github.com/ros2/launch/compare/71a5734...759a2f6",
-            "first_failure_sha": "759a2f6",
+            "compare_url": "https://github.com/ros2/launch/compare/71a5734...879edbd",
+            "first_failure_sha": "879edbd",
             "last_success_sha": "71a5734",
             "repo": "ros2/launch"
           },
@@ -1178,8 +1178,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rcl/compare/1e0e0ce...5f252cf",
-            "first_failure_sha": "5f252cf",
+            "compare_url": "https://github.com/ros2/rcl/compare/1e0e0ce...eb69bbc",
+            "first_failure_sha": "eb69bbc",
             "last_success_sha": "1e0e0ce",
             "repo": "ros2/rcl"
           },
@@ -1202,38 +1202,38 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rcutils"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw/compare/0932be4...3bb9e87",
-            "first_failure_sha": "3bb9e87",
+            "compare_url": "https://github.com/ros2/rmw/compare/0932be4...1247b0f",
+            "first_failure_sha": "1247b0f",
             "last_success_sha": "0932be4",
             "repo": "ros2/rmw"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...2aca2ce",
+            "first_failure_sha": "2aca2ce",
             "last_success_sha": "3d227c5",
             "repo": "ros2/rmw_connextdds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/5fd1b9c...546bd02",
-            "first_failure_sha": "546bd02",
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/5fd1b9c...5a469bc",
+            "first_failure_sha": "5a469bc",
             "last_success_sha": "5fd1b9c",
             "repo": "ros2/rmw_cyclonedds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...7e24ed8",
+            "first_failure_sha": "7e24ed8",
             "last_success_sha": "06b0549",
             "repo": "ros2/rmw_fastrtps"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...1b9653c",
+            "first_failure_sha": "1b9653c",
             "last_success_sha": "e3fbd05",
             "repo": "ros2/rmw_implementation"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/4ce6521...c51b302",
-            "first_failure_sha": "c51b302",
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/4ce6521...5ceb831",
+            "first_failure_sha": "5ceb831",
             "last_success_sha": "4ce6521",
             "repo": "ros2/rmw_zenoh"
           },
@@ -1256,8 +1256,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rosbag2"
           },
           {
-            "compare_url": "https://github.com/ros2/rosidl/compare/fb7429f...01e75e0",
-            "first_failure_sha": "01e75e0",
+            "compare_url": "https://github.com/ros2/rosidl/compare/fb7429f...bf0a193",
+            "first_failure_sha": "bf0a193",
             "last_success_sha": "fb7429f",
             "repo": "ros2/rosidl"
           },
@@ -1301,7 +1301,7 @@ window.DASHBOARD_DATA = {
             "os": "windows"
           }
         ],
-        "consecutive_failures": 111,
+        "consecutive_failures": 112,
         "first_seen_date": "2024-06-06",
         "group_size": 1,
         "grouped_tests": [
@@ -1312,7 +1312,7 @@ window.DASHBOARD_DATA = {
                 "os": "windows"
               }
             ],
-            "consecutive_failures": 111,
+            "consecutive_failures": 112,
             "first_seen_date": "2024-06-06",
             "job_name": "nightly_win_rep",
             "linked_issue": "https://github.com/ros2/rclpy/issues/1648",
@@ -1337,8 +1337,8 @@ window.DASHBOARD_DATA = {
             "os": "linux"
           }
         ],
-        "consecutive_failures": 93,
-        "first_seen_date": "2026-11-29",
+        "consecutive_failures": 59,
+        "first_seen_date": "2026-12-02",
         "group_size": 1,
         "grouped_tests": [
           {
@@ -1348,181 +1348,23 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 93,
-            "first_seen_date": "2026-11-29",
-            "job_name": "Kci__nightly-connext_ubuntu_noble_amd64",
-            "linked_issue": null,
-            "package": "tf2_ros",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/09c46ae...49944a0",
-                "first_failure_sha": "49944a0",
-                "last_success_sha": "09c46ae",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/gazebo-release/gz_math_vendor/compare/afed2e0...fc2b422",
-                "first_failure_sha": "fc2b422",
-                "last_success_sha": "afed2e0",
-                "repo": "gazebo-release/gz_math_vendor"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/36f764e...3a6eb85",
-                "first_failure_sha": "3a6eb85",
-                "last_success_sha": "36f764e",
-                "repo": "ros-perception/image_common"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/4a45288...4d8a7f9",
-                "first_failure_sha": "4d8a7f9",
-                "last_success_sha": "4a45288",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros2/geometry2/compare/f72bbba...55938bf",
-                "first_failure_sha": "55938bf",
-                "last_success_sha": "f72bbba",
-                "repo": "ros2/geometry2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/message_filters/compare/4879de0...ddebe50",
-                "first_failure_sha": "ddebe50",
-                "last_success_sha": "4879de0",
-                "repo": "ros2/message_filters"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/c37e99d...b08d816",
-                "first_failure_sha": "b08d816",
-                "last_success_sha": "c37e99d",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/c65ac91...8e72e8f",
-                "first_failure_sha": "8e72e8f",
-                "last_success_sha": "c65ac91",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/1895dbe...86686e2",
-                "first_failure_sha": "86686e2",
-                "last_success_sha": "1895dbe",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/ca037e7...df027c0",
-                "first_failure_sha": "df027c0",
-                "last_success_sha": "ca037e7",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c49176d...407b15f",
-                "first_failure_sha": "407b15f",
-                "last_success_sha": "c49176d",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rviz/compare/ee334f8...ce31388",
-                "first_failure_sha": "ce31388",
-                "last_success_sha": "ee334f8",
-                "repo": "ros2/rviz"
-              },
-              {
-                "compare_url": "https://github.com/ros2/yaml_cpp_vendor/compare/5d8f1a3...c51a8dd",
-                "first_failure_sha": "c51a8dd",
-                "last_success_sha": "5d8f1a3",
-                "repo": "ros2/yaml_cpp_vendor"
-              }
-            ],
-            "test_name": "tf2_ros.tf2_ros_test_message_filter.gtest.missing_result"
+            "consecutive_failures": 59,
+            "first_seen_date": "2026-12-02",
+            "job_name": "gz_gui-ci-main-resolute-amd64",
+            "linked_issue": "https://github.com/gazebo-tooling/release-tools/issues/1572",
+            "package": "UNIT_Application_TEST",
+            "suspect_commits": null,
+            "test_name": "UNIT_Application_TEST.test_ran"
           }
         ],
-        "job_name": "Kci__nightly-connext_ubuntu_noble_amd64",
+        "job_name": "gz_gui-ci-main-resolute-amd64",
         "job_names": [
-          "Kci__nightly-connext_ubuntu_noble_amd64"
+          "gz_gui-ci-main-resolute-amd64"
         ],
-        "linked_issue": null,
-        "package": "tf2_ros",
-        "suspect_commits": [
-          {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/09c46ae...49944a0",
-            "first_failure_sha": "49944a0",
-            "last_success_sha": "09c46ae",
-            "repo": "eProsima/Fast-DDS"
-          },
-          {
-            "compare_url": "https://github.com/gazebo-release/gz_math_vendor/compare/afed2e0...fc2b422",
-            "first_failure_sha": "fc2b422",
-            "last_success_sha": "afed2e0",
-            "repo": "gazebo-release/gz_math_vendor"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/36f764e...3a6eb85",
-            "first_failure_sha": "3a6eb85",
-            "last_success_sha": "36f764e",
-            "repo": "ros-perception/image_common"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/4a45288...4d8a7f9",
-            "first_failure_sha": "4d8a7f9",
-            "last_success_sha": "4a45288",
-            "repo": "ros-visualization/rqt_bag"
-          },
-          {
-            "compare_url": "https://github.com/ros2/geometry2/compare/f72bbba...55938bf",
-            "first_failure_sha": "55938bf",
-            "last_success_sha": "f72bbba",
-            "repo": "ros2/geometry2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/message_filters/compare/4879de0...ddebe50",
-            "first_failure_sha": "ddebe50",
-            "last_success_sha": "4879de0",
-            "repo": "ros2/message_filters"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/c37e99d...b08d816",
-            "first_failure_sha": "b08d816",
-            "last_success_sha": "c37e99d",
-            "repo": "ros2/rclcpp"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclpy/compare/c65ac91...8e72e8f",
-            "first_failure_sha": "8e72e8f",
-            "last_success_sha": "c65ac91",
-            "repo": "ros2/rclpy"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/1895dbe...86686e2",
-            "first_failure_sha": "86686e2",
-            "last_success_sha": "1895dbe",
-            "repo": "ros2/rmw_fastrtps"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/ca037e7...df027c0",
-            "first_failure_sha": "df027c0",
-            "last_success_sha": "ca037e7",
-            "repo": "ros2/rmw_implementation"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c49176d...407b15f",
-            "first_failure_sha": "407b15f",
-            "last_success_sha": "c49176d",
-            "repo": "ros2/rmw_zenoh"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rviz/compare/ee334f8...ce31388",
-            "first_failure_sha": "ce31388",
-            "last_success_sha": "ee334f8",
-            "repo": "ros2/rviz"
-          },
-          {
-            "compare_url": "https://github.com/ros2/yaml_cpp_vendor/compare/5d8f1a3...c51a8dd",
-            "first_failure_sha": "c51a8dd",
-            "last_success_sha": "5d8f1a3",
-            "repo": "ros2/yaml_cpp_vendor"
-          }
-        ],
-        "test_name": "tf2_ros.tf2_ros_test_message_filter.gtest.missing_result"
+        "linked_issue": "https://github.com/gazebo-tooling/release-tools/issues/1572",
+        "package": "UNIT_Application_TEST",
+        "suspect_commits": null,
+        "test_name": "UNIT_Application_TEST.test_ran"
       },
       {
         "affected_platforms": [
@@ -1531,7 +1373,7 @@ window.DASHBOARD_DATA = {
             "os": "windows"
           }
         ],
-        "consecutive_failures": 42,
+        "consecutive_failures": 43,
         "first_seen_date": "2024-06-06",
         "group_size": 1,
         "grouped_tests": [
@@ -1542,7 +1384,7 @@ window.DASHBOARD_DATA = {
                 "os": "windows"
               }
             ],
-            "consecutive_failures": 42,
+            "consecutive_failures": 43,
             "first_seen_date": "2024-06-06",
             "job_name": "nightly_win_rep",
             "linked_issue": "https://github.com/ros2/rclpy/issues/1648",
@@ -1567,8 +1409,8 @@ window.DASHBOARD_DATA = {
             "os": "windows"
           }
         ],
-        "consecutive_failures": 18,
-        "first_seen_date": "2026-12-01",
+        "consecutive_failures": 19,
+        "first_seen_date": "2026-12-02",
         "group_size": 1,
         "grouped_tests": [
           {
@@ -1578,8 +1420,8 @@ window.DASHBOARD_DATA = {
                 "os": "windows"
               }
             ],
-            "consecutive_failures": 18,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 19,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_win_rep",
             "linked_issue": "https://github.com/ros2/rmw_cyclonedds/issues/639",
             "package": "projectroot",
@@ -1603,8 +1445,8 @@ window.DASHBOARD_DATA = {
                 "repo": "eProsima/Fast-CDR"
               },
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/3b49667...aebba99",
-                "first_failure_sha": "aebba99",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/3b49667...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "3b49667",
                 "repo": "eProsima/Fast-DDS"
               },
@@ -1627,6 +1469,12 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
+                "compare_url": "https://github.com/ros-planning/navigation_msgs/compare/ba5e669...b8bdf35",
+                "first_failure_sha": "b8bdf35",
+                "last_success_sha": "ba5e669",
+                "repo": "ros-planning/navigation_msgs"
+              },
+              {
                 "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
                 "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
@@ -1645,8 +1493,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...13fe400",
-                "first_failure_sha": "13fe400",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...5effc07",
+                "first_failure_sha": "5effc07",
                 "last_success_sha": "e469bf6",
                 "repo": "ros-visualization/rqt_bag"
               },
@@ -1675,26 +1523,26 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-                "first_failure_sha": "e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...808a7d7",
+                "first_failure_sha": "808a7d7",
                 "last_success_sha": "c0a48e8",
                 "repo": "ros2/launch_ros"
               },
               {
-                "compare_url": "https://github.com/ros2/message_filters/compare/e123e17...7f0a818",
-                "first_failure_sha": "7f0a818",
+                "compare_url": "https://github.com/ros2/message_filters/compare/e123e17...3ba3fc9",
+                "first_failure_sha": "3ba3fc9",
                 "last_success_sha": "e123e17",
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...69e2ecc",
-                "first_failure_sha": "69e2ecc",
+                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...eb69bbc",
+                "first_failure_sha": "eb69bbc",
                 "last_success_sha": "24eab4e",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/917c124...697088e",
-                "first_failure_sha": "697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/917c124...979ebaf",
+                "first_failure_sha": "979ebaf",
                 "last_success_sha": "917c124",
                 "repo": "ros2/rclcpp"
               },
@@ -1747,8 +1595,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2_tracing/compare/2b880a7...9aa6a7f",
-                "first_failure_sha": "9aa6a7f",
+                "compare_url": "https://github.com/ros2/ros2_tracing/compare/2b880a7...4c84a5e",
+                "first_failure_sha": "4c84a5e",
                 "last_success_sha": "2b880a7",
                 "repo": "ros2/ros2_tracing"
               },
@@ -1759,14 +1607,14 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...8b69733",
-                "first_failure_sha": "8b69733",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...0942077",
+                "first_failure_sha": "0942077",
                 "last_success_sha": "c73ae2d",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/b58428d...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/b58428d...514557d",
+                "first_failure_sha": "514557d",
                 "last_success_sha": "b58428d",
                 "repo": "ros2/rosidl"
               },
@@ -1783,8 +1631,8 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/4018d0e...25dc3ab",
-                "first_failure_sha": "25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/4018d0e...87f7217",
+                "first_failure_sha": "87f7217",
                 "last_success_sha": "4018d0e",
                 "repo": "ros2/rviz"
               },
@@ -1848,8 +1696,8 @@ window.DASHBOARD_DATA = {
             "repo": "eProsima/Fast-CDR"
           },
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/3b49667...aebba99",
-            "first_failure_sha": "aebba99",
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/3b49667...5fffb06",
+            "first_failure_sha": "5fffb06",
             "last_success_sha": "3b49667",
             "repo": "eProsima/Fast-DDS"
           },
@@ -1872,6 +1720,12 @@ window.DASHBOARD_DATA = {
             "repo": "ros-perception/laser_geometry"
           },
           {
+            "compare_url": "https://github.com/ros-planning/navigation_msgs/compare/ba5e669...b8bdf35",
+            "first_failure_sha": "b8bdf35",
+            "last_success_sha": "ba5e669",
+            "repo": "ros-planning/navigation_msgs"
+          },
+          {
             "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
             "first_failure_sha": "b25aff3",
             "last_success_sha": "c292bd3",
@@ -1890,8 +1744,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros-visualization/rqt"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...13fe400",
-            "first_failure_sha": "13fe400",
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...5effc07",
+            "first_failure_sha": "5effc07",
             "last_success_sha": "e469bf6",
             "repo": "ros-visualization/rqt_bag"
           },
@@ -1920,26 +1774,26 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/launch"
           },
           {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-            "first_failure_sha": "e1a3c17",
+            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...808a7d7",
+            "first_failure_sha": "808a7d7",
             "last_success_sha": "c0a48e8",
             "repo": "ros2/launch_ros"
           },
           {
-            "compare_url": "https://github.com/ros2/message_filters/compare/e123e17...7f0a818",
-            "first_failure_sha": "7f0a818",
+            "compare_url": "https://github.com/ros2/message_filters/compare/e123e17...3ba3fc9",
+            "first_failure_sha": "3ba3fc9",
             "last_success_sha": "e123e17",
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...69e2ecc",
-            "first_failure_sha": "69e2ecc",
+            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...eb69bbc",
+            "first_failure_sha": "eb69bbc",
             "last_success_sha": "24eab4e",
             "repo": "ros2/rcl"
           },
           {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/917c124...697088e",
-            "first_failure_sha": "697088e",
+            "compare_url": "https://github.com/ros2/rclcpp/compare/917c124...979ebaf",
+            "first_failure_sha": "979ebaf",
             "last_success_sha": "917c124",
             "repo": "ros2/rclcpp"
           },
@@ -1992,8 +1846,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rmw_zenoh"
           },
           {
-            "compare_url": "https://github.com/ros2/ros2_tracing/compare/2b880a7...9aa6a7f",
-            "first_failure_sha": "9aa6a7f",
+            "compare_url": "https://github.com/ros2/ros2_tracing/compare/2b880a7...4c84a5e",
+            "first_failure_sha": "4c84a5e",
             "last_success_sha": "2b880a7",
             "repo": "ros2/ros2_tracing"
           },
@@ -2004,14 +1858,14 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/ros2cli"
           },
           {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...8b69733",
-            "first_failure_sha": "8b69733",
+            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...0942077",
+            "first_failure_sha": "0942077",
             "last_success_sha": "c73ae2d",
             "repo": "ros2/rosbag2"
           },
           {
-            "compare_url": "https://github.com/ros2/rosidl/compare/b58428d...01e75e0",
-            "first_failure_sha": "01e75e0",
+            "compare_url": "https://github.com/ros2/rosidl/compare/b58428d...514557d",
+            "first_failure_sha": "514557d",
             "last_success_sha": "b58428d",
             "repo": "ros2/rosidl"
           },
@@ -2028,8 +1882,8 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rosidl_runtime_py"
           },
           {
-            "compare_url": "https://github.com/ros2/rviz/compare/4018d0e...25dc3ab",
-            "first_failure_sha": "25dc3ab",
+            "compare_url": "https://github.com/ros2/rviz/compare/4018d0e...87f7217",
+            "first_failure_sha": "87f7217",
             "last_success_sha": "4018d0e",
             "repo": "ros2/rviz"
           },
@@ -2071,6 +1925,440 @@ window.DASHBOARD_DATA = {
           {
             "arch": "amd64",
             "os": "linux"
+          }
+        ],
+        "consecutive_failures": 10,
+        "first_seen_date": "2026-12-02",
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "consecutive_failures": 10,
+            "first_seen_date": "2026-12-02",
+            "job_name": "Rci__nightly-debug_ubuntu_resolute_amd64",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
+            "package": "projectroot",
+            "suspect_commits": [
+              {
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
+                "last_success_sha": "daf9116",
+                "repo": "eProsima/Fast-DDS"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
+                "first_failure_sha": "05abba5",
+                "last_success_sha": "cc7ee1f",
+                "repo": "ros-perception/image_common"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
+                "first_failure_sha": "05ced07",
+                "last_success_sha": "35584c5",
+                "repo": "ros-perception/laser_geometry"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
+                "last_success_sha": "c292bd3",
+                "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+                "first_failure_sha": "eacb5e0",
+                "last_success_sha": "bc11056",
+                "repo": "ros-visualization/rqt"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
+                "repo": "ros-visualization/rqt_bag"
+              },
+              {
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
+                "last_success_sha": "9157bdc",
+                "repo": "ros/class_loader"
+              },
+              {
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
+                "repo": "ros/pluginlib"
+              },
+              {
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
+                "first_failure_sha": "7d534f0",
+                "last_success_sha": "832de8e",
+                "repo": "ros2/common_interfaces"
+              },
+              {
+                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
+                "first_failure_sha": "092e426",
+                "last_success_sha": "57b55c5",
+                "repo": "ros2/demos"
+              },
+              {
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
+                "first_failure_sha": "dfeb02d",
+                "last_success_sha": "4c35ce9",
+                "repo": "ros2/geometry2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
+                "last_success_sha": "38756e9",
+                "repo": "ros2/launch"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
+                "first_failure_sha": "e1a3c17",
+                "last_success_sha": "55a7767",
+                "repo": "ros2/launch_ros"
+              },
+              {
+                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
+                "first_failure_sha": "7f0a818",
+                "last_success_sha": "c4ba6ec",
+                "repo": "ros2/message_filters"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
+                "repo": "ros2/rcl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
+                "first_failure_sha": "697088e",
+                "last_success_sha": "3d91c3b",
+                "repo": "ros2/rclcpp"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
+                "first_failure_sha": "cc2148f",
+                "last_success_sha": "70f8721",
+                "repo": "ros2/rclpy"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+                "first_failure_sha": "106ae9c",
+                "last_success_sha": "8b4a13d",
+                "repo": "ros2/rcutils"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
+                "repo": "ros2/rmw"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
+                "repo": "ros2/rmw_connextdds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
+                "repo": "ros2/rmw_cyclonedds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
+                "repo": "ros2/rmw_fastrtps"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
+                "repo": "ros2/rmw_implementation"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
+                "repo": "ros2/rmw_zenoh"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
+                "repo": "ros2/ros2cli"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
+                "repo": "ros2/rosbag2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
+                "last_success_sha": "09658f1",
+                "repo": "ros2/rosidl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
+                "first_failure_sha": "e883f57",
+                "last_success_sha": "807b238",
+                "repo": "ros2/rosidl_python"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+                "first_failure_sha": "e3460a0",
+                "last_success_sha": "1007b1f",
+                "repo": "ros2/rosidl_runtime_py"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
+                "first_failure_sha": "25dc3ab",
+                "last_success_sha": "dc3937f",
+                "repo": "ros2/rviz"
+              },
+              {
+                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
+                "first_failure_sha": "cd6ea5d",
+                "last_success_sha": "0bac83b",
+                "repo": "ros2/system_tests"
+              },
+              {
+                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+                "first_failure_sha": "aefd9a0",
+                "last_success_sha": "50c837e",
+                "repo": "ros2/urdf"
+              }
+            ],
+            "test_name": "projectroot.test_wait_set__rmw_connextdds"
+          }
+        ],
+        "job_name": "Rci__nightly-debug_ubuntu_resolute_amd64",
+        "job_names": [
+          "Rci__nightly-debug_ubuntu_resolute_amd64"
+        ],
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
+        "package": "projectroot",
+        "suspect_commits": [
+          {
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+            "first_failure_sha": "5fffb06",
+            "last_success_sha": "daf9116",
+            "repo": "eProsima/Fast-DDS"
+          },
+          {
+            "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
+            "first_failure_sha": "05abba5",
+            "last_success_sha": "cc7ee1f",
+            "repo": "ros-perception/image_common"
+          },
+          {
+            "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
+            "first_failure_sha": "05ced07",
+            "last_success_sha": "35584c5",
+            "repo": "ros-perception/laser_geometry"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+            "first_failure_sha": "b25aff3",
+            "last_success_sha": "c292bd3",
+            "repo": "ros-visualization/python_qt_binding"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+            "first_failure_sha": "8a7b9b6",
+            "last_success_sha": "a47bbe4",
+            "repo": "ros-visualization/qt_gui_core"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+            "first_failure_sha": "eacb5e0",
+            "last_success_sha": "bc11056",
+            "repo": "ros-visualization/rqt"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+            "first_failure_sha": "13fe400",
+            "last_success_sha": "dedc783",
+            "repo": "ros-visualization/rqt_bag"
+          },
+          {
+            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+            "first_failure_sha": "c7e19b1",
+            "last_success_sha": "9157bdc",
+            "repo": "ros/class_loader"
+          },
+          {
+            "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+            "first_failure_sha": "917c177",
+            "last_success_sha": "1435db9",
+            "repo": "ros/pluginlib"
+          },
+          {
+            "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
+            "first_failure_sha": "7d534f0",
+            "last_success_sha": "832de8e",
+            "repo": "ros2/common_interfaces"
+          },
+          {
+            "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
+            "first_failure_sha": "092e426",
+            "last_success_sha": "57b55c5",
+            "repo": "ros2/demos"
+          },
+          {
+            "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
+            "first_failure_sha": "dfeb02d",
+            "last_success_sha": "4c35ce9",
+            "repo": "ros2/geometry2"
+          },
+          {
+            "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+            "first_failure_sha": "879edbd",
+            "last_success_sha": "38756e9",
+            "repo": "ros2/launch"
+          },
+          {
+            "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
+            "first_failure_sha": "e1a3c17",
+            "last_success_sha": "55a7767",
+            "repo": "ros2/launch_ros"
+          },
+          {
+            "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
+            "first_failure_sha": "7f0a818",
+            "last_success_sha": "c4ba6ec",
+            "repo": "ros2/message_filters"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+            "first_failure_sha": "eb69bbc",
+            "last_success_sha": "60900d2",
+            "repo": "ros2/rcl"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
+            "first_failure_sha": "697088e",
+            "last_success_sha": "3d91c3b",
+            "repo": "ros2/rclcpp"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
+            "first_failure_sha": "cc2148f",
+            "last_success_sha": "70f8721",
+            "repo": "ros2/rclpy"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+            "first_failure_sha": "106ae9c",
+            "last_success_sha": "8b4a13d",
+            "repo": "ros2/rcutils"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+            "first_failure_sha": "1247b0f",
+            "last_success_sha": "3bb9e87",
+            "repo": "ros2/rmw"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+            "first_failure_sha": "2aca2ce",
+            "last_success_sha": "099ec51",
+            "repo": "ros2/rmw_connextdds"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+            "first_failure_sha": "5a469bc",
+            "last_success_sha": "e6dcc85",
+            "repo": "ros2/rmw_cyclonedds"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+            "first_failure_sha": "7e24ed8",
+            "last_success_sha": "dfb9dfb",
+            "repo": "ros2/rmw_fastrtps"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+            "first_failure_sha": "1b9653c",
+            "last_success_sha": "773b517",
+            "repo": "ros2/rmw_implementation"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+            "first_failure_sha": "5ceb831",
+            "last_success_sha": "c51b302",
+            "repo": "ros2/rmw_zenoh"
+          },
+          {
+            "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+            "first_failure_sha": "2b11ee9",
+            "last_success_sha": "3fe3eee",
+            "repo": "ros2/ros2cli"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+            "first_failure_sha": "8b69733",
+            "last_success_sha": "0b73274",
+            "repo": "ros2/rosbag2"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+            "first_failure_sha": "bf0a193",
+            "last_success_sha": "09658f1",
+            "repo": "ros2/rosidl"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
+            "first_failure_sha": "e883f57",
+            "last_success_sha": "807b238",
+            "repo": "ros2/rosidl_python"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+            "first_failure_sha": "e3460a0",
+            "last_success_sha": "1007b1f",
+            "repo": "ros2/rosidl_runtime_py"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
+            "first_failure_sha": "25dc3ab",
+            "last_success_sha": "dc3937f",
+            "repo": "ros2/rviz"
+          },
+          {
+            "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
+            "first_failure_sha": "cd6ea5d",
+            "last_success_sha": "0bac83b",
+            "repo": "ros2/system_tests"
+          },
+          {
+            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+            "first_failure_sha": "aefd9a0",
+            "last_success_sha": "50c837e",
+            "repo": "ros2/urdf"
+          }
+        ],
+        "test_name": "projectroot.test_wait_set__rmw_connextdds"
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
           },
           {
             "arch": "aarch64",
@@ -2081,8 +2369,8 @@ window.DASHBOARD_DATA = {
             "os": "windows"
           }
         ],
-        "consecutive_failures": 8,
-        "first_seen_date": "2026-12-01",
+        "consecutive_failures": 9,
+        "first_seen_date": "2026-12-02",
         "group_size": 9,
         "grouped_tests": [
           {
@@ -2092,22 +2380,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -2117,10 +2405,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -2129,33 +2423,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -2165,21 +2453,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -2189,21 +2477,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -2213,56 +2501,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -2279,9 +2567,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -2306,22 +2594,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux-aarch64_debug",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -2331,10 +2619,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -2343,33 +2637,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -2379,21 +2667,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -2403,21 +2691,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -2427,56 +2715,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -2493,9 +2781,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -2520,22 +2808,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux-aarch64_release",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -2545,10 +2833,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -2557,33 +2851,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -2593,21 +2881,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -2617,21 +2905,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -2641,56 +2929,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -2707,9 +2995,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -2734,22 +3022,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux-aarch64_repeated",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -2759,10 +3047,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -2771,33 +3065,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -2807,21 +3095,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -2831,21 +3119,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -2855,56 +3143,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -2921,9 +3209,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -2948,22 +3236,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux_debug",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -2973,10 +3261,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -2985,33 +3279,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -3021,21 +3309,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -3045,21 +3333,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -3069,56 +3357,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -3135,9 +3423,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -3162,22 +3450,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux_release",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -3187,10 +3475,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -3199,33 +3493,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -3235,21 +3523,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -3259,21 +3547,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -3283,56 +3571,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -3349,9 +3637,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -3376,22 +3664,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux_repeated",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -3401,10 +3689,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -3413,33 +3707,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -3449,21 +3737,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -3473,21 +3761,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -3497,56 +3785,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -3563,9 +3851,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -3590,22 +3878,22 @@ window.DASHBOARD_DATA = {
                 "os": "windows"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_win_rel",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -3615,10 +3903,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -3627,33 +3921,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -3663,21 +3951,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -3687,21 +3975,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -3711,56 +3999,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -3777,9 +4065,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -3804,22 +4092,22 @@ window.DASHBOARD_DATA = {
                 "os": "windows"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_win_rep",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -3829,10 +4117,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -3841,33 +4135,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -3877,21 +4165,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -3901,21 +4189,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -3925,56 +4213,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -3991,9 +4279,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -4024,19 +4312,19 @@ window.DASHBOARD_DATA = {
           "nightly_win_rel",
           "nightly_win_rep"
         ],
-        "linked_issue": null,
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
         "package": "projectroot",
         "suspect_commits": [
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+            "first_failure_sha": "5fffb06",
             "last_success_sha": "daf9116",
             "repo": "eProsima/Fast-DDS"
           },
           {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+            "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
             "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
+            "last_success_sha": "cc7ee1f",
             "repo": "ros-perception/image_common"
           },
           {
@@ -4046,10 +4334,16 @@ window.DASHBOARD_DATA = {
             "repo": "ros-perception/laser_geometry"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
+            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+            "first_failure_sha": "b25aff3",
             "last_success_sha": "c292bd3",
             "repo": "ros-visualization/python_qt_binding"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+            "first_failure_sha": "8a7b9b6",
+            "last_success_sha": "a47bbe4",
+            "repo": "ros-visualization/qt_gui_core"
           },
           {
             "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -4058,33 +4352,27 @@ window.DASHBOARD_DATA = {
             "repo": "ros-visualization/rqt"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+            "first_failure_sha": "13fe400",
+            "last_success_sha": "dedc783",
             "repo": "ros-visualization/rqt_bag"
           },
           {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
+            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+            "first_failure_sha": "c7e19b1",
             "last_success_sha": "9157bdc",
             "repo": "ros/class_loader"
           },
           {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
+            "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+            "first_failure_sha": "917c177",
+            "last_success_sha": "1435db9",
             "repo": "ros/pluginlib"
           },
           {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+            "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
             "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
+            "last_success_sha": "832de8e",
             "repo": "ros2/common_interfaces"
           },
           {
@@ -4094,21 +4382,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/demos"
           },
           {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+            "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
             "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
+            "last_success_sha": "4c35ce9",
             "repo": "ros2/geometry2"
           },
           {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
+            "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+            "first_failure_sha": "879edbd",
             "last_success_sha": "38756e9",
             "repo": "ros2/launch"
           },
           {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+            "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
             "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
+            "last_success_sha": "55a7767",
             "repo": "ros2/launch_ros"
           },
           {
@@ -4118,21 +4406,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
+            "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+            "first_failure_sha": "eb69bbc",
+            "last_success_sha": "60900d2",
             "repo": "ros2/rcl"
           },
           {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+            "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
             "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
+            "last_success_sha": "3d91c3b",
             "repo": "ros2/rclcpp"
           },
           {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+            "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
             "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
+            "last_success_sha": "70f8721",
             "repo": "ros2/rclpy"
           },
           {
@@ -4142,56 +4430,56 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rcutils"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
+            "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+            "first_failure_sha": "1247b0f",
+            "last_success_sha": "3bb9e87",
             "repo": "ros2/rmw"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+            "first_failure_sha": "2aca2ce",
+            "last_success_sha": "099ec51",
             "repo": "ros2/rmw_connextdds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+            "first_failure_sha": "5a469bc",
+            "last_success_sha": "e6dcc85",
             "repo": "ros2/rmw_cyclonedds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+            "first_failure_sha": "7e24ed8",
+            "last_success_sha": "dfb9dfb",
             "repo": "ros2/rmw_fastrtps"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+            "first_failure_sha": "1b9653c",
+            "last_success_sha": "773b517",
             "repo": "ros2/rmw_implementation"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+            "first_failure_sha": "5ceb831",
+            "last_success_sha": "c51b302",
             "repo": "ros2/rmw_zenoh"
           },
           {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
+            "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+            "first_failure_sha": "2b11ee9",
+            "last_success_sha": "3fe3eee",
             "repo": "ros2/ros2cli"
           },
           {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
+            "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+            "first_failure_sha": "8b69733",
+            "last_success_sha": "0b73274",
             "repo": "ros2/rosbag2"
           },
           {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
+            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+            "first_failure_sha": "bf0a193",
             "last_success_sha": "09658f1",
             "repo": "ros2/rosidl"
           },
@@ -4208,9 +4496,9 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rosidl_runtime_py"
           },
           {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+            "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
             "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
+            "last_success_sha": "dc3937f",
             "repo": "ros2/rviz"
           },
           {
@@ -4235,8 +4523,8 @@ window.DASHBOARD_DATA = {
             "os": "linux"
           }
         ],
-        "consecutive_failures": 8,
-        "first_seen_date": "2026-12-01",
+        "consecutive_failures": 9,
+        "first_seen_date": "2026-12-02",
         "group_size": 1,
         "grouped_tests": [
           {
@@ -4246,22 +4534,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -4271,10 +4559,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -4283,33 +4577,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -4319,21 +4607,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -4343,21 +4631,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -4367,56 +4655,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -4433,9 +4721,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -4458,19 +4746,19 @@ window.DASHBOARD_DATA = {
         "job_names": [
           "Rci__nightly-connext_ubuntu_resolute_amd64"
         ],
-        "linked_issue": null,
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
         "package": "test_rmw_implementation",
         "suspect_commits": [
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+            "first_failure_sha": "5fffb06",
             "last_success_sha": "daf9116",
             "repo": "eProsima/Fast-DDS"
           },
           {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+            "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
             "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
+            "last_success_sha": "cc7ee1f",
             "repo": "ros-perception/image_common"
           },
           {
@@ -4480,10 +4768,16 @@ window.DASHBOARD_DATA = {
             "repo": "ros-perception/laser_geometry"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
+            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+            "first_failure_sha": "b25aff3",
             "last_success_sha": "c292bd3",
             "repo": "ros-visualization/python_qt_binding"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+            "first_failure_sha": "8a7b9b6",
+            "last_success_sha": "a47bbe4",
+            "repo": "ros-visualization/qt_gui_core"
           },
           {
             "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -4492,33 +4786,27 @@ window.DASHBOARD_DATA = {
             "repo": "ros-visualization/rqt"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+            "first_failure_sha": "13fe400",
+            "last_success_sha": "dedc783",
             "repo": "ros-visualization/rqt_bag"
           },
           {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
+            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+            "first_failure_sha": "c7e19b1",
             "last_success_sha": "9157bdc",
             "repo": "ros/class_loader"
           },
           {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
+            "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+            "first_failure_sha": "917c177",
+            "last_success_sha": "1435db9",
             "repo": "ros/pluginlib"
           },
           {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+            "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
             "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
+            "last_success_sha": "832de8e",
             "repo": "ros2/common_interfaces"
           },
           {
@@ -4528,21 +4816,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/demos"
           },
           {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+            "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
             "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
+            "last_success_sha": "4c35ce9",
             "repo": "ros2/geometry2"
           },
           {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
+            "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+            "first_failure_sha": "879edbd",
             "last_success_sha": "38756e9",
             "repo": "ros2/launch"
           },
           {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+            "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
             "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
+            "last_success_sha": "55a7767",
             "repo": "ros2/launch_ros"
           },
           {
@@ -4552,21 +4840,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
+            "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+            "first_failure_sha": "eb69bbc",
+            "last_success_sha": "60900d2",
             "repo": "ros2/rcl"
           },
           {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+            "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
             "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
+            "last_success_sha": "3d91c3b",
             "repo": "ros2/rclcpp"
           },
           {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+            "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
             "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
+            "last_success_sha": "70f8721",
             "repo": "ros2/rclpy"
           },
           {
@@ -4576,56 +4864,56 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rcutils"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
+            "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+            "first_failure_sha": "1247b0f",
+            "last_success_sha": "3bb9e87",
             "repo": "ros2/rmw"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+            "first_failure_sha": "2aca2ce",
+            "last_success_sha": "099ec51",
             "repo": "ros2/rmw_connextdds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+            "first_failure_sha": "5a469bc",
+            "last_success_sha": "e6dcc85",
             "repo": "ros2/rmw_cyclonedds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+            "first_failure_sha": "7e24ed8",
+            "last_success_sha": "dfb9dfb",
             "repo": "ros2/rmw_fastrtps"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+            "first_failure_sha": "1b9653c",
+            "last_success_sha": "773b517",
             "repo": "ros2/rmw_implementation"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+            "first_failure_sha": "5ceb831",
+            "last_success_sha": "c51b302",
             "repo": "ros2/rmw_zenoh"
           },
           {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
+            "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+            "first_failure_sha": "2b11ee9",
+            "last_success_sha": "3fe3eee",
             "repo": "ros2/ros2cli"
           },
           {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
+            "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+            "first_failure_sha": "8b69733",
+            "last_success_sha": "0b73274",
             "repo": "ros2/rosbag2"
           },
           {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
+            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+            "first_failure_sha": "bf0a193",
             "last_success_sha": "09658f1",
             "repo": "ros2/rosidl"
           },
@@ -4642,9 +4930,9 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rosidl_runtime_py"
           },
           {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+            "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
             "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
+            "last_success_sha": "dc3937f",
             "repo": "ros2/rviz"
           },
           {
@@ -4669,8 +4957,8 @@ window.DASHBOARD_DATA = {
             "os": "linux"
           }
         ],
-        "consecutive_failures": 8,
-        "first_seen_date": "2026-12-01",
+        "consecutive_failures": 9,
+        "first_seen_date": "2026-12-02",
         "group_size": 1,
         "grouped_tests": [
           {
@@ -4680,22 +4968,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "consecutive_failures": 8,
-            "first_seen_date": "2026-12-01",
+            "consecutive_failures": 9,
+            "first_seen_date": "2026-12-02",
             "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -4705,10 +4993,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -4717,33 +5011,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -4753,21 +5041,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -4777,21 +5065,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -4801,56 +5089,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -4867,9 +5155,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -4892,19 +5180,19 @@ window.DASHBOARD_DATA = {
         "job_names": [
           "Rci__nightly-connext_ubuntu_resolute_amd64"
         ],
-        "linked_issue": null,
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
         "package": "test_rmw_implementation",
         "suspect_commits": [
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+            "first_failure_sha": "5fffb06",
             "last_success_sha": "daf9116",
             "repo": "eProsima/Fast-DDS"
           },
           {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+            "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
             "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
+            "last_success_sha": "cc7ee1f",
             "repo": "ros-perception/image_common"
           },
           {
@@ -4914,10 +5202,16 @@ window.DASHBOARD_DATA = {
             "repo": "ros-perception/laser_geometry"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
+            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+            "first_failure_sha": "b25aff3",
             "last_success_sha": "c292bd3",
             "repo": "ros-visualization/python_qt_binding"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+            "first_failure_sha": "8a7b9b6",
+            "last_success_sha": "a47bbe4",
+            "repo": "ros-visualization/qt_gui_core"
           },
           {
             "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -4926,33 +5220,27 @@ window.DASHBOARD_DATA = {
             "repo": "ros-visualization/rqt"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+            "first_failure_sha": "13fe400",
+            "last_success_sha": "dedc783",
             "repo": "ros-visualization/rqt_bag"
           },
           {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
+            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+            "first_failure_sha": "c7e19b1",
             "last_success_sha": "9157bdc",
             "repo": "ros/class_loader"
           },
           {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
+            "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+            "first_failure_sha": "917c177",
+            "last_success_sha": "1435db9",
             "repo": "ros/pluginlib"
           },
           {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+            "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
             "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
+            "last_success_sha": "832de8e",
             "repo": "ros2/common_interfaces"
           },
           {
@@ -4962,21 +5250,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/demos"
           },
           {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+            "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
             "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
+            "last_success_sha": "4c35ce9",
             "repo": "ros2/geometry2"
           },
           {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
+            "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+            "first_failure_sha": "879edbd",
             "last_success_sha": "38756e9",
             "repo": "ros2/launch"
           },
           {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+            "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
             "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
+            "last_success_sha": "55a7767",
             "repo": "ros2/launch_ros"
           },
           {
@@ -4986,21 +5274,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
+            "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+            "first_failure_sha": "eb69bbc",
+            "last_success_sha": "60900d2",
             "repo": "ros2/rcl"
           },
           {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+            "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
             "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
+            "last_success_sha": "3d91c3b",
             "repo": "ros2/rclcpp"
           },
           {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+            "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
             "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
+            "last_success_sha": "70f8721",
             "repo": "ros2/rclpy"
           },
           {
@@ -5010,56 +5298,56 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rcutils"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
+            "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+            "first_failure_sha": "1247b0f",
+            "last_success_sha": "3bb9e87",
             "repo": "ros2/rmw"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+            "first_failure_sha": "2aca2ce",
+            "last_success_sha": "099ec51",
             "repo": "ros2/rmw_connextdds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+            "first_failure_sha": "5a469bc",
+            "last_success_sha": "e6dcc85",
             "repo": "ros2/rmw_cyclonedds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+            "first_failure_sha": "7e24ed8",
+            "last_success_sha": "dfb9dfb",
             "repo": "ros2/rmw_fastrtps"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+            "first_failure_sha": "1b9653c",
+            "last_success_sha": "773b517",
             "repo": "ros2/rmw_implementation"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+            "first_failure_sha": "5ceb831",
+            "last_success_sha": "c51b302",
             "repo": "ros2/rmw_zenoh"
           },
           {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
+            "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+            "first_failure_sha": "2b11ee9",
+            "last_success_sha": "3fe3eee",
             "repo": "ros2/ros2cli"
           },
           {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
+            "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+            "first_failure_sha": "8b69733",
+            "last_success_sha": "0b73274",
             "repo": "ros2/rosbag2"
           },
           {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
+            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+            "first_failure_sha": "bf0a193",
             "last_success_sha": "09658f1",
             "repo": "ros2/rosidl"
           },
@@ -5076,9 +5364,9 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rosidl_runtime_py"
           },
           {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+            "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
             "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
+            "last_success_sha": "dc3937f",
             "repo": "ros2/rviz"
           },
           {
@@ -5104,7 +5392,7 @@ window.DASHBOARD_DATA = {
           }
         ],
         "consecutive_failures": 7,
-        "first_seen_date": "2026-11-30",
+        "first_seen_date": "2026-12-01",
         "group_size": 1,
         "grouped_tests": [
           {
@@ -5115,455 +5403,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 7,
-            "first_seen_date": "2026-11-30",
-            "job_name": "Rci__nightly-debug_ubuntu_resolute_amd64",
-            "linked_issue": null,
-            "package": "projectroot",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
-                "last_success_sha": "daf9116",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-                "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
-                "repo": "ros-perception/image_common"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-                "first_failure_sha": "05ced07",
-                "last_success_sha": "35584c5",
-                "repo": "ros-perception/laser_geometry"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
-                "last_success_sha": "c292bd3",
-                "repo": "ros-visualization/python_qt_binding"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-                "first_failure_sha": "eacb5e0",
-                "last_success_sha": "bc11056",
-                "repo": "ros-visualization/rqt"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
-                "last_success_sha": "9157bdc",
-                "repo": "ros/class_loader"
-              },
-              {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
-                "repo": "ros/pluginlib"
-              },
-              {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-                "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
-                "repo": "ros2/common_interfaces"
-              },
-              {
-                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-                "first_failure_sha": "092e426",
-                "last_success_sha": "57b55c5",
-                "repo": "ros2/demos"
-              },
-              {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-                "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
-                "repo": "ros2/geometry2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
-                "last_success_sha": "38756e9",
-                "repo": "ros2/launch"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-                "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
-                "repo": "ros2/launch_ros"
-              },
-              {
-                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-                "first_failure_sha": "7f0a818",
-                "last_success_sha": "c4ba6ec",
-                "repo": "ros2/message_filters"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
-                "repo": "ros2/rcl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-                "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-                "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-                "first_failure_sha": "106ae9c",
-                "last_success_sha": "8b4a13d",
-                "repo": "ros2/rcutils"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
-                "repo": "ros2/rmw"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
-                "repo": "ros2/rmw_connextdds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
-                "repo": "ros2/rmw_cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
-                "repo": "ros2/ros2cli"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
-                "repo": "ros2/rosbag2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
-                "last_success_sha": "09658f1",
-                "repo": "ros2/rosidl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-                "first_failure_sha": "e883f57",
-                "last_success_sha": "807b238",
-                "repo": "ros2/rosidl_python"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-                "first_failure_sha": "e3460a0",
-                "last_success_sha": "1007b1f",
-                "repo": "ros2/rosidl_runtime_py"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-                "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
-                "repo": "ros2/rviz"
-              },
-              {
-                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-                "first_failure_sha": "cd6ea5d",
-                "last_success_sha": "0bac83b",
-                "repo": "ros2/system_tests"
-              },
-              {
-                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-                "first_failure_sha": "aefd9a0",
-                "last_success_sha": "50c837e",
-                "repo": "ros2/urdf"
-              }
-            ],
-            "test_name": "projectroot.test_wait_set__rmw_connextdds"
-          }
-        ],
-        "job_name": "Rci__nightly-debug_ubuntu_resolute_amd64",
-        "job_names": [
-          "Rci__nightly-debug_ubuntu_resolute_amd64"
-        ],
-        "linked_issue": null,
-        "package": "projectroot",
-        "suspect_commits": [
-          {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
-            "last_success_sha": "daf9116",
-            "repo": "eProsima/Fast-DDS"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-            "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
-            "repo": "ros-perception/image_common"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-            "first_failure_sha": "05ced07",
-            "last_success_sha": "35584c5",
-            "repo": "ros-perception/laser_geometry"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
-            "last_success_sha": "c292bd3",
-            "repo": "ros-visualization/python_qt_binding"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-            "first_failure_sha": "eacb5e0",
-            "last_success_sha": "bc11056",
-            "repo": "ros-visualization/rqt"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
-            "repo": "ros-visualization/rqt_bag"
-          },
-          {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
-            "last_success_sha": "9157bdc",
-            "repo": "ros/class_loader"
-          },
-          {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
-            "repo": "ros/pluginlib"
-          },
-          {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-            "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
-            "repo": "ros2/common_interfaces"
-          },
-          {
-            "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-            "first_failure_sha": "092e426",
-            "last_success_sha": "57b55c5",
-            "repo": "ros2/demos"
-          },
-          {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-            "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
-            "repo": "ros2/geometry2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
-            "last_success_sha": "38756e9",
-            "repo": "ros2/launch"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-            "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
-            "repo": "ros2/launch_ros"
-          },
-          {
-            "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-            "first_failure_sha": "7f0a818",
-            "last_success_sha": "c4ba6ec",
-            "repo": "ros2/message_filters"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
-            "repo": "ros2/rcl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-            "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
-            "repo": "ros2/rclcpp"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-            "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
-            "repo": "ros2/rclpy"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-            "first_failure_sha": "106ae9c",
-            "last_success_sha": "8b4a13d",
-            "repo": "ros2/rcutils"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
-            "repo": "ros2/rmw"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
-            "repo": "ros2/rmw_connextdds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
-            "repo": "ros2/rmw_cyclonedds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
-            "repo": "ros2/rmw_fastrtps"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
-            "repo": "ros2/rmw_implementation"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
-            "repo": "ros2/rmw_zenoh"
-          },
-          {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
-            "repo": "ros2/ros2cli"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
-            "repo": "ros2/rosbag2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
-            "last_success_sha": "09658f1",
-            "repo": "ros2/rosidl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-            "first_failure_sha": "e883f57",
-            "last_success_sha": "807b238",
-            "repo": "ros2/rosidl_python"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-            "first_failure_sha": "e3460a0",
-            "last_success_sha": "1007b1f",
-            "repo": "ros2/rosidl_runtime_py"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-            "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
-            "repo": "ros2/rviz"
-          },
-          {
-            "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-            "first_failure_sha": "cd6ea5d",
-            "last_success_sha": "0bac83b",
-            "repo": "ros2/system_tests"
-          },
-          {
-            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-            "first_failure_sha": "aefd9a0",
-            "last_success_sha": "50c837e",
-            "repo": "ros2/urdf"
-          }
-        ],
-        "test_name": "projectroot.test_wait_set__rmw_connextdds"
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "linux"
-          }
-        ],
-        "consecutive_failures": 6,
-        "first_seen_date": "2026-11-30",
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              }
-            ],
-            "consecutive_failures": 6,
-            "first_seen_date": "2026-11-30",
+            "first_seen_date": "2026-12-01",
             "job_name": "Rci__nightly-release_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "projectroot",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -5573,10 +5427,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -5585,33 +5445,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -5621,21 +5475,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -5645,21 +5499,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -5669,56 +5523,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -5735,9 +5589,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -5760,19 +5614,19 @@ window.DASHBOARD_DATA = {
         "job_names": [
           "Rci__nightly-release_ubuntu_resolute_amd64"
         ],
-        "linked_issue": null,
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
         "package": "projectroot",
         "suspect_commits": [
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+            "first_failure_sha": "5fffb06",
             "last_success_sha": "daf9116",
             "repo": "eProsima/Fast-DDS"
           },
           {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+            "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
             "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
+            "last_success_sha": "cc7ee1f",
             "repo": "ros-perception/image_common"
           },
           {
@@ -5782,10 +5636,16 @@ window.DASHBOARD_DATA = {
             "repo": "ros-perception/laser_geometry"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
+            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+            "first_failure_sha": "b25aff3",
             "last_success_sha": "c292bd3",
             "repo": "ros-visualization/python_qt_binding"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+            "first_failure_sha": "8a7b9b6",
+            "last_success_sha": "a47bbe4",
+            "repo": "ros-visualization/qt_gui_core"
           },
           {
             "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -5794,33 +5654,27 @@ window.DASHBOARD_DATA = {
             "repo": "ros-visualization/rqt"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+            "first_failure_sha": "13fe400",
+            "last_success_sha": "dedc783",
             "repo": "ros-visualization/rqt_bag"
           },
           {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
+            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+            "first_failure_sha": "c7e19b1",
             "last_success_sha": "9157bdc",
             "repo": "ros/class_loader"
           },
           {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
+            "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+            "first_failure_sha": "917c177",
+            "last_success_sha": "1435db9",
             "repo": "ros/pluginlib"
           },
           {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+            "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
             "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
+            "last_success_sha": "832de8e",
             "repo": "ros2/common_interfaces"
           },
           {
@@ -5830,21 +5684,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/demos"
           },
           {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+            "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
             "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
+            "last_success_sha": "4c35ce9",
             "repo": "ros2/geometry2"
           },
           {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
+            "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+            "first_failure_sha": "879edbd",
             "last_success_sha": "38756e9",
             "repo": "ros2/launch"
           },
           {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+            "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
             "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
+            "last_success_sha": "55a7767",
             "repo": "ros2/launch_ros"
           },
           {
@@ -5854,21 +5708,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
+            "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+            "first_failure_sha": "eb69bbc",
+            "last_success_sha": "60900d2",
             "repo": "ros2/rcl"
           },
           {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+            "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
             "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
+            "last_success_sha": "3d91c3b",
             "repo": "ros2/rclcpp"
           },
           {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+            "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
             "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
+            "last_success_sha": "70f8721",
             "repo": "ros2/rclpy"
           },
           {
@@ -5878,56 +5732,56 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rcutils"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
+            "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+            "first_failure_sha": "1247b0f",
+            "last_success_sha": "3bb9e87",
             "repo": "ros2/rmw"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+            "first_failure_sha": "2aca2ce",
+            "last_success_sha": "099ec51",
             "repo": "ros2/rmw_connextdds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+            "first_failure_sha": "5a469bc",
+            "last_success_sha": "e6dcc85",
             "repo": "ros2/rmw_cyclonedds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+            "first_failure_sha": "7e24ed8",
+            "last_success_sha": "dfb9dfb",
             "repo": "ros2/rmw_fastrtps"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+            "first_failure_sha": "1b9653c",
+            "last_success_sha": "773b517",
             "repo": "ros2/rmw_implementation"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+            "first_failure_sha": "5ceb831",
+            "last_success_sha": "c51b302",
             "repo": "ros2/rmw_zenoh"
           },
           {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
+            "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+            "first_failure_sha": "2b11ee9",
+            "last_success_sha": "3fe3eee",
             "repo": "ros2/ros2cli"
           },
           {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
+            "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+            "first_failure_sha": "8b69733",
+            "last_success_sha": "0b73274",
             "repo": "ros2/rosbag2"
           },
           {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
+            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+            "first_failure_sha": "bf0a193",
             "last_success_sha": "09658f1",
             "repo": "ros2/rosidl"
           },
@@ -5944,9 +5798,9 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rosidl_runtime_py"
           },
           {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+            "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
             "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
+            "last_success_sha": "dc3937f",
             "repo": "ros2/rviz"
           },
           {
@@ -5968,37 +5822,339 @@ window.DASHBOARD_DATA = {
         "affected_platforms": [
           {
             "arch": "amd64",
-            "os": "linux"
+            "os": "windows"
           }
         ],
         "consecutive_failures": 5,
-        "first_seen_date": "2026-11-30",
+        "first_seen_date": "2026-12-02",
         "group_size": 1,
         "grouped_tests": [
           {
             "affected_platforms": [
               {
                 "arch": "amd64",
-                "os": "linux"
+                "os": "windows"
               }
             ],
             "consecutive_failures": 5,
-            "first_seen_date": "2026-11-30",
-            "job_name": "Lci__nightly-connext_ubuntu_resolute_amd64",
-            "linked_issue": null,
-            "package": "projectroot",
-            "suspect_commits": null,
-            "test_name": "projectroot.test_executor"
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_win_rep",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/263",
+            "package": "demo_nodes_cpp",
+            "suspect_commits": [
+              {
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/8e73277...5fffb06",
+                "first_failure_sha": "5fffb06",
+                "last_success_sha": "8e73277",
+                "repo": "eProsima/Fast-DDS"
+              },
+              {
+                "compare_url": "https://github.com/ros-planning/navigation_msgs/compare/ba5e669...b8bdf35",
+                "first_failure_sha": "b8bdf35",
+                "last_success_sha": "ba5e669",
+                "repo": "ros-planning/navigation_msgs"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/a904652...b25aff3",
+                "first_failure_sha": "b25aff3",
+                "last_success_sha": "a904652",
+                "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/798f437...5effc07",
+                "first_failure_sha": "5effc07",
+                "last_success_sha": "798f437",
+                "repo": "ros-visualization/rqt_bag"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch/compare/759a2f6...879edbd",
+                "first_failure_sha": "879edbd",
+                "last_success_sha": "759a2f6",
+                "repo": "ros2/launch"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch_ros/compare/e1a3c17...808a7d7",
+                "first_failure_sha": "808a7d7",
+                "last_success_sha": "e1a3c17",
+                "repo": "ros2/launch_ros"
+              },
+              {
+                "compare_url": "https://github.com/ros2/message_filters/compare/7f0a818...3ba3fc9",
+                "first_failure_sha": "3ba3fc9",
+                "last_success_sha": "7f0a818",
+                "repo": "ros2/message_filters"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
+                "repo": "ros2/rcl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3dbfe9d...979ebaf",
+                "first_failure_sha": "979ebaf",
+                "last_success_sha": "3dbfe9d",
+                "repo": "ros2/rclcpp"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclpy/compare/a320739...cc2148f",
+                "first_failure_sha": "cc2148f",
+                "last_success_sha": "a320739",
+                "repo": "ros2/rclpy"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
+                "repo": "ros2/rmw"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/ddf5472...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "ddf5472",
+                "repo": "ros2/rmw_connextdds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/546bd02...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "546bd02",
+                "repo": "ros2/rmw_cyclonedds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
+                "repo": "ros2/rmw_fastrtps"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/c2d6b68...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "c2d6b68",
+                "repo": "ros2/rmw_implementation"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
+                "repo": "ros2/rmw_zenoh"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2_tracing/compare/9aa6a7f...4c84a5e",
+                "first_failure_sha": "4c84a5e",
+                "last_success_sha": "9aa6a7f",
+                "repo": "ros2/ros2_tracing"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2cli/compare/08c3691...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "08c3691",
+                "repo": "ros2/ros2cli"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosbag2/compare/6af370a...0942077",
+                "first_failure_sha": "0942077",
+                "last_success_sha": "6af370a",
+                "repo": "ros2/rosbag2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl/compare/01e75e0...514557d",
+                "first_failure_sha": "514557d",
+                "last_success_sha": "01e75e0",
+                "repo": "ros2/rosidl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rviz/compare/25dc3ab...87f7217",
+                "first_failure_sha": "87f7217",
+                "last_success_sha": "25dc3ab",
+                "repo": "ros2/rviz"
+              },
+              {
+                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+                "first_failure_sha": "aefd9a0",
+                "last_success_sha": "50c837e",
+                "repo": "ros2/urdf"
+              },
+              {
+                "compare_url": "https://github.com/ros/class_loader/compare/06192c1...c7e19b1",
+                "first_failure_sha": "c7e19b1",
+                "last_success_sha": "06192c1",
+                "repo": "ros/class_loader"
+              },
+              {
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
+                "repo": "ros/pluginlib"
+              }
+            ],
+            "test_name": "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events_async__rmw_connextdds.test_processes_output"
           }
         ],
-        "job_name": "Lci__nightly-connext_ubuntu_resolute_amd64",
+        "job_name": "nightly_win_rep",
         "job_names": [
-          "Lci__nightly-connext_ubuntu_resolute_amd64"
+          "nightly_win_rep"
         ],
-        "linked_issue": null,
-        "package": "projectroot",
-        "suspect_commits": null,
-        "test_name": "projectroot.test_executor"
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/263",
+        "package": "demo_nodes_cpp",
+        "suspect_commits": [
+          {
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/8e73277...5fffb06",
+            "first_failure_sha": "5fffb06",
+            "last_success_sha": "8e73277",
+            "repo": "eProsima/Fast-DDS"
+          },
+          {
+            "compare_url": "https://github.com/ros-planning/navigation_msgs/compare/ba5e669...b8bdf35",
+            "first_failure_sha": "b8bdf35",
+            "last_success_sha": "ba5e669",
+            "repo": "ros-planning/navigation_msgs"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/a904652...b25aff3",
+            "first_failure_sha": "b25aff3",
+            "last_success_sha": "a904652",
+            "repo": "ros-visualization/python_qt_binding"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+            "first_failure_sha": "8a7b9b6",
+            "last_success_sha": "a47bbe4",
+            "repo": "ros-visualization/qt_gui_core"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/798f437...5effc07",
+            "first_failure_sha": "5effc07",
+            "last_success_sha": "798f437",
+            "repo": "ros-visualization/rqt_bag"
+          },
+          {
+            "compare_url": "https://github.com/ros2/launch/compare/759a2f6...879edbd",
+            "first_failure_sha": "879edbd",
+            "last_success_sha": "759a2f6",
+            "repo": "ros2/launch"
+          },
+          {
+            "compare_url": "https://github.com/ros2/launch_ros/compare/e1a3c17...808a7d7",
+            "first_failure_sha": "808a7d7",
+            "last_success_sha": "e1a3c17",
+            "repo": "ros2/launch_ros"
+          },
+          {
+            "compare_url": "https://github.com/ros2/message_filters/compare/7f0a818...3ba3fc9",
+            "first_failure_sha": "3ba3fc9",
+            "last_success_sha": "7f0a818",
+            "repo": "ros2/message_filters"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+            "first_failure_sha": "eb69bbc",
+            "last_success_sha": "60900d2",
+            "repo": "ros2/rcl"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rclcpp/compare/3dbfe9d...979ebaf",
+            "first_failure_sha": "979ebaf",
+            "last_success_sha": "3dbfe9d",
+            "repo": "ros2/rclcpp"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rclpy/compare/a320739...cc2148f",
+            "first_failure_sha": "cc2148f",
+            "last_success_sha": "a320739",
+            "repo": "ros2/rclpy"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+            "first_failure_sha": "1247b0f",
+            "last_success_sha": "3bb9e87",
+            "repo": "ros2/rmw"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/ddf5472...2aca2ce",
+            "first_failure_sha": "2aca2ce",
+            "last_success_sha": "ddf5472",
+            "repo": "ros2/rmw_connextdds"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/546bd02...5a469bc",
+            "first_failure_sha": "5a469bc",
+            "last_success_sha": "546bd02",
+            "repo": "ros2/rmw_cyclonedds"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+            "first_failure_sha": "7e24ed8",
+            "last_success_sha": "dfb9dfb",
+            "repo": "ros2/rmw_fastrtps"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/c2d6b68...1b9653c",
+            "first_failure_sha": "1b9653c",
+            "last_success_sha": "c2d6b68",
+            "repo": "ros2/rmw_implementation"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+            "first_failure_sha": "5ceb831",
+            "last_success_sha": "c51b302",
+            "repo": "ros2/rmw_zenoh"
+          },
+          {
+            "compare_url": "https://github.com/ros2/ros2_tracing/compare/9aa6a7f...4c84a5e",
+            "first_failure_sha": "4c84a5e",
+            "last_success_sha": "9aa6a7f",
+            "repo": "ros2/ros2_tracing"
+          },
+          {
+            "compare_url": "https://github.com/ros2/ros2cli/compare/08c3691...2b11ee9",
+            "first_failure_sha": "2b11ee9",
+            "last_success_sha": "08c3691",
+            "repo": "ros2/ros2cli"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosbag2/compare/6af370a...0942077",
+            "first_failure_sha": "0942077",
+            "last_success_sha": "6af370a",
+            "repo": "ros2/rosbag2"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosidl/compare/01e75e0...514557d",
+            "first_failure_sha": "514557d",
+            "last_success_sha": "01e75e0",
+            "repo": "ros2/rosidl"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rviz/compare/25dc3ab...87f7217",
+            "first_failure_sha": "87f7217",
+            "last_success_sha": "25dc3ab",
+            "repo": "ros2/rviz"
+          },
+          {
+            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+            "first_failure_sha": "aefd9a0",
+            "last_success_sha": "50c837e",
+            "repo": "ros2/urdf"
+          },
+          {
+            "compare_url": "https://github.com/ros/class_loader/compare/06192c1...c7e19b1",
+            "first_failure_sha": "c7e19b1",
+            "last_success_sha": "06192c1",
+            "repo": "ros/class_loader"
+          },
+          {
+            "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+            "first_failure_sha": "917c177",
+            "last_success_sha": "1435db9",
+            "repo": "ros/pluginlib"
+          }
+        ],
+        "test_name": "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events_async__rmw_connextdds.test_processes_output"
       },
       {
         "affected_platforms": [
@@ -6021,7 +6177,79 @@ window.DASHBOARD_DATA = {
             "consecutive_failures": 5,
             "first_seen_date": "2026-11-30",
             "job_name": "Lci__nightly-connext_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rclpy/issues/1659",
+            "package": "projectroot",
+            "suspect_commits": null,
+            "test_name": "projectroot.test_executor"
+          }
+        ],
+        "job_name": "Lci__nightly-connext_ubuntu_resolute_amd64",
+        "job_names": [
+          "Lci__nightly-connext_ubuntu_resolute_amd64"
+        ],
+        "linked_issue": "https://github.com/ros2/rclpy/issues/1659",
+        "package": "projectroot",
+        "suspect_commits": null,
+        "test_name": "projectroot.test_executor"
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "consecutive_failures": 5,
+        "first_seen_date": "2024-05-24",
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "consecutive_failures": 5,
+            "first_seen_date": "2024-05-24",
+            "job_name": "nightly_win_rep",
+            "linked_issue": "https://github.com/ros2/demos/issues/693",
+            "package": "projectroot",
+            "suspect_commits": null,
+            "test_name": "projectroot.test_tutorial_parameter_events_async__rmw_connextdds"
+          }
+        ],
+        "job_name": "nightly_win_rep",
+        "job_names": [
+          "nightly_win_rep"
+        ],
+        "linked_issue": "https://github.com/ros2/demos/issues/693",
+        "package": "projectroot",
+        "suspect_commits": null,
+        "test_name": "projectroot.test_tutorial_parameter_events_async__rmw_connextdds"
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
+          }
+        ],
+        "consecutive_failures": 5,
+        "first_seen_date": "2026-11-30",
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "consecutive_failures": 5,
+            "first_seen_date": "2026-11-30",
+            "job_name": "Lci__nightly-connext_ubuntu_resolute_amd64",
+            "linked_issue": "https://github.com/ros2/rclpy/issues/1659",
             "package": "rclpy",
             "suspect_commits": [
               {
@@ -6110,7 +6338,7 @@ window.DASHBOARD_DATA = {
         "job_names": [
           "Lci__nightly-connext_ubuntu_resolute_amd64"
         ],
-        "linked_issue": null,
+        "linked_issue": "https://github.com/ros2/rclpy/issues/1659",
         "package": "rclpy",
         "suspect_commits": [
           {
@@ -6198,308 +6426,6 @@ window.DASHBOARD_DATA = {
         "affected_platforms": [
           {
             "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "consecutive_failures": 4,
-        "first_seen_date": "2026-12-01",
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "consecutive_failures": 4,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_win_rep",
-            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/263",
-            "package": "demo_nodes_cpp",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/8e73277...aebba99",
-                "first_failure_sha": "aebba99",
-                "last_success_sha": "8e73277",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/a904652...b25aff3",
-                "first_failure_sha": "b25aff3",
-                "last_success_sha": "a904652",
-                "repo": "ros-visualization/python_qt_binding"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
-                "first_failure_sha": "8a7b9b6",
-                "last_success_sha": "a47bbe4",
-                "repo": "ros-visualization/qt_gui_core"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/798f437...13fe400",
-                "first_failure_sha": "13fe400",
-                "last_success_sha": "798f437",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch/compare/759a2f6...879edbd",
-                "first_failure_sha": "879edbd",
-                "last_success_sha": "759a2f6",
-                "repo": "ros2/launch"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...69e2ecc",
-                "first_failure_sha": "69e2ecc",
-                "last_success_sha": "60900d2",
-                "repo": "ros2/rcl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/3dbfe9d...697088e",
-                "first_failure_sha": "697088e",
-                "last_success_sha": "3dbfe9d",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a320739...cc2148f",
-                "first_failure_sha": "cc2148f",
-                "last_success_sha": "a320739",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
-                "first_failure_sha": "1247b0f",
-                "last_success_sha": "3bb9e87",
-                "repo": "ros2/rmw"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/ddf5472...2aca2ce",
-                "first_failure_sha": "2aca2ce",
-                "last_success_sha": "ddf5472",
-                "repo": "ros2/rmw_connextdds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/546bd02...5a469bc",
-                "first_failure_sha": "5a469bc",
-                "last_success_sha": "546bd02",
-                "repo": "ros2/rmw_cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
-                "first_failure_sha": "7e24ed8",
-                "last_success_sha": "dfb9dfb",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/c2d6b68...1b9653c",
-                "first_failure_sha": "1b9653c",
-                "last_success_sha": "c2d6b68",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
-                "first_failure_sha": "5ceb831",
-                "last_success_sha": "c51b302",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/08c3691...2b11ee9",
-                "first_failure_sha": "2b11ee9",
-                "last_success_sha": "08c3691",
-                "repo": "ros2/ros2cli"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/6af370a...8b69733",
-                "first_failure_sha": "8b69733",
-                "last_success_sha": "6af370a",
-                "repo": "ros2/rosbag2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-                "first_failure_sha": "aefd9a0",
-                "last_success_sha": "50c837e",
-                "repo": "ros2/urdf"
-              },
-              {
-                "compare_url": "https://github.com/ros/class_loader/compare/06192c1...c7e19b1",
-                "first_failure_sha": "c7e19b1",
-                "last_success_sha": "06192c1",
-                "repo": "ros/class_loader"
-              },
-              {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
-                "first_failure_sha": "917c177",
-                "last_success_sha": "1435db9",
-                "repo": "ros/pluginlib"
-              }
-            ],
-            "test_name": "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events_async__rmw_connextdds.test_processes_output"
-          }
-        ],
-        "job_name": "nightly_win_rep",
-        "job_names": [
-          "nightly_win_rep"
-        ],
-        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/263",
-        "package": "demo_nodes_cpp",
-        "suspect_commits": [
-          {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/8e73277...aebba99",
-            "first_failure_sha": "aebba99",
-            "last_success_sha": "8e73277",
-            "repo": "eProsima/Fast-DDS"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/a904652...b25aff3",
-            "first_failure_sha": "b25aff3",
-            "last_success_sha": "a904652",
-            "repo": "ros-visualization/python_qt_binding"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
-            "first_failure_sha": "8a7b9b6",
-            "last_success_sha": "a47bbe4",
-            "repo": "ros-visualization/qt_gui_core"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/798f437...13fe400",
-            "first_failure_sha": "13fe400",
-            "last_success_sha": "798f437",
-            "repo": "ros-visualization/rqt_bag"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch/compare/759a2f6...879edbd",
-            "first_failure_sha": "879edbd",
-            "last_success_sha": "759a2f6",
-            "repo": "ros2/launch"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcl/compare/60900d2...69e2ecc",
-            "first_failure_sha": "69e2ecc",
-            "last_success_sha": "60900d2",
-            "repo": "ros2/rcl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/3dbfe9d...697088e",
-            "first_failure_sha": "697088e",
-            "last_success_sha": "3dbfe9d",
-            "repo": "ros2/rclcpp"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a320739...cc2148f",
-            "first_failure_sha": "cc2148f",
-            "last_success_sha": "a320739",
-            "repo": "ros2/rclpy"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
-            "first_failure_sha": "1247b0f",
-            "last_success_sha": "3bb9e87",
-            "repo": "ros2/rmw"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/ddf5472...2aca2ce",
-            "first_failure_sha": "2aca2ce",
-            "last_success_sha": "ddf5472",
-            "repo": "ros2/rmw_connextdds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/546bd02...5a469bc",
-            "first_failure_sha": "5a469bc",
-            "last_success_sha": "546bd02",
-            "repo": "ros2/rmw_cyclonedds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
-            "first_failure_sha": "7e24ed8",
-            "last_success_sha": "dfb9dfb",
-            "repo": "ros2/rmw_fastrtps"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/c2d6b68...1b9653c",
-            "first_failure_sha": "1b9653c",
-            "last_success_sha": "c2d6b68",
-            "repo": "ros2/rmw_implementation"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
-            "first_failure_sha": "5ceb831",
-            "last_success_sha": "c51b302",
-            "repo": "ros2/rmw_zenoh"
-          },
-          {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/08c3691...2b11ee9",
-            "first_failure_sha": "2b11ee9",
-            "last_success_sha": "08c3691",
-            "repo": "ros2/ros2cli"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/6af370a...8b69733",
-            "first_failure_sha": "8b69733",
-            "last_success_sha": "6af370a",
-            "repo": "ros2/rosbag2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-            "first_failure_sha": "aefd9a0",
-            "last_success_sha": "50c837e",
-            "repo": "ros2/urdf"
-          },
-          {
-            "compare_url": "https://github.com/ros/class_loader/compare/06192c1...c7e19b1",
-            "first_failure_sha": "c7e19b1",
-            "last_success_sha": "06192c1",
-            "repo": "ros/class_loader"
-          },
-          {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
-            "first_failure_sha": "917c177",
-            "last_success_sha": "1435db9",
-            "repo": "ros/pluginlib"
-          }
-        ],
-        "test_name": "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events_async__rmw_connextdds.test_processes_output"
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "consecutive_failures": 4,
-        "first_seen_date": "2024-05-24",
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "consecutive_failures": 4,
-            "first_seen_date": "2024-05-24",
-            "job_name": "nightly_win_rep",
-            "linked_issue": "https://github.com/ros2/demos/issues/693",
-            "package": "projectroot",
-            "suspect_commits": null,
-            "test_name": "projectroot.test_tutorial_parameter_events_async__rmw_connextdds"
-          }
-        ],
-        "job_name": "nightly_win_rep",
-        "job_names": [
-          "nightly_win_rep"
-        ],
-        "linked_issue": "https://github.com/ros2/demos/issues/693",
-        "package": "projectroot",
-        "suspect_commits": null,
-        "test_name": "projectroot.test_tutorial_parameter_events_async__rmw_connextdds"
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
             "os": "linux"
           }
         ],
@@ -6517,7 +6443,7 @@ window.DASHBOARD_DATA = {
             "consecutive_failures": 4,
             "first_seen_date": "2026-11-30",
             "job_name": "Lci__nightly-fastrtps_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/ros2cli/issues/1390",
             "package": "ros2doctor",
             "suspect_commits": [
               {
@@ -6654,7 +6580,7 @@ window.DASHBOARD_DATA = {
         "job_names": [
           "Lci__nightly-fastrtps_ubuntu_resolute_amd64"
         ],
-        "linked_issue": null,
+        "linked_issue": "https://github.com/ros2/ros2cli/issues/1390",
         "package": "ros2doctor",
         "suspect_commits": [
           {
@@ -6789,2182 +6715,8 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "aarch64",
-            "os": "linux"
-          }
-        ],
-        "consecutive_failures": 4,
-        "first_seen_date": "2026-12-01",
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "linux"
-              }
-            ],
-            "consecutive_failures": 4,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_linux-aarch64_debug",
-            "linked_issue": null,
-            "package": "test_rmw_implementation",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
-                "last_success_sha": "daf9116",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-                "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
-                "repo": "ros-perception/image_common"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-                "first_failure_sha": "05ced07",
-                "last_success_sha": "35584c5",
-                "repo": "ros-perception/laser_geometry"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
-                "last_success_sha": "c292bd3",
-                "repo": "ros-visualization/python_qt_binding"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-                "first_failure_sha": "eacb5e0",
-                "last_success_sha": "bc11056",
-                "repo": "ros-visualization/rqt"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
-                "last_success_sha": "9157bdc",
-                "repo": "ros/class_loader"
-              },
-              {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
-                "repo": "ros/pluginlib"
-              },
-              {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-                "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
-                "repo": "ros2/common_interfaces"
-              },
-              {
-                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-                "first_failure_sha": "092e426",
-                "last_success_sha": "57b55c5",
-                "repo": "ros2/demos"
-              },
-              {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-                "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
-                "repo": "ros2/geometry2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
-                "last_success_sha": "38756e9",
-                "repo": "ros2/launch"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-                "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
-                "repo": "ros2/launch_ros"
-              },
-              {
-                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-                "first_failure_sha": "7f0a818",
-                "last_success_sha": "c4ba6ec",
-                "repo": "ros2/message_filters"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
-                "repo": "ros2/rcl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-                "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-                "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-                "first_failure_sha": "106ae9c",
-                "last_success_sha": "8b4a13d",
-                "repo": "ros2/rcutils"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
-                "repo": "ros2/rmw"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
-                "repo": "ros2/rmw_connextdds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
-                "repo": "ros2/rmw_cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
-                "repo": "ros2/ros2cli"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
-                "repo": "ros2/rosbag2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
-                "last_success_sha": "09658f1",
-                "repo": "ros2/rosidl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-                "first_failure_sha": "e883f57",
-                "last_success_sha": "807b238",
-                "repo": "ros2/rosidl_python"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-                "first_failure_sha": "e3460a0",
-                "last_success_sha": "1007b1f",
-                "repo": "ros2/rosidl_runtime_py"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-                "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
-                "repo": "ros2/rviz"
-              },
-              {
-                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-                "first_failure_sha": "cd6ea5d",
-                "last_success_sha": "0bac83b",
-                "repo": "ros2/system_tests"
-              },
-              {
-                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-                "first_failure_sha": "aefd9a0",
-                "last_success_sha": "50c837e",
-                "repo": "ros2/urdf"
-              }
-            ],
-            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets"
-          }
-        ],
-        "job_name": "nightly_linux-aarch64_debug",
-        "job_names": [
-          "nightly_linux-aarch64_debug"
-        ],
-        "linked_issue": null,
-        "package": "test_rmw_implementation",
-        "suspect_commits": [
-          {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
-            "last_success_sha": "daf9116",
-            "repo": "eProsima/Fast-DDS"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-            "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
-            "repo": "ros-perception/image_common"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-            "first_failure_sha": "05ced07",
-            "last_success_sha": "35584c5",
-            "repo": "ros-perception/laser_geometry"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
-            "last_success_sha": "c292bd3",
-            "repo": "ros-visualization/python_qt_binding"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-            "first_failure_sha": "eacb5e0",
-            "last_success_sha": "bc11056",
-            "repo": "ros-visualization/rqt"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
-            "repo": "ros-visualization/rqt_bag"
-          },
-          {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
-            "last_success_sha": "9157bdc",
-            "repo": "ros/class_loader"
-          },
-          {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
-            "repo": "ros/pluginlib"
-          },
-          {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-            "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
-            "repo": "ros2/common_interfaces"
-          },
-          {
-            "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-            "first_failure_sha": "092e426",
-            "last_success_sha": "57b55c5",
-            "repo": "ros2/demos"
-          },
-          {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-            "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
-            "repo": "ros2/geometry2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
-            "last_success_sha": "38756e9",
-            "repo": "ros2/launch"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-            "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
-            "repo": "ros2/launch_ros"
-          },
-          {
-            "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-            "first_failure_sha": "7f0a818",
-            "last_success_sha": "c4ba6ec",
-            "repo": "ros2/message_filters"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
-            "repo": "ros2/rcl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-            "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
-            "repo": "ros2/rclcpp"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-            "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
-            "repo": "ros2/rclpy"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-            "first_failure_sha": "106ae9c",
-            "last_success_sha": "8b4a13d",
-            "repo": "ros2/rcutils"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
-            "repo": "ros2/rmw"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
-            "repo": "ros2/rmw_connextdds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
-            "repo": "ros2/rmw_cyclonedds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
-            "repo": "ros2/rmw_fastrtps"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
-            "repo": "ros2/rmw_implementation"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
-            "repo": "ros2/rmw_zenoh"
-          },
-          {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
-            "repo": "ros2/ros2cli"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
-            "repo": "ros2/rosbag2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
-            "last_success_sha": "09658f1",
-            "repo": "ros2/rosidl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-            "first_failure_sha": "e883f57",
-            "last_success_sha": "807b238",
-            "repo": "ros2/rosidl_python"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-            "first_failure_sha": "e3460a0",
-            "last_success_sha": "1007b1f",
-            "repo": "ros2/rosidl_runtime_py"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-            "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
-            "repo": "ros2/rviz"
-          },
-          {
-            "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-            "first_failure_sha": "cd6ea5d",
-            "last_success_sha": "0bac83b",
-            "repo": "ros2/system_tests"
-          },
-          {
-            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-            "first_failure_sha": "aefd9a0",
-            "last_success_sha": "50c837e",
-            "repo": "ros2/urdf"
-          }
-        ],
-        "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets"
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "linux"
-          }
-        ],
-        "consecutive_failures": 4,
-        "first_seen_date": "2026-12-01",
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "linux"
-              }
-            ],
-            "consecutive_failures": 4,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_linux-aarch64_debug",
-            "linked_issue": null,
-            "package": "test_rmw_implementation",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
-                "last_success_sha": "daf9116",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-                "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
-                "repo": "ros-perception/image_common"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-                "first_failure_sha": "05ced07",
-                "last_success_sha": "35584c5",
-                "repo": "ros-perception/laser_geometry"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
-                "last_success_sha": "c292bd3",
-                "repo": "ros-visualization/python_qt_binding"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-                "first_failure_sha": "eacb5e0",
-                "last_success_sha": "bc11056",
-                "repo": "ros-visualization/rqt"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
-                "last_success_sha": "9157bdc",
-                "repo": "ros/class_loader"
-              },
-              {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
-                "repo": "ros/pluginlib"
-              },
-              {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-                "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
-                "repo": "ros2/common_interfaces"
-              },
-              {
-                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-                "first_failure_sha": "092e426",
-                "last_success_sha": "57b55c5",
-                "repo": "ros2/demos"
-              },
-              {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-                "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
-                "repo": "ros2/geometry2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
-                "last_success_sha": "38756e9",
-                "repo": "ros2/launch"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-                "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
-                "repo": "ros2/launch_ros"
-              },
-              {
-                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-                "first_failure_sha": "7f0a818",
-                "last_success_sha": "c4ba6ec",
-                "repo": "ros2/message_filters"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
-                "repo": "ros2/rcl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-                "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-                "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-                "first_failure_sha": "106ae9c",
-                "last_success_sha": "8b4a13d",
-                "repo": "ros2/rcutils"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
-                "repo": "ros2/rmw"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
-                "repo": "ros2/rmw_connextdds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
-                "repo": "ros2/rmw_cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
-                "repo": "ros2/ros2cli"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
-                "repo": "ros2/rosbag2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
-                "last_success_sha": "09658f1",
-                "repo": "ros2/rosidl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-                "first_failure_sha": "e883f57",
-                "last_success_sha": "807b238",
-                "repo": "ros2/rosidl_python"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-                "first_failure_sha": "e3460a0",
-                "last_success_sha": "1007b1f",
-                "repo": "ros2/rosidl_runtime_py"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-                "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
-                "repo": "ros2/rviz"
-              },
-              {
-                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-                "first_failure_sha": "cd6ea5d",
-                "last_success_sha": "0bac83b",
-                "repo": "ros2/system_tests"
-              },
-              {
-                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-                "first_failure_sha": "aefd9a0",
-                "last_success_sha": "50c837e",
-                "repo": "ros2/urdf"
-              }
-            ],
-            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets"
-          }
-        ],
-        "job_name": "nightly_linux-aarch64_debug",
-        "job_names": [
-          "nightly_linux-aarch64_debug"
-        ],
-        "linked_issue": null,
-        "package": "test_rmw_implementation",
-        "suspect_commits": [
-          {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
-            "last_success_sha": "daf9116",
-            "repo": "eProsima/Fast-DDS"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-            "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
-            "repo": "ros-perception/image_common"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-            "first_failure_sha": "05ced07",
-            "last_success_sha": "35584c5",
-            "repo": "ros-perception/laser_geometry"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
-            "last_success_sha": "c292bd3",
-            "repo": "ros-visualization/python_qt_binding"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-            "first_failure_sha": "eacb5e0",
-            "last_success_sha": "bc11056",
-            "repo": "ros-visualization/rqt"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
-            "repo": "ros-visualization/rqt_bag"
-          },
-          {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
-            "last_success_sha": "9157bdc",
-            "repo": "ros/class_loader"
-          },
-          {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
-            "repo": "ros/pluginlib"
-          },
-          {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-            "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
-            "repo": "ros2/common_interfaces"
-          },
-          {
-            "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-            "first_failure_sha": "092e426",
-            "last_success_sha": "57b55c5",
-            "repo": "ros2/demos"
-          },
-          {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-            "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
-            "repo": "ros2/geometry2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
-            "last_success_sha": "38756e9",
-            "repo": "ros2/launch"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-            "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
-            "repo": "ros2/launch_ros"
-          },
-          {
-            "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-            "first_failure_sha": "7f0a818",
-            "last_success_sha": "c4ba6ec",
-            "repo": "ros2/message_filters"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
-            "repo": "ros2/rcl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-            "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
-            "repo": "ros2/rclcpp"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-            "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
-            "repo": "ros2/rclpy"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-            "first_failure_sha": "106ae9c",
-            "last_success_sha": "8b4a13d",
-            "repo": "ros2/rcutils"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
-            "repo": "ros2/rmw"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
-            "repo": "ros2/rmw_connextdds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
-            "repo": "ros2/rmw_cyclonedds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
-            "repo": "ros2/rmw_fastrtps"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
-            "repo": "ros2/rmw_implementation"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
-            "repo": "ros2/rmw_zenoh"
-          },
-          {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
-            "repo": "ros2/ros2cli"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
-            "repo": "ros2/rosbag2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
-            "last_success_sha": "09658f1",
-            "repo": "ros2/rosidl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-            "first_failure_sha": "e883f57",
-            "last_success_sha": "807b238",
-            "repo": "ros2/rosidl_python"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-            "first_failure_sha": "e3460a0",
-            "last_success_sha": "1007b1f",
-            "repo": "ros2/rosidl_runtime_py"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-            "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
-            "repo": "ros2/rviz"
-          },
-          {
-            "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-            "first_failure_sha": "cd6ea5d",
-            "last_success_sha": "0bac83b",
-            "repo": "ros2/system_tests"
-          },
-          {
-            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-            "first_failure_sha": "aefd9a0",
-            "last_success_sha": "50c837e",
-            "repo": "ros2/urdf"
-          }
-        ],
-        "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets"
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "linux"
-          },
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "consecutive_failures": 3,
-        "first_seen_date": "2026-12-01",
-        "group_size": 2,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              }
-            ],
-            "consecutive_failures": 3,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_linux_repeated",
-            "linked_issue": null,
-            "package": "test_rmw_implementation",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
-                "last_success_sha": "daf9116",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-                "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
-                "repo": "ros-perception/image_common"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-                "first_failure_sha": "05ced07",
-                "last_success_sha": "35584c5",
-                "repo": "ros-perception/laser_geometry"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
-                "last_success_sha": "c292bd3",
-                "repo": "ros-visualization/python_qt_binding"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-                "first_failure_sha": "eacb5e0",
-                "last_success_sha": "bc11056",
-                "repo": "ros-visualization/rqt"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
-                "last_success_sha": "9157bdc",
-                "repo": "ros/class_loader"
-              },
-              {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
-                "repo": "ros/pluginlib"
-              },
-              {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-                "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
-                "repo": "ros2/common_interfaces"
-              },
-              {
-                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-                "first_failure_sha": "092e426",
-                "last_success_sha": "57b55c5",
-                "repo": "ros2/demos"
-              },
-              {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-                "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
-                "repo": "ros2/geometry2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
-                "last_success_sha": "38756e9",
-                "repo": "ros2/launch"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-                "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
-                "repo": "ros2/launch_ros"
-              },
-              {
-                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-                "first_failure_sha": "7f0a818",
-                "last_success_sha": "c4ba6ec",
-                "repo": "ros2/message_filters"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
-                "repo": "ros2/rcl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-                "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-                "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-                "first_failure_sha": "106ae9c",
-                "last_success_sha": "8b4a13d",
-                "repo": "ros2/rcutils"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
-                "repo": "ros2/rmw"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
-                "repo": "ros2/rmw_connextdds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
-                "repo": "ros2/rmw_cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
-                "repo": "ros2/ros2cli"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
-                "repo": "ros2/rosbag2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
-                "last_success_sha": "09658f1",
-                "repo": "ros2/rosidl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-                "first_failure_sha": "e883f57",
-                "last_success_sha": "807b238",
-                "repo": "ros2/rosidl_python"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-                "first_failure_sha": "e3460a0",
-                "last_success_sha": "1007b1f",
-                "repo": "ros2/rosidl_runtime_py"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-                "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
-                "repo": "ros2/rviz"
-              },
-              {
-                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-                "first_failure_sha": "cd6ea5d",
-                "last_success_sha": "0bac83b",
-                "repo": "ros2/system_tests"
-              },
-              {
-                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-                "first_failure_sha": "aefd9a0",
-                "last_success_sha": "50c837e",
-                "repo": "ros2/urdf"
-              }
-            ],
-            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets"
-          },
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "consecutive_failures": 3,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_win_rel",
-            "linked_issue": null,
-            "package": "test_rmw_implementation",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
-                "last_success_sha": "daf9116",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-                "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
-                "repo": "ros-perception/image_common"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-                "first_failure_sha": "05ced07",
-                "last_success_sha": "35584c5",
-                "repo": "ros-perception/laser_geometry"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
-                "last_success_sha": "c292bd3",
-                "repo": "ros-visualization/python_qt_binding"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-                "first_failure_sha": "eacb5e0",
-                "last_success_sha": "bc11056",
-                "repo": "ros-visualization/rqt"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
-                "last_success_sha": "9157bdc",
-                "repo": "ros/class_loader"
-              },
-              {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
-                "repo": "ros/pluginlib"
-              },
-              {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-                "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
-                "repo": "ros2/common_interfaces"
-              },
-              {
-                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-                "first_failure_sha": "092e426",
-                "last_success_sha": "57b55c5",
-                "repo": "ros2/demos"
-              },
-              {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-                "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
-                "repo": "ros2/geometry2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
-                "last_success_sha": "38756e9",
-                "repo": "ros2/launch"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-                "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
-                "repo": "ros2/launch_ros"
-              },
-              {
-                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-                "first_failure_sha": "7f0a818",
-                "last_success_sha": "c4ba6ec",
-                "repo": "ros2/message_filters"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
-                "repo": "ros2/rcl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-                "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-                "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-                "first_failure_sha": "106ae9c",
-                "last_success_sha": "8b4a13d",
-                "repo": "ros2/rcutils"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
-                "repo": "ros2/rmw"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
-                "repo": "ros2/rmw_connextdds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
-                "repo": "ros2/rmw_cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
-                "repo": "ros2/ros2cli"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
-                "repo": "ros2/rosbag2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
-                "last_success_sha": "09658f1",
-                "repo": "ros2/rosidl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-                "first_failure_sha": "e883f57",
-                "last_success_sha": "807b238",
-                "repo": "ros2/rosidl_python"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-                "first_failure_sha": "e3460a0",
-                "last_success_sha": "1007b1f",
-                "repo": "ros2/rosidl_runtime_py"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-                "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
-                "repo": "ros2/rviz"
-              },
-              {
-                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-                "first_failure_sha": "cd6ea5d",
-                "last_success_sha": "0bac83b",
-                "repo": "ros2/system_tests"
-              },
-              {
-                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-                "first_failure_sha": "aefd9a0",
-                "last_success_sha": "50c837e",
-                "repo": "ros2/urdf"
-              }
-            ],
-            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets"
-          }
-        ],
-        "job_name": "nightly_linux_repeated",
-        "job_names": [
-          "nightly_linux_repeated",
-          "nightly_win_rel"
-        ],
-        "linked_issue": null,
-        "package": "test_rmw_implementation",
-        "suspect_commits": [
-          {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
-            "last_success_sha": "daf9116",
-            "repo": "eProsima/Fast-DDS"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-            "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
-            "repo": "ros-perception/image_common"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-            "first_failure_sha": "05ced07",
-            "last_success_sha": "35584c5",
-            "repo": "ros-perception/laser_geometry"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
-            "last_success_sha": "c292bd3",
-            "repo": "ros-visualization/python_qt_binding"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-            "first_failure_sha": "eacb5e0",
-            "last_success_sha": "bc11056",
-            "repo": "ros-visualization/rqt"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
-            "repo": "ros-visualization/rqt_bag"
-          },
-          {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
-            "last_success_sha": "9157bdc",
-            "repo": "ros/class_loader"
-          },
-          {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
-            "repo": "ros/pluginlib"
-          },
-          {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-            "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
-            "repo": "ros2/common_interfaces"
-          },
-          {
-            "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-            "first_failure_sha": "092e426",
-            "last_success_sha": "57b55c5",
-            "repo": "ros2/demos"
-          },
-          {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-            "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
-            "repo": "ros2/geometry2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
-            "last_success_sha": "38756e9",
-            "repo": "ros2/launch"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-            "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
-            "repo": "ros2/launch_ros"
-          },
-          {
-            "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-            "first_failure_sha": "7f0a818",
-            "last_success_sha": "c4ba6ec",
-            "repo": "ros2/message_filters"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
-            "repo": "ros2/rcl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-            "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
-            "repo": "ros2/rclcpp"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-            "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
-            "repo": "ros2/rclpy"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-            "first_failure_sha": "106ae9c",
-            "last_success_sha": "8b4a13d",
-            "repo": "ros2/rcutils"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
-            "repo": "ros2/rmw"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
-            "repo": "ros2/rmw_connextdds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
-            "repo": "ros2/rmw_cyclonedds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
-            "repo": "ros2/rmw_fastrtps"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
-            "repo": "ros2/rmw_implementation"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
-            "repo": "ros2/rmw_zenoh"
-          },
-          {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
-            "repo": "ros2/ros2cli"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
-            "repo": "ros2/rosbag2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
-            "last_success_sha": "09658f1",
-            "repo": "ros2/rosidl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-            "first_failure_sha": "e883f57",
-            "last_success_sha": "807b238",
-            "repo": "ros2/rosidl_python"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-            "first_failure_sha": "e3460a0",
-            "last_success_sha": "1007b1f",
-            "repo": "ros2/rosidl_runtime_py"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-            "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
-            "repo": "ros2/rviz"
-          },
-          {
-            "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-            "first_failure_sha": "cd6ea5d",
-            "last_success_sha": "0bac83b",
-            "repo": "ros2/system_tests"
-          },
-          {
-            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-            "first_failure_sha": "aefd9a0",
-            "last_success_sha": "50c837e",
-            "repo": "ros2/urdf"
-          }
-        ],
-        "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets"
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "linux"
-          },
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "consecutive_failures": 3,
-        "first_seen_date": "2026-12-01",
-        "group_size": 2,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              }
-            ],
-            "consecutive_failures": 3,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_linux_repeated",
-            "linked_issue": null,
-            "package": "test_rmw_implementation",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
-                "last_success_sha": "daf9116",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-                "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
-                "repo": "ros-perception/image_common"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-                "first_failure_sha": "05ced07",
-                "last_success_sha": "35584c5",
-                "repo": "ros-perception/laser_geometry"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
-                "last_success_sha": "c292bd3",
-                "repo": "ros-visualization/python_qt_binding"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-                "first_failure_sha": "eacb5e0",
-                "last_success_sha": "bc11056",
-                "repo": "ros-visualization/rqt"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
-                "last_success_sha": "9157bdc",
-                "repo": "ros/class_loader"
-              },
-              {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
-                "repo": "ros/pluginlib"
-              },
-              {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-                "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
-                "repo": "ros2/common_interfaces"
-              },
-              {
-                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-                "first_failure_sha": "092e426",
-                "last_success_sha": "57b55c5",
-                "repo": "ros2/demos"
-              },
-              {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-                "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
-                "repo": "ros2/geometry2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
-                "last_success_sha": "38756e9",
-                "repo": "ros2/launch"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-                "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
-                "repo": "ros2/launch_ros"
-              },
-              {
-                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-                "first_failure_sha": "7f0a818",
-                "last_success_sha": "c4ba6ec",
-                "repo": "ros2/message_filters"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
-                "repo": "ros2/rcl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-                "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-                "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-                "first_failure_sha": "106ae9c",
-                "last_success_sha": "8b4a13d",
-                "repo": "ros2/rcutils"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
-                "repo": "ros2/rmw"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
-                "repo": "ros2/rmw_connextdds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
-                "repo": "ros2/rmw_cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
-                "repo": "ros2/ros2cli"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
-                "repo": "ros2/rosbag2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
-                "last_success_sha": "09658f1",
-                "repo": "ros2/rosidl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-                "first_failure_sha": "e883f57",
-                "last_success_sha": "807b238",
-                "repo": "ros2/rosidl_python"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-                "first_failure_sha": "e3460a0",
-                "last_success_sha": "1007b1f",
-                "repo": "ros2/rosidl_runtime_py"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-                "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
-                "repo": "ros2/rviz"
-              },
-              {
-                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-                "first_failure_sha": "cd6ea5d",
-                "last_success_sha": "0bac83b",
-                "repo": "ros2/system_tests"
-              },
-              {
-                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-                "first_failure_sha": "aefd9a0",
-                "last_success_sha": "50c837e",
-                "repo": "ros2/urdf"
-              }
-            ],
-            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets"
-          },
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "consecutive_failures": 3,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_win_rel",
-            "linked_issue": null,
-            "package": "test_rmw_implementation",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
-                "last_success_sha": "daf9116",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-                "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
-                "repo": "ros-perception/image_common"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-                "first_failure_sha": "05ced07",
-                "last_success_sha": "35584c5",
-                "repo": "ros-perception/laser_geometry"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
-                "last_success_sha": "c292bd3",
-                "repo": "ros-visualization/python_qt_binding"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-                "first_failure_sha": "eacb5e0",
-                "last_success_sha": "bc11056",
-                "repo": "ros-visualization/rqt"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
-                "last_success_sha": "9157bdc",
-                "repo": "ros/class_loader"
-              },
-              {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
-                "repo": "ros/pluginlib"
-              },
-              {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-                "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
-                "repo": "ros2/common_interfaces"
-              },
-              {
-                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-                "first_failure_sha": "092e426",
-                "last_success_sha": "57b55c5",
-                "repo": "ros2/demos"
-              },
-              {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-                "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
-                "repo": "ros2/geometry2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
-                "last_success_sha": "38756e9",
-                "repo": "ros2/launch"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-                "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
-                "repo": "ros2/launch_ros"
-              },
-              {
-                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-                "first_failure_sha": "7f0a818",
-                "last_success_sha": "c4ba6ec",
-                "repo": "ros2/message_filters"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
-                "repo": "ros2/rcl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-                "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-                "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-                "first_failure_sha": "106ae9c",
-                "last_success_sha": "8b4a13d",
-                "repo": "ros2/rcutils"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
-                "repo": "ros2/rmw"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
-                "repo": "ros2/rmw_connextdds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
-                "repo": "ros2/rmw_cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
-                "repo": "ros2/ros2cli"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
-                "repo": "ros2/rosbag2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
-                "last_success_sha": "09658f1",
-                "repo": "ros2/rosidl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-                "first_failure_sha": "e883f57",
-                "last_success_sha": "807b238",
-                "repo": "ros2/rosidl_python"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-                "first_failure_sha": "e3460a0",
-                "last_success_sha": "1007b1f",
-                "repo": "ros2/rosidl_runtime_py"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-                "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
-                "repo": "ros2/rviz"
-              },
-              {
-                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-                "first_failure_sha": "cd6ea5d",
-                "last_success_sha": "0bac83b",
-                "repo": "ros2/system_tests"
-              },
-              {
-                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-                "first_failure_sha": "aefd9a0",
-                "last_success_sha": "50c837e",
-                "repo": "ros2/urdf"
-              }
-            ],
-            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets"
-          }
-        ],
-        "job_name": "nightly_linux_repeated",
-        "job_names": [
-          "nightly_linux_repeated",
-          "nightly_win_rel"
-        ],
-        "linked_issue": null,
-        "package": "test_rmw_implementation",
-        "suspect_commits": [
-          {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
-            "last_success_sha": "daf9116",
-            "repo": "eProsima/Fast-DDS"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
-            "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
-            "repo": "ros-perception/image_common"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
-            "first_failure_sha": "05ced07",
-            "last_success_sha": "35584c5",
-            "repo": "ros-perception/laser_geometry"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
-            "last_success_sha": "c292bd3",
-            "repo": "ros-visualization/python_qt_binding"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-            "first_failure_sha": "eacb5e0",
-            "last_success_sha": "bc11056",
-            "repo": "ros-visualization/rqt"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
-            "repo": "ros-visualization/rqt_bag"
-          },
-          {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
-            "last_success_sha": "9157bdc",
-            "repo": "ros/class_loader"
-          },
-          {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
-            "repo": "ros/pluginlib"
-          },
-          {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-            "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
-            "repo": "ros2/common_interfaces"
-          },
-          {
-            "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
-            "first_failure_sha": "092e426",
-            "last_success_sha": "57b55c5",
-            "repo": "ros2/demos"
-          },
-          {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
-            "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
-            "repo": "ros2/geometry2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
-            "last_success_sha": "38756e9",
-            "repo": "ros2/launch"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-            "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
-            "repo": "ros2/launch_ros"
-          },
-          {
-            "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
-            "first_failure_sha": "7f0a818",
-            "last_success_sha": "c4ba6ec",
-            "repo": "ros2/message_filters"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
-            "repo": "ros2/rcl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
-            "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
-            "repo": "ros2/rclcpp"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
-            "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
-            "repo": "ros2/rclpy"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-            "first_failure_sha": "106ae9c",
-            "last_success_sha": "8b4a13d",
-            "repo": "ros2/rcutils"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
-            "repo": "ros2/rmw"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
-            "repo": "ros2/rmw_connextdds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
-            "repo": "ros2/rmw_cyclonedds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
-            "repo": "ros2/rmw_fastrtps"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
-            "repo": "ros2/rmw_implementation"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
-            "repo": "ros2/rmw_zenoh"
-          },
-          {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
-            "repo": "ros2/ros2cli"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
-            "repo": "ros2/rosbag2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
-            "last_success_sha": "09658f1",
-            "repo": "ros2/rosidl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
-            "first_failure_sha": "e883f57",
-            "last_success_sha": "807b238",
-            "repo": "ros2/rosidl_python"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-            "first_failure_sha": "e3460a0",
-            "last_success_sha": "1007b1f",
-            "repo": "ros2/rosidl_runtime_py"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
-            "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
-            "repo": "ros2/rviz"
-          },
-          {
-            "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
-            "first_failure_sha": "cd6ea5d",
-            "last_success_sha": "0bac83b",
-            "repo": "ros2/system_tests"
-          },
-          {
-            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-            "first_failure_sha": "aefd9a0",
-            "last_success_sha": "50c837e",
-            "repo": "ros2/urdf"
-          }
-        ],
-        "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets"
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           }
         ],
         "consecutive_failures": 3,
@@ -8974,8 +6726,8 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 3,
@@ -9013,8 +6765,8 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           }
         ],
         "consecutive_failures": 3,
@@ -9024,8 +6776,8 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 3,
@@ -9064,195 +6816,519 @@ window.DASHBOARD_DATA = {
         "affected_platforms": [
           {
             "arch": "amd64",
-            "os": "linux"
+            "os": "windows"
           }
         ],
         "consecutive_failures": 3,
-        "first_seen_date": "2026-11-29",
+        "first_seen_date": "2026-12-02",
         "group_size": 1,
         "grouped_tests": [
           {
             "affected_platforms": [
               {
                 "arch": "amd64",
-                "os": "linux"
+                "os": "windows"
               }
             ],
             "consecutive_failures": 3,
-            "first_seen_date": "2026-11-29",
-            "job_name": "Kci__nightly-connext_ubuntu_noble_amd64",
-            "linked_issue": null,
-            "package": "projectroot",
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_win_rep",
+            "linked_issue": "https://github.com/ros2/rcl/issues/1364",
+            "package": "rcl",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/09c46ae...49944a0",
-                "first_failure_sha": "49944a0",
-                "last_success_sha": "09c46ae",
+                "compare_url": "https://github.com/ament/ament_index/compare/d189a0e...23dceb0",
+                "first_failure_sha": "23dceb0",
+                "last_success_sha": "d189a0e",
+                "repo": "ament/ament_index"
+              },
+              {
+                "compare_url": "https://github.com/ament/ament_lint/compare/b5d7e0f...4dee501",
+                "first_failure_sha": "4dee501",
+                "last_success_sha": "b5d7e0f",
+                "repo": "ament/ament_lint"
+              },
+              {
+                "compare_url": "https://github.com/eProsima/Fast-CDR/compare/d27228b...6dc3f35",
+                "first_failure_sha": "6dc3f35",
+                "last_success_sha": "d27228b",
+                "repo": "eProsima/Fast-CDR"
+              },
+              {
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/3b49667...5fffb06",
+                "first_failure_sha": "5fffb06",
+                "last_success_sha": "3b49667",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/gazebo-release/gz_math_vendor/compare/afed2e0...fc2b422",
-                "first_failure_sha": "fc2b422",
-                "last_success_sha": "afed2e0",
-                "repo": "gazebo-release/gz_math_vendor"
+                "compare_url": "https://github.com/eclipse-cyclonedds/cyclonedds/compare/e54e991...c6fbafb",
+                "first_failure_sha": "c6fbafb",
+                "last_success_sha": "e54e991",
+                "repo": "eclipse-cyclonedds/cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/36f764e...3a6eb85",
-                "first_failure_sha": "3a6eb85",
-                "last_success_sha": "36f764e",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/f43f0cf...05abba5",
+                "first_failure_sha": "05abba5",
+                "last_success_sha": "f43f0cf",
                 "repo": "ros-perception/image_common"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/4a45288...4d8a7f9",
-                "first_failure_sha": "4d8a7f9",
-                "last_success_sha": "4a45288",
+                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/47954dc...05ced07",
+                "first_failure_sha": "05ced07",
+                "last_success_sha": "47954dc",
+                "repo": "ros-perception/laser_geometry"
+              },
+              {
+                "compare_url": "https://github.com/ros-planning/navigation_msgs/compare/ba5e669...b8bdf35",
+                "first_failure_sha": "b8bdf35",
+                "last_success_sha": "ba5e669",
+                "repo": "ros-planning/navigation_msgs"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
+                "last_success_sha": "c292bd3",
+                "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/12867af...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "12867af",
+                "repo": "ros-visualization/qt_gui_core"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+                "first_failure_sha": "eacb5e0",
+                "last_success_sha": "bc11056",
+                "repo": "ros-visualization/rqt"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...5effc07",
+                "first_failure_sha": "5effc07",
+                "last_success_sha": "e469bf6",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/f72bbba...55938bf",
-                "first_failure_sha": "55938bf",
-                "last_success_sha": "f72bbba",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "first_failure_sha": "7d534f0",
+                "last_success_sha": "05a5c4e",
+                "repo": "ros2/common_interfaces"
+              },
+              {
+                "compare_url": "https://github.com/ros2/demos/compare/40461d6...092e426",
+                "first_failure_sha": "092e426",
+                "last_success_sha": "40461d6",
+                "repo": "ros2/demos"
+              },
+              {
+                "compare_url": "https://github.com/ros2/geometry2/compare/183399c...dfeb02d",
+                "first_failure_sha": "dfeb02d",
+                "last_success_sha": "183399c",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/message_filters/compare/4879de0...ddebe50",
-                "first_failure_sha": "ddebe50",
-                "last_success_sha": "4879de0",
+                "compare_url": "https://github.com/ros2/launch/compare/743d8fe...879edbd",
+                "first_failure_sha": "879edbd",
+                "last_success_sha": "743d8fe",
+                "repo": "ros2/launch"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...808a7d7",
+                "first_failure_sha": "808a7d7",
+                "last_success_sha": "c0a48e8",
+                "repo": "ros2/launch_ros"
+              },
+              {
+                "compare_url": "https://github.com/ros2/message_filters/compare/e123e17...3ba3fc9",
+                "first_failure_sha": "3ba3fc9",
+                "last_success_sha": "e123e17",
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/c37e99d...b08d816",
-                "first_failure_sha": "b08d816",
-                "last_success_sha": "c37e99d",
+                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "24eab4e",
+                "repo": "ros2/rcl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclcpp/compare/917c124...979ebaf",
+                "first_failure_sha": "979ebaf",
+                "last_success_sha": "917c124",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/c65ac91...8e72e8f",
-                "first_failure_sha": "8e72e8f",
-                "last_success_sha": "c65ac91",
+                "compare_url": "https://github.com/ros2/rclpy/compare/5cc4d94...cc2148f",
+                "first_failure_sha": "cc2148f",
+                "last_success_sha": "5cc4d94",
                 "repo": "ros2/rclpy"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/1895dbe...86686e2",
-                "first_failure_sha": "86686e2",
-                "last_success_sha": "1895dbe",
+                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+                "first_failure_sha": "106ae9c",
+                "last_success_sha": "8b4a13d",
+                "repo": "ros2/rcutils"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "52f946e",
+                "repo": "ros2/rmw"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "3d227c5",
+                "repo": "ros2/rmw_connextdds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "13fc156",
+                "repo": "ros2/rmw_cyclonedds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "06b0549",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/ca037e7...df027c0",
-                "first_failure_sha": "df027c0",
-                "last_success_sha": "ca037e7",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "e3fbd05",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c49176d...407b15f",
-                "first_failure_sha": "407b15f",
-                "last_success_sha": "c49176d",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/23ac40e...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "23ac40e",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/ee334f8...ce31388",
-                "first_failure_sha": "ce31388",
-                "last_success_sha": "ee334f8",
+                "compare_url": "https://github.com/ros2/ros2_tracing/compare/2b880a7...4c84a5e",
+                "first_failure_sha": "4c84a5e",
+                "last_success_sha": "2b880a7",
+                "repo": "ros2/ros2_tracing"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2cli/compare/254072b...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "254072b",
+                "repo": "ros2/ros2cli"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...0942077",
+                "first_failure_sha": "0942077",
+                "last_success_sha": "c73ae2d",
+                "repo": "ros2/rosbag2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl/compare/b58428d...514557d",
+                "first_failure_sha": "514557d",
+                "last_success_sha": "b58428d",
+                "repo": "ros2/rosidl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_python/compare/f0da496...e883f57",
+                "first_failure_sha": "e883f57",
+                "last_success_sha": "f0da496",
+                "repo": "ros2/rosidl_python"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+                "first_failure_sha": "e3460a0",
+                "last_success_sha": "1007b1f",
+                "repo": "ros2/rosidl_runtime_py"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rviz/compare/4018d0e...87f7217",
+                "first_failure_sha": "87f7217",
+                "last_success_sha": "4018d0e",
                 "repo": "ros2/rviz"
               },
               {
-                "compare_url": "https://github.com/ros2/yaml_cpp_vendor/compare/5d8f1a3...c51a8dd",
-                "first_failure_sha": "c51a8dd",
-                "last_success_sha": "5d8f1a3",
-                "repo": "ros2/yaml_cpp_vendor"
+                "compare_url": "https://github.com/ros2/system_tests/compare/99cb43f...cd6ea5d",
+                "first_failure_sha": "cd6ea5d",
+                "last_success_sha": "99cb43f",
+                "repo": "ros2/system_tests"
+              },
+              {
+                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+                "first_failure_sha": "aefd9a0",
+                "last_success_sha": "50c837e",
+                "repo": "ros2/urdf"
+              },
+              {
+                "compare_url": "https://github.com/ros/class_loader/compare/8ff2b90...c7e19b1",
+                "first_failure_sha": "c7e19b1",
+                "last_success_sha": "8ff2b90",
+                "repo": "ros/class_loader"
+              },
+              {
+                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1e05af4",
+                "repo": "ros/pluginlib"
+              },
+              {
+                "compare_url": "https://github.com/ros/resource_retriever/compare/e8bbc19...48dd416",
+                "first_failure_sha": "48dd416",
+                "last_success_sha": "e8bbc19",
+                "repo": "ros/resource_retriever"
               }
             ],
-            "test_name": "projectroot.tf2_ros_test_message_filter"
+            "test_name": "rcl.WaitSetTestFixture.negative_timeout"
           }
         ],
-        "job_name": "Kci__nightly-connext_ubuntu_noble_amd64",
+        "job_name": "nightly_win_rep",
         "job_names": [
-          "Kci__nightly-connext_ubuntu_noble_amd64"
+          "nightly_win_rep"
         ],
-        "linked_issue": null,
-        "package": "projectroot",
+        "linked_issue": "https://github.com/ros2/rcl/issues/1364",
+        "package": "rcl",
         "suspect_commits": [
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/09c46ae...49944a0",
-            "first_failure_sha": "49944a0",
-            "last_success_sha": "09c46ae",
+            "compare_url": "https://github.com/ament/ament_index/compare/d189a0e...23dceb0",
+            "first_failure_sha": "23dceb0",
+            "last_success_sha": "d189a0e",
+            "repo": "ament/ament_index"
+          },
+          {
+            "compare_url": "https://github.com/ament/ament_lint/compare/b5d7e0f...4dee501",
+            "first_failure_sha": "4dee501",
+            "last_success_sha": "b5d7e0f",
+            "repo": "ament/ament_lint"
+          },
+          {
+            "compare_url": "https://github.com/eProsima/Fast-CDR/compare/d27228b...6dc3f35",
+            "first_failure_sha": "6dc3f35",
+            "last_success_sha": "d27228b",
+            "repo": "eProsima/Fast-CDR"
+          },
+          {
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/3b49667...5fffb06",
+            "first_failure_sha": "5fffb06",
+            "last_success_sha": "3b49667",
             "repo": "eProsima/Fast-DDS"
           },
           {
-            "compare_url": "https://github.com/gazebo-release/gz_math_vendor/compare/afed2e0...fc2b422",
-            "first_failure_sha": "fc2b422",
-            "last_success_sha": "afed2e0",
-            "repo": "gazebo-release/gz_math_vendor"
+            "compare_url": "https://github.com/eclipse-cyclonedds/cyclonedds/compare/e54e991...c6fbafb",
+            "first_failure_sha": "c6fbafb",
+            "last_success_sha": "e54e991",
+            "repo": "eclipse-cyclonedds/cyclonedds"
           },
           {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/36f764e...3a6eb85",
-            "first_failure_sha": "3a6eb85",
-            "last_success_sha": "36f764e",
+            "compare_url": "https://github.com/ros-perception/image_common/compare/f43f0cf...05abba5",
+            "first_failure_sha": "05abba5",
+            "last_success_sha": "f43f0cf",
             "repo": "ros-perception/image_common"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/4a45288...4d8a7f9",
-            "first_failure_sha": "4d8a7f9",
-            "last_success_sha": "4a45288",
+            "compare_url": "https://github.com/ros-perception/laser_geometry/compare/47954dc...05ced07",
+            "first_failure_sha": "05ced07",
+            "last_success_sha": "47954dc",
+            "repo": "ros-perception/laser_geometry"
+          },
+          {
+            "compare_url": "https://github.com/ros-planning/navigation_msgs/compare/ba5e669...b8bdf35",
+            "first_failure_sha": "b8bdf35",
+            "last_success_sha": "ba5e669",
+            "repo": "ros-planning/navigation_msgs"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+            "first_failure_sha": "b25aff3",
+            "last_success_sha": "c292bd3",
+            "repo": "ros-visualization/python_qt_binding"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/12867af...8a7b9b6",
+            "first_failure_sha": "8a7b9b6",
+            "last_success_sha": "12867af",
+            "repo": "ros-visualization/qt_gui_core"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+            "first_failure_sha": "eacb5e0",
+            "last_success_sha": "bc11056",
+            "repo": "ros-visualization/rqt"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...5effc07",
+            "first_failure_sha": "5effc07",
+            "last_success_sha": "e469bf6",
             "repo": "ros-visualization/rqt_bag"
           },
           {
-            "compare_url": "https://github.com/ros2/geometry2/compare/f72bbba...55938bf",
-            "first_failure_sha": "55938bf",
-            "last_success_sha": "f72bbba",
+            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+            "first_failure_sha": "7d534f0",
+            "last_success_sha": "05a5c4e",
+            "repo": "ros2/common_interfaces"
+          },
+          {
+            "compare_url": "https://github.com/ros2/demos/compare/40461d6...092e426",
+            "first_failure_sha": "092e426",
+            "last_success_sha": "40461d6",
+            "repo": "ros2/demos"
+          },
+          {
+            "compare_url": "https://github.com/ros2/geometry2/compare/183399c...dfeb02d",
+            "first_failure_sha": "dfeb02d",
+            "last_success_sha": "183399c",
             "repo": "ros2/geometry2"
           },
           {
-            "compare_url": "https://github.com/ros2/message_filters/compare/4879de0...ddebe50",
-            "first_failure_sha": "ddebe50",
-            "last_success_sha": "4879de0",
+            "compare_url": "https://github.com/ros2/launch/compare/743d8fe...879edbd",
+            "first_failure_sha": "879edbd",
+            "last_success_sha": "743d8fe",
+            "repo": "ros2/launch"
+          },
+          {
+            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...808a7d7",
+            "first_failure_sha": "808a7d7",
+            "last_success_sha": "c0a48e8",
+            "repo": "ros2/launch_ros"
+          },
+          {
+            "compare_url": "https://github.com/ros2/message_filters/compare/e123e17...3ba3fc9",
+            "first_failure_sha": "3ba3fc9",
+            "last_success_sha": "e123e17",
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/c37e99d...b08d816",
-            "first_failure_sha": "b08d816",
-            "last_success_sha": "c37e99d",
+            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...eb69bbc",
+            "first_failure_sha": "eb69bbc",
+            "last_success_sha": "24eab4e",
+            "repo": "ros2/rcl"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rclcpp/compare/917c124...979ebaf",
+            "first_failure_sha": "979ebaf",
+            "last_success_sha": "917c124",
             "repo": "ros2/rclcpp"
           },
           {
-            "compare_url": "https://github.com/ros2/rclpy/compare/c65ac91...8e72e8f",
-            "first_failure_sha": "8e72e8f",
-            "last_success_sha": "c65ac91",
+            "compare_url": "https://github.com/ros2/rclpy/compare/5cc4d94...cc2148f",
+            "first_failure_sha": "cc2148f",
+            "last_success_sha": "5cc4d94",
             "repo": "ros2/rclpy"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/1895dbe...86686e2",
-            "first_failure_sha": "86686e2",
-            "last_success_sha": "1895dbe",
+            "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+            "first_failure_sha": "106ae9c",
+            "last_success_sha": "8b4a13d",
+            "repo": "ros2/rcutils"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...1247b0f",
+            "first_failure_sha": "1247b0f",
+            "last_success_sha": "52f946e",
+            "repo": "ros2/rmw"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...2aca2ce",
+            "first_failure_sha": "2aca2ce",
+            "last_success_sha": "3d227c5",
+            "repo": "ros2/rmw_connextdds"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...5a469bc",
+            "first_failure_sha": "5a469bc",
+            "last_success_sha": "13fc156",
+            "repo": "ros2/rmw_cyclonedds"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...7e24ed8",
+            "first_failure_sha": "7e24ed8",
+            "last_success_sha": "06b0549",
             "repo": "ros2/rmw_fastrtps"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/ca037e7...df027c0",
-            "first_failure_sha": "df027c0",
-            "last_success_sha": "ca037e7",
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...1b9653c",
+            "first_failure_sha": "1b9653c",
+            "last_success_sha": "e3fbd05",
             "repo": "ros2/rmw_implementation"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c49176d...407b15f",
-            "first_failure_sha": "407b15f",
-            "last_success_sha": "c49176d",
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/23ac40e...5ceb831",
+            "first_failure_sha": "5ceb831",
+            "last_success_sha": "23ac40e",
             "repo": "ros2/rmw_zenoh"
           },
           {
-            "compare_url": "https://github.com/ros2/rviz/compare/ee334f8...ce31388",
-            "first_failure_sha": "ce31388",
-            "last_success_sha": "ee334f8",
+            "compare_url": "https://github.com/ros2/ros2_tracing/compare/2b880a7...4c84a5e",
+            "first_failure_sha": "4c84a5e",
+            "last_success_sha": "2b880a7",
+            "repo": "ros2/ros2_tracing"
+          },
+          {
+            "compare_url": "https://github.com/ros2/ros2cli/compare/254072b...2b11ee9",
+            "first_failure_sha": "2b11ee9",
+            "last_success_sha": "254072b",
+            "repo": "ros2/ros2cli"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...0942077",
+            "first_failure_sha": "0942077",
+            "last_success_sha": "c73ae2d",
+            "repo": "ros2/rosbag2"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosidl/compare/b58428d...514557d",
+            "first_failure_sha": "514557d",
+            "last_success_sha": "b58428d",
+            "repo": "ros2/rosidl"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosidl_python/compare/f0da496...e883f57",
+            "first_failure_sha": "e883f57",
+            "last_success_sha": "f0da496",
+            "repo": "ros2/rosidl_python"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+            "first_failure_sha": "e3460a0",
+            "last_success_sha": "1007b1f",
+            "repo": "ros2/rosidl_runtime_py"
+          },
+          {
+            "compare_url": "https://github.com/ros2/rviz/compare/4018d0e...87f7217",
+            "first_failure_sha": "87f7217",
+            "last_success_sha": "4018d0e",
             "repo": "ros2/rviz"
           },
           {
-            "compare_url": "https://github.com/ros2/yaml_cpp_vendor/compare/5d8f1a3...c51a8dd",
-            "first_failure_sha": "c51a8dd",
-            "last_success_sha": "5d8f1a3",
-            "repo": "ros2/yaml_cpp_vendor"
+            "compare_url": "https://github.com/ros2/system_tests/compare/99cb43f...cd6ea5d",
+            "first_failure_sha": "cd6ea5d",
+            "last_success_sha": "99cb43f",
+            "repo": "ros2/system_tests"
+          },
+          {
+            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+            "first_failure_sha": "aefd9a0",
+            "last_success_sha": "50c837e",
+            "repo": "ros2/urdf"
+          },
+          {
+            "compare_url": "https://github.com/ros/class_loader/compare/8ff2b90...c7e19b1",
+            "first_failure_sha": "c7e19b1",
+            "last_success_sha": "8ff2b90",
+            "repo": "ros/class_loader"
+          },
+          {
+            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...917c177",
+            "first_failure_sha": "917c177",
+            "last_success_sha": "1e05af4",
+            "repo": "ros/pluginlib"
+          },
+          {
+            "compare_url": "https://github.com/ros/resource_retriever/compare/e8bbc19...48dd416",
+            "first_failure_sha": "48dd416",
+            "last_success_sha": "e8bbc19",
+            "repo": "ros/resource_retriever"
           }
         ],
-        "test_name": "projectroot.tf2_ros_test_message_filter"
+        "test_name": "rcl.WaitSetTestFixture.negative_timeout"
       },
       {
         "affected_platforms": [
@@ -9270,8 +7346,8 @@ window.DASHBOARD_DATA = {
           }
         ],
         "consecutive_failures": 2,
-        "first_seen_date": "2026-11-30",
-        "group_size": 6,
+        "first_seen_date": "2026-12-01",
+        "group_size": 9,
         "grouped_tests": [
           {
             "affected_platforms": [
@@ -9281,21 +7357,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-11-30",
+            "first_seen_date": "2026-12-02",
             "job_name": "Rci__nightly-debug_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -9305,10 +7381,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -9317,33 +7399,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -9353,21 +7429,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -9377,21 +7453,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -9401,56 +7477,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -9467,9 +7543,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -9495,21 +7571,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-11-30",
+            "first_seen_date": "2026-12-01",
             "job_name": "Rci__nightly-release_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -9519,10 +7595,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -9531,33 +7613,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -9567,21 +7643,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -9591,21 +7667,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -9615,56 +7691,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -9681,9 +7757,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -9709,21 +7785,235 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-12-01",
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_linux-aarch64_debug",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
+            "package": "test_rmw_implementation",
+            "suspect_commits": [
+              {
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
+                "last_success_sha": "daf9116",
+                "repo": "eProsima/Fast-DDS"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
+                "first_failure_sha": "05abba5",
+                "last_success_sha": "cc7ee1f",
+                "repo": "ros-perception/image_common"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
+                "first_failure_sha": "05ced07",
+                "last_success_sha": "35584c5",
+                "repo": "ros-perception/laser_geometry"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
+                "last_success_sha": "c292bd3",
+                "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+                "first_failure_sha": "eacb5e0",
+                "last_success_sha": "bc11056",
+                "repo": "ros-visualization/rqt"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
+                "repo": "ros-visualization/rqt_bag"
+              },
+              {
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
+                "last_success_sha": "9157bdc",
+                "repo": "ros/class_loader"
+              },
+              {
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
+                "repo": "ros/pluginlib"
+              },
+              {
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
+                "first_failure_sha": "7d534f0",
+                "last_success_sha": "832de8e",
+                "repo": "ros2/common_interfaces"
+              },
+              {
+                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
+                "first_failure_sha": "092e426",
+                "last_success_sha": "57b55c5",
+                "repo": "ros2/demos"
+              },
+              {
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
+                "first_failure_sha": "dfeb02d",
+                "last_success_sha": "4c35ce9",
+                "repo": "ros2/geometry2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
+                "last_success_sha": "38756e9",
+                "repo": "ros2/launch"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
+                "first_failure_sha": "e1a3c17",
+                "last_success_sha": "55a7767",
+                "repo": "ros2/launch_ros"
+              },
+              {
+                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
+                "first_failure_sha": "7f0a818",
+                "last_success_sha": "c4ba6ec",
+                "repo": "ros2/message_filters"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
+                "repo": "ros2/rcl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
+                "first_failure_sha": "697088e",
+                "last_success_sha": "3d91c3b",
+                "repo": "ros2/rclcpp"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
+                "first_failure_sha": "cc2148f",
+                "last_success_sha": "70f8721",
+                "repo": "ros2/rclpy"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+                "first_failure_sha": "106ae9c",
+                "last_success_sha": "8b4a13d",
+                "repo": "ros2/rcutils"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
+                "repo": "ros2/rmw"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
+                "repo": "ros2/rmw_connextdds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
+                "repo": "ros2/rmw_cyclonedds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
+                "repo": "ros2/rmw_fastrtps"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
+                "repo": "ros2/rmw_implementation"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
+                "repo": "ros2/rmw_zenoh"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
+                "repo": "ros2/ros2cli"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
+                "repo": "ros2/rosbag2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
+                "last_success_sha": "09658f1",
+                "repo": "ros2/rosidl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
+                "first_failure_sha": "e883f57",
+                "last_success_sha": "807b238",
+                "repo": "ros2/rosidl_python"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+                "first_failure_sha": "e3460a0",
+                "last_success_sha": "1007b1f",
+                "repo": "ros2/rosidl_runtime_py"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
+                "first_failure_sha": "25dc3ab",
+                "last_success_sha": "dc3937f",
+                "repo": "ros2/rviz"
+              },
+              {
+                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
+                "first_failure_sha": "cd6ea5d",
+                "last_success_sha": "0bac83b",
+                "repo": "ros2/system_tests"
+              },
+              {
+                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+                "first_failure_sha": "aefd9a0",
+                "last_success_sha": "50c837e",
+                "repo": "ros2/urdf"
+              }
+            ],
+            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets"
+          },
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "linux"
+              }
+            ],
+            "consecutive_failures": 2,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux-aarch64_release",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -9733,10 +8023,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -9745,33 +8041,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -9781,21 +8071,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -9805,21 +8095,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -9829,56 +8119,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -9895,9 +8185,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -9923,21 +8213,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-12-01",
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux-aarch64_repeated",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -9947,10 +8237,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -9959,33 +8255,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -9995,21 +8285,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -10019,21 +8309,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -10043,56 +8333,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -10109,9 +8399,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -10137,21 +8427,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-12-01",
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux_debug",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -10161,10 +8451,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -10173,33 +8469,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -10209,21 +8499,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -10233,21 +8523,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -10257,56 +8547,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -10323,9 +8613,223 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
+                "repo": "ros2/rviz"
+              },
+              {
+                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
+                "first_failure_sha": "cd6ea5d",
+                "last_success_sha": "0bac83b",
+                "repo": "ros2/system_tests"
+              },
+              {
+                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+                "first_failure_sha": "aefd9a0",
+                "last_success_sha": "50c837e",
+                "repo": "ros2/urdf"
+              }
+            ],
+            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets"
+          },
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "consecutive_failures": 2,
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_linux_repeated",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
+            "package": "test_rmw_implementation",
+            "suspect_commits": [
+              {
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
+                "last_success_sha": "daf9116",
+                "repo": "eProsima/Fast-DDS"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
+                "first_failure_sha": "05abba5",
+                "last_success_sha": "cc7ee1f",
+                "repo": "ros-perception/image_common"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
+                "first_failure_sha": "05ced07",
+                "last_success_sha": "35584c5",
+                "repo": "ros-perception/laser_geometry"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
+                "last_success_sha": "c292bd3",
+                "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+                "first_failure_sha": "eacb5e0",
+                "last_success_sha": "bc11056",
+                "repo": "ros-visualization/rqt"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
+                "repo": "ros-visualization/rqt_bag"
+              },
+              {
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
+                "last_success_sha": "9157bdc",
+                "repo": "ros/class_loader"
+              },
+              {
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
+                "repo": "ros/pluginlib"
+              },
+              {
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
+                "first_failure_sha": "7d534f0",
+                "last_success_sha": "832de8e",
+                "repo": "ros2/common_interfaces"
+              },
+              {
+                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
+                "first_failure_sha": "092e426",
+                "last_success_sha": "57b55c5",
+                "repo": "ros2/demos"
+              },
+              {
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
+                "first_failure_sha": "dfeb02d",
+                "last_success_sha": "4c35ce9",
+                "repo": "ros2/geometry2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
+                "last_success_sha": "38756e9",
+                "repo": "ros2/launch"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
+                "first_failure_sha": "e1a3c17",
+                "last_success_sha": "55a7767",
+                "repo": "ros2/launch_ros"
+              },
+              {
+                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
+                "first_failure_sha": "7f0a818",
+                "last_success_sha": "c4ba6ec",
+                "repo": "ros2/message_filters"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
+                "repo": "ros2/rcl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
+                "first_failure_sha": "697088e",
+                "last_success_sha": "3d91c3b",
+                "repo": "ros2/rclcpp"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
+                "first_failure_sha": "cc2148f",
+                "last_success_sha": "70f8721",
+                "repo": "ros2/rclpy"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+                "first_failure_sha": "106ae9c",
+                "last_success_sha": "8b4a13d",
+                "repo": "ros2/rcutils"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
+                "repo": "ros2/rmw"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
+                "repo": "ros2/rmw_connextdds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
+                "repo": "ros2/rmw_cyclonedds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
+                "repo": "ros2/rmw_fastrtps"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
+                "repo": "ros2/rmw_implementation"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
+                "repo": "ros2/rmw_zenoh"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
+                "repo": "ros2/ros2cli"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
+                "repo": "ros2/rosbag2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
+                "last_success_sha": "09658f1",
+                "repo": "ros2/rosidl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
+                "first_failure_sha": "e883f57",
+                "last_success_sha": "807b238",
+                "repo": "ros2/rosidl_python"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+                "first_failure_sha": "e3460a0",
+                "last_success_sha": "1007b1f",
+                "repo": "ros2/rosidl_runtime_py"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
+                "first_failure_sha": "25dc3ab",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -10351,21 +8855,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_win_rep",
-            "linked_issue": null,
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_win_rel",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -10375,10 +8879,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -10387,33 +8897,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -10423,21 +8927,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -10447,21 +8951,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -10471,56 +8975,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -10537,9 +9041,223 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
+                "repo": "ros2/rviz"
+              },
+              {
+                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
+                "first_failure_sha": "cd6ea5d",
+                "last_success_sha": "0bac83b",
+                "repo": "ros2/system_tests"
+              },
+              {
+                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+                "first_failure_sha": "aefd9a0",
+                "last_success_sha": "50c837e",
+                "repo": "ros2/urdf"
+              }
+            ],
+            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets"
+          },
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "consecutive_failures": 2,
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_win_rep",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
+            "package": "test_rmw_implementation",
+            "suspect_commits": [
+              {
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
+                "last_success_sha": "daf9116",
+                "repo": "eProsima/Fast-DDS"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
+                "first_failure_sha": "05abba5",
+                "last_success_sha": "cc7ee1f",
+                "repo": "ros-perception/image_common"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
+                "first_failure_sha": "05ced07",
+                "last_success_sha": "35584c5",
+                "repo": "ros-perception/laser_geometry"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
+                "last_success_sha": "c292bd3",
+                "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+                "first_failure_sha": "eacb5e0",
+                "last_success_sha": "bc11056",
+                "repo": "ros-visualization/rqt"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
+                "repo": "ros-visualization/rqt_bag"
+              },
+              {
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
+                "last_success_sha": "9157bdc",
+                "repo": "ros/class_loader"
+              },
+              {
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
+                "repo": "ros/pluginlib"
+              },
+              {
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
+                "first_failure_sha": "7d534f0",
+                "last_success_sha": "832de8e",
+                "repo": "ros2/common_interfaces"
+              },
+              {
+                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
+                "first_failure_sha": "092e426",
+                "last_success_sha": "57b55c5",
+                "repo": "ros2/demos"
+              },
+              {
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
+                "first_failure_sha": "dfeb02d",
+                "last_success_sha": "4c35ce9",
+                "repo": "ros2/geometry2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
+                "last_success_sha": "38756e9",
+                "repo": "ros2/launch"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
+                "first_failure_sha": "e1a3c17",
+                "last_success_sha": "55a7767",
+                "repo": "ros2/launch_ros"
+              },
+              {
+                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
+                "first_failure_sha": "7f0a818",
+                "last_success_sha": "c4ba6ec",
+                "repo": "ros2/message_filters"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
+                "repo": "ros2/rcl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
+                "first_failure_sha": "697088e",
+                "last_success_sha": "3d91c3b",
+                "repo": "ros2/rclcpp"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
+                "first_failure_sha": "cc2148f",
+                "last_success_sha": "70f8721",
+                "repo": "ros2/rclpy"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+                "first_failure_sha": "106ae9c",
+                "last_success_sha": "8b4a13d",
+                "repo": "ros2/rcutils"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
+                "repo": "ros2/rmw"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
+                "repo": "ros2/rmw_connextdds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
+                "repo": "ros2/rmw_cyclonedds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
+                "repo": "ros2/rmw_fastrtps"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
+                "repo": "ros2/rmw_implementation"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
+                "repo": "ros2/rmw_zenoh"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
+                "repo": "ros2/ros2cli"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
+                "repo": "ros2/rosbag2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
+                "last_success_sha": "09658f1",
+                "repo": "ros2/rosidl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
+                "first_failure_sha": "e883f57",
+                "last_success_sha": "807b238",
+                "repo": "ros2/rosidl_python"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+                "first_failure_sha": "e3460a0",
+                "last_success_sha": "1007b1f",
+                "repo": "ros2/rosidl_runtime_py"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
+                "first_failure_sha": "25dc3ab",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -10562,24 +9280,27 @@ window.DASHBOARD_DATA = {
         "job_names": [
           "Rci__nightly-debug_ubuntu_resolute_amd64",
           "Rci__nightly-release_ubuntu_resolute_amd64",
+          "nightly_linux-aarch64_debug",
           "nightly_linux-aarch64_release",
           "nightly_linux-aarch64_repeated",
           "nightly_linux_debug",
+          "nightly_linux_repeated",
+          "nightly_win_rel",
           "nightly_win_rep"
         ],
-        "linked_issue": null,
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
         "package": "test_rmw_implementation",
         "suspect_commits": [
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+            "first_failure_sha": "5fffb06",
             "last_success_sha": "daf9116",
             "repo": "eProsima/Fast-DDS"
           },
           {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+            "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
             "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
+            "last_success_sha": "cc7ee1f",
             "repo": "ros-perception/image_common"
           },
           {
@@ -10589,10 +9310,16 @@ window.DASHBOARD_DATA = {
             "repo": "ros-perception/laser_geometry"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
+            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+            "first_failure_sha": "b25aff3",
             "last_success_sha": "c292bd3",
             "repo": "ros-visualization/python_qt_binding"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+            "first_failure_sha": "8a7b9b6",
+            "last_success_sha": "a47bbe4",
+            "repo": "ros-visualization/qt_gui_core"
           },
           {
             "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -10601,33 +9328,27 @@ window.DASHBOARD_DATA = {
             "repo": "ros-visualization/rqt"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+            "first_failure_sha": "13fe400",
+            "last_success_sha": "dedc783",
             "repo": "ros-visualization/rqt_bag"
           },
           {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
+            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+            "first_failure_sha": "c7e19b1",
             "last_success_sha": "9157bdc",
             "repo": "ros/class_loader"
           },
           {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
+            "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+            "first_failure_sha": "917c177",
+            "last_success_sha": "1435db9",
             "repo": "ros/pluginlib"
           },
           {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+            "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
             "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
+            "last_success_sha": "832de8e",
             "repo": "ros2/common_interfaces"
           },
           {
@@ -10637,21 +9358,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/demos"
           },
           {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+            "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
             "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
+            "last_success_sha": "4c35ce9",
             "repo": "ros2/geometry2"
           },
           {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
+            "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+            "first_failure_sha": "879edbd",
             "last_success_sha": "38756e9",
             "repo": "ros2/launch"
           },
           {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+            "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
             "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
+            "last_success_sha": "55a7767",
             "repo": "ros2/launch_ros"
           },
           {
@@ -10661,21 +9382,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
+            "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+            "first_failure_sha": "eb69bbc",
+            "last_success_sha": "60900d2",
             "repo": "ros2/rcl"
           },
           {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+            "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
             "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
+            "last_success_sha": "3d91c3b",
             "repo": "ros2/rclcpp"
           },
           {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+            "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
             "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
+            "last_success_sha": "70f8721",
             "repo": "ros2/rclpy"
           },
           {
@@ -10685,56 +9406,56 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rcutils"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
+            "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+            "first_failure_sha": "1247b0f",
+            "last_success_sha": "3bb9e87",
             "repo": "ros2/rmw"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+            "first_failure_sha": "2aca2ce",
+            "last_success_sha": "099ec51",
             "repo": "ros2/rmw_connextdds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+            "first_failure_sha": "5a469bc",
+            "last_success_sha": "e6dcc85",
             "repo": "ros2/rmw_cyclonedds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+            "first_failure_sha": "7e24ed8",
+            "last_success_sha": "dfb9dfb",
             "repo": "ros2/rmw_fastrtps"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+            "first_failure_sha": "1b9653c",
+            "last_success_sha": "773b517",
             "repo": "ros2/rmw_implementation"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+            "first_failure_sha": "5ceb831",
+            "last_success_sha": "c51b302",
             "repo": "ros2/rmw_zenoh"
           },
           {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
+            "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+            "first_failure_sha": "2b11ee9",
+            "last_success_sha": "3fe3eee",
             "repo": "ros2/ros2cli"
           },
           {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
+            "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+            "first_failure_sha": "8b69733",
+            "last_success_sha": "0b73274",
             "repo": "ros2/rosbag2"
           },
           {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
+            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+            "first_failure_sha": "bf0a193",
             "last_success_sha": "09658f1",
             "repo": "ros2/rosidl"
           },
@@ -10751,9 +9472,9 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rosidl_runtime_py"
           },
           {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+            "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
             "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
+            "last_success_sha": "dc3937f",
             "repo": "ros2/rviz"
           },
           {
@@ -10787,8 +9508,8 @@ window.DASHBOARD_DATA = {
           }
         ],
         "consecutive_failures": 2,
-        "first_seen_date": "2026-11-30",
-        "group_size": 6,
+        "first_seen_date": "2026-12-01",
+        "group_size": 9,
         "grouped_tests": [
           {
             "affected_platforms": [
@@ -10798,21 +9519,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-11-30",
+            "first_seen_date": "2026-12-02",
             "job_name": "Rci__nightly-debug_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -10822,10 +9543,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -10834,33 +9561,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -10870,21 +9591,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -10894,21 +9615,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -10918,56 +9639,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -10984,9 +9705,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -11012,21 +9733,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-11-30",
+            "first_seen_date": "2026-12-01",
             "job_name": "Rci__nightly-release_ubuntu_resolute_amd64",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -11036,10 +9757,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -11048,33 +9775,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -11084,21 +9805,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -11108,21 +9829,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -11132,56 +9853,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -11198,9 +9919,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -11226,21 +9947,235 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-12-01",
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_linux-aarch64_debug",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
+            "package": "test_rmw_implementation",
+            "suspect_commits": [
+              {
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
+                "last_success_sha": "daf9116",
+                "repo": "eProsima/Fast-DDS"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
+                "first_failure_sha": "05abba5",
+                "last_success_sha": "cc7ee1f",
+                "repo": "ros-perception/image_common"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
+                "first_failure_sha": "05ced07",
+                "last_success_sha": "35584c5",
+                "repo": "ros-perception/laser_geometry"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
+                "last_success_sha": "c292bd3",
+                "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+                "first_failure_sha": "eacb5e0",
+                "last_success_sha": "bc11056",
+                "repo": "ros-visualization/rqt"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
+                "repo": "ros-visualization/rqt_bag"
+              },
+              {
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
+                "last_success_sha": "9157bdc",
+                "repo": "ros/class_loader"
+              },
+              {
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
+                "repo": "ros/pluginlib"
+              },
+              {
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
+                "first_failure_sha": "7d534f0",
+                "last_success_sha": "832de8e",
+                "repo": "ros2/common_interfaces"
+              },
+              {
+                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
+                "first_failure_sha": "092e426",
+                "last_success_sha": "57b55c5",
+                "repo": "ros2/demos"
+              },
+              {
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
+                "first_failure_sha": "dfeb02d",
+                "last_success_sha": "4c35ce9",
+                "repo": "ros2/geometry2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
+                "last_success_sha": "38756e9",
+                "repo": "ros2/launch"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
+                "first_failure_sha": "e1a3c17",
+                "last_success_sha": "55a7767",
+                "repo": "ros2/launch_ros"
+              },
+              {
+                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
+                "first_failure_sha": "7f0a818",
+                "last_success_sha": "c4ba6ec",
+                "repo": "ros2/message_filters"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
+                "repo": "ros2/rcl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
+                "first_failure_sha": "697088e",
+                "last_success_sha": "3d91c3b",
+                "repo": "ros2/rclcpp"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
+                "first_failure_sha": "cc2148f",
+                "last_success_sha": "70f8721",
+                "repo": "ros2/rclpy"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+                "first_failure_sha": "106ae9c",
+                "last_success_sha": "8b4a13d",
+                "repo": "ros2/rcutils"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
+                "repo": "ros2/rmw"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
+                "repo": "ros2/rmw_connextdds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
+                "repo": "ros2/rmw_cyclonedds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
+                "repo": "ros2/rmw_fastrtps"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
+                "repo": "ros2/rmw_implementation"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
+                "repo": "ros2/rmw_zenoh"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
+                "repo": "ros2/ros2cli"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
+                "repo": "ros2/rosbag2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
+                "last_success_sha": "09658f1",
+                "repo": "ros2/rosidl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
+                "first_failure_sha": "e883f57",
+                "last_success_sha": "807b238",
+                "repo": "ros2/rosidl_python"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+                "first_failure_sha": "e3460a0",
+                "last_success_sha": "1007b1f",
+                "repo": "ros2/rosidl_runtime_py"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
+                "first_failure_sha": "25dc3ab",
+                "last_success_sha": "dc3937f",
+                "repo": "ros2/rviz"
+              },
+              {
+                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
+                "first_failure_sha": "cd6ea5d",
+                "last_success_sha": "0bac83b",
+                "repo": "ros2/system_tests"
+              },
+              {
+                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+                "first_failure_sha": "aefd9a0",
+                "last_success_sha": "50c837e",
+                "repo": "ros2/urdf"
+              }
+            ],
+            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets"
+          },
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "linux"
+              }
+            ],
+            "consecutive_failures": 2,
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux-aarch64_release",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -11250,10 +10185,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -11262,33 +10203,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -11298,21 +10233,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -11322,21 +10257,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -11346,56 +10281,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -11412,9 +10347,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -11440,21 +10375,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-12-01",
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux-aarch64_repeated",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -11464,10 +10399,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -11476,33 +10417,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -11512,21 +10447,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -11536,21 +10471,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -11560,56 +10495,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -11626,9 +10561,9 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -11654,21 +10589,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-12-01",
+            "first_seen_date": "2026-12-02",
             "job_name": "nightly_linux_debug",
-            "linked_issue": null,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -11678,10 +10613,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -11690,33 +10631,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -11726,21 +10661,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -11750,21 +10685,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -11774,56 +10709,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -11840,9 +10775,223 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
+                "repo": "ros2/rviz"
+              },
+              {
+                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
+                "first_failure_sha": "cd6ea5d",
+                "last_success_sha": "0bac83b",
+                "repo": "ros2/system_tests"
+              },
+              {
+                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+                "first_failure_sha": "aefd9a0",
+                "last_success_sha": "50c837e",
+                "repo": "ros2/urdf"
+              }
+            ],
+            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets"
+          },
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "consecutive_failures": 2,
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_linux_repeated",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
+            "package": "test_rmw_implementation",
+            "suspect_commits": [
+              {
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
+                "last_success_sha": "daf9116",
+                "repo": "eProsima/Fast-DDS"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
+                "first_failure_sha": "05abba5",
+                "last_success_sha": "cc7ee1f",
+                "repo": "ros-perception/image_common"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
+                "first_failure_sha": "05ced07",
+                "last_success_sha": "35584c5",
+                "repo": "ros-perception/laser_geometry"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
+                "last_success_sha": "c292bd3",
+                "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+                "first_failure_sha": "eacb5e0",
+                "last_success_sha": "bc11056",
+                "repo": "ros-visualization/rqt"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
+                "repo": "ros-visualization/rqt_bag"
+              },
+              {
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
+                "last_success_sha": "9157bdc",
+                "repo": "ros/class_loader"
+              },
+              {
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
+                "repo": "ros/pluginlib"
+              },
+              {
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
+                "first_failure_sha": "7d534f0",
+                "last_success_sha": "832de8e",
+                "repo": "ros2/common_interfaces"
+              },
+              {
+                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
+                "first_failure_sha": "092e426",
+                "last_success_sha": "57b55c5",
+                "repo": "ros2/demos"
+              },
+              {
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
+                "first_failure_sha": "dfeb02d",
+                "last_success_sha": "4c35ce9",
+                "repo": "ros2/geometry2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
+                "last_success_sha": "38756e9",
+                "repo": "ros2/launch"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
+                "first_failure_sha": "e1a3c17",
+                "last_success_sha": "55a7767",
+                "repo": "ros2/launch_ros"
+              },
+              {
+                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
+                "first_failure_sha": "7f0a818",
+                "last_success_sha": "c4ba6ec",
+                "repo": "ros2/message_filters"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
+                "repo": "ros2/rcl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
+                "first_failure_sha": "697088e",
+                "last_success_sha": "3d91c3b",
+                "repo": "ros2/rclcpp"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
+                "first_failure_sha": "cc2148f",
+                "last_success_sha": "70f8721",
+                "repo": "ros2/rclpy"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+                "first_failure_sha": "106ae9c",
+                "last_success_sha": "8b4a13d",
+                "repo": "ros2/rcutils"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
+                "repo": "ros2/rmw"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
+                "repo": "ros2/rmw_connextdds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
+                "repo": "ros2/rmw_cyclonedds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
+                "repo": "ros2/rmw_fastrtps"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
+                "repo": "ros2/rmw_implementation"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
+                "repo": "ros2/rmw_zenoh"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
+                "repo": "ros2/ros2cli"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
+                "repo": "ros2/rosbag2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
+                "last_success_sha": "09658f1",
+                "repo": "ros2/rosidl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
+                "first_failure_sha": "e883f57",
+                "last_success_sha": "807b238",
+                "repo": "ros2/rosidl_python"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+                "first_failure_sha": "e3460a0",
+                "last_success_sha": "1007b1f",
+                "repo": "ros2/rosidl_runtime_py"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
+                "first_failure_sha": "25dc3ab",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -11868,21 +11017,21 @@ window.DASHBOARD_DATA = {
               }
             ],
             "consecutive_failures": 2,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_win_rep",
-            "linked_issue": null,
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_win_rel",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
             "package": "test_rmw_implementation",
             "suspect_commits": [
               {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-                "first_failure_sha": "0f1fcd3",
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
                 "last_success_sha": "daf9116",
                 "repo": "eProsima/Fast-DDS"
               },
               {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
                 "first_failure_sha": "05abba5",
-                "last_success_sha": "5e0d660",
+                "last_success_sha": "cc7ee1f",
                 "repo": "ros-perception/image_common"
               },
               {
@@ -11892,10 +11041,16 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-perception/laser_geometry"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-                "first_failure_sha": "a904652",
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
                 "last_success_sha": "c292bd3",
                 "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
               },
               {
                 "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -11904,33 +11059,27 @@ window.DASHBOARD_DATA = {
                 "repo": "ros-visualization/rqt"
               },
               {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-                "first_failure_sha": "798f437",
-                "last_success_sha": "2fc5793",
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
                 "repo": "ros-visualization/rqt_bag"
               },
               {
-                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-                "first_failure_sha": "06192c1",
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
                 "last_success_sha": "9157bdc",
                 "repo": "ros/class_loader"
               },
               {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-                "first_failure_sha": "1435db9",
-                "last_success_sha": "1e05af4",
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
                 "repo": "ros/pluginlib"
               },
               {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "03929f2",
-                "repo": "ros/resource_retriever"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
                 "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
+                "last_success_sha": "832de8e",
                 "repo": "ros2/common_interfaces"
               },
               {
@@ -11940,21 +11089,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/demos"
               },
               {
-                "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
                 "first_failure_sha": "dfeb02d",
-                "last_success_sha": "9154e82",
+                "last_success_sha": "4c35ce9",
                 "repo": "ros2/geometry2"
               },
               {
-                "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-                "first_failure_sha": "759a2f6",
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
                 "last_success_sha": "38756e9",
                 "repo": "ros2/launch"
               },
               {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
                 "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
+                "last_success_sha": "55a7767",
                 "repo": "ros2/launch_ros"
               },
               {
@@ -11964,21 +11113,21 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/message_filters"
               },
               {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-                "first_failure_sha": "5f252cf",
-                "last_success_sha": "24eab4e",
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
                 "repo": "ros2/rcl"
               },
               {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
                 "first_failure_sha": "697088e",
-                "last_success_sha": "8d494e1",
+                "last_success_sha": "3d91c3b",
                 "repo": "ros2/rclcpp"
               },
               {
-                "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
                 "first_failure_sha": "cc2148f",
-                "last_success_sha": "a3b18dd",
+                "last_success_sha": "70f8721",
                 "repo": "ros2/rclpy"
               },
               {
@@ -11988,56 +11137,56 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rcutils"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-                "first_failure_sha": "3bb9e87",
-                "last_success_sha": "52f946e",
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
                 "repo": "ros2/rmw"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-                "first_failure_sha": "ddf5472",
-                "last_success_sha": "3d227c5",
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
                 "repo": "ros2/rmw_connextdds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-                "first_failure_sha": "546bd02",
-                "last_success_sha": "13fc156",
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
                 "repo": "ros2/rmw_cyclonedds"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-                "first_failure_sha": "dfb9dfb",
-                "last_success_sha": "91b33be",
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
                 "repo": "ros2/rmw_fastrtps"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-                "first_failure_sha": "c2d6b68",
-                "last_success_sha": "e3fbd05",
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
                 "repo": "ros2/rmw_implementation"
               },
               {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-                "first_failure_sha": "c51b302",
-                "last_success_sha": "5a2ea36",
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
                 "repo": "ros2/rmw_zenoh"
               },
               {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-                "first_failure_sha": "1bc6a68",
-                "last_success_sha": "562c1eb",
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
                 "repo": "ros2/ros2cli"
               },
               {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-                "first_failure_sha": "6af370a",
-                "last_success_sha": "c73ae2d",
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
                 "repo": "ros2/rosbag2"
               },
               {
-                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-                "first_failure_sha": "01e75e0",
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
                 "last_success_sha": "09658f1",
                 "repo": "ros2/rosidl"
               },
@@ -12054,9 +11203,223 @@ window.DASHBOARD_DATA = {
                 "repo": "ros2/rosidl_runtime_py"
               },
               {
-                "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
                 "first_failure_sha": "25dc3ab",
-                "last_success_sha": "55f6604",
+                "last_success_sha": "dc3937f",
+                "repo": "ros2/rviz"
+              },
+              {
+                "compare_url": "https://github.com/ros2/system_tests/compare/0bac83b...cd6ea5d",
+                "first_failure_sha": "cd6ea5d",
+                "last_success_sha": "0bac83b",
+                "repo": "ros2/system_tests"
+              },
+              {
+                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
+                "first_failure_sha": "aefd9a0",
+                "last_success_sha": "50c837e",
+                "repo": "ros2/urdf"
+              }
+            ],
+            "test_name": "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets"
+          },
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "consecutive_failures": 2,
+            "first_seen_date": "2026-12-02",
+            "job_name": "nightly_win_rep",
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
+            "package": "test_rmw_implementation",
+            "suspect_commits": [
+              {
+                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+                "first_failure_sha": "5fffb06",
+                "last_success_sha": "daf9116",
+                "repo": "eProsima/Fast-DDS"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
+                "first_failure_sha": "05abba5",
+                "last_success_sha": "cc7ee1f",
+                "repo": "ros-perception/image_common"
+              },
+              {
+                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/35584c5...05ced07",
+                "first_failure_sha": "05ced07",
+                "last_success_sha": "35584c5",
+                "repo": "ros-perception/laser_geometry"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+                "first_failure_sha": "b25aff3",
+                "last_success_sha": "c292bd3",
+                "repo": "ros-visualization/python_qt_binding"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+                "first_failure_sha": "8a7b9b6",
+                "last_success_sha": "a47bbe4",
+                "repo": "ros-visualization/qt_gui_core"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
+                "first_failure_sha": "eacb5e0",
+                "last_success_sha": "bc11056",
+                "repo": "ros-visualization/rqt"
+              },
+              {
+                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+                "first_failure_sha": "13fe400",
+                "last_success_sha": "dedc783",
+                "repo": "ros-visualization/rqt_bag"
+              },
+              {
+                "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+                "first_failure_sha": "c7e19b1",
+                "last_success_sha": "9157bdc",
+                "repo": "ros/class_loader"
+              },
+              {
+                "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+                "first_failure_sha": "917c177",
+                "last_success_sha": "1435db9",
+                "repo": "ros/pluginlib"
+              },
+              {
+                "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
+                "first_failure_sha": "7d534f0",
+                "last_success_sha": "832de8e",
+                "repo": "ros2/common_interfaces"
+              },
+              {
+                "compare_url": "https://github.com/ros2/demos/compare/57b55c5...092e426",
+                "first_failure_sha": "092e426",
+                "last_success_sha": "57b55c5",
+                "repo": "ros2/demos"
+              },
+              {
+                "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
+                "first_failure_sha": "dfeb02d",
+                "last_success_sha": "4c35ce9",
+                "repo": "ros2/geometry2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+                "first_failure_sha": "879edbd",
+                "last_success_sha": "38756e9",
+                "repo": "ros2/launch"
+              },
+              {
+                "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
+                "first_failure_sha": "e1a3c17",
+                "last_success_sha": "55a7767",
+                "repo": "ros2/launch_ros"
+              },
+              {
+                "compare_url": "https://github.com/ros2/message_filters/compare/c4ba6ec...7f0a818",
+                "first_failure_sha": "7f0a818",
+                "last_success_sha": "c4ba6ec",
+                "repo": "ros2/message_filters"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+                "first_failure_sha": "eb69bbc",
+                "last_success_sha": "60900d2",
+                "repo": "ros2/rcl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
+                "first_failure_sha": "697088e",
+                "last_success_sha": "3d91c3b",
+                "repo": "ros2/rclcpp"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
+                "first_failure_sha": "cc2148f",
+                "last_success_sha": "70f8721",
+                "repo": "ros2/rclpy"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
+                "first_failure_sha": "106ae9c",
+                "last_success_sha": "8b4a13d",
+                "repo": "ros2/rcutils"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+                "first_failure_sha": "1247b0f",
+                "last_success_sha": "3bb9e87",
+                "repo": "ros2/rmw"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+                "first_failure_sha": "2aca2ce",
+                "last_success_sha": "099ec51",
+                "repo": "ros2/rmw_connextdds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+                "first_failure_sha": "5a469bc",
+                "last_success_sha": "e6dcc85",
+                "repo": "ros2/rmw_cyclonedds"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+                "first_failure_sha": "7e24ed8",
+                "last_success_sha": "dfb9dfb",
+                "repo": "ros2/rmw_fastrtps"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+                "first_failure_sha": "1b9653c",
+                "last_success_sha": "773b517",
+                "repo": "ros2/rmw_implementation"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+                "first_failure_sha": "5ceb831",
+                "last_success_sha": "c51b302",
+                "repo": "ros2/rmw_zenoh"
+              },
+              {
+                "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+                "first_failure_sha": "2b11ee9",
+                "last_success_sha": "3fe3eee",
+                "repo": "ros2/ros2cli"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+                "first_failure_sha": "8b69733",
+                "last_success_sha": "0b73274",
+                "repo": "ros2/rosbag2"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+                "first_failure_sha": "bf0a193",
+                "last_success_sha": "09658f1",
+                "repo": "ros2/rosidl"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_python/compare/807b238...e883f57",
+                "first_failure_sha": "e883f57",
+                "last_success_sha": "807b238",
+                "repo": "ros2/rosidl_python"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
+                "first_failure_sha": "e3460a0",
+                "last_success_sha": "1007b1f",
+                "repo": "ros2/rosidl_runtime_py"
+              },
+              {
+                "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
+                "first_failure_sha": "25dc3ab",
+                "last_success_sha": "dc3937f",
                 "repo": "ros2/rviz"
               },
               {
@@ -12079,24 +11442,27 @@ window.DASHBOARD_DATA = {
         "job_names": [
           "Rci__nightly-debug_ubuntu_resolute_amd64",
           "Rci__nightly-release_ubuntu_resolute_amd64",
+          "nightly_linux-aarch64_debug",
           "nightly_linux-aarch64_release",
           "nightly_linux-aarch64_repeated",
           "nightly_linux_debug",
+          "nightly_linux_repeated",
+          "nightly_win_rel",
           "nightly_win_rep"
         ],
-        "linked_issue": null,
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/273",
         "package": "test_rmw_implementation",
         "suspect_commits": [
           {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...0f1fcd3",
-            "first_failure_sha": "0f1fcd3",
+            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/daf9116...5fffb06",
+            "first_failure_sha": "5fffb06",
             "last_success_sha": "daf9116",
             "repo": "eProsima/Fast-DDS"
           },
           {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/5e0d660...05abba5",
+            "compare_url": "https://github.com/ros-perception/image_common/compare/cc7ee1f...05abba5",
             "first_failure_sha": "05abba5",
-            "last_success_sha": "5e0d660",
+            "last_success_sha": "cc7ee1f",
             "repo": "ros-perception/image_common"
           },
           {
@@ -12106,10 +11472,16 @@ window.DASHBOARD_DATA = {
             "repo": "ros-perception/laser_geometry"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...a904652",
-            "first_failure_sha": "a904652",
+            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
+            "first_failure_sha": "b25aff3",
             "last_success_sha": "c292bd3",
             "repo": "ros-visualization/python_qt_binding"
+          },
+          {
+            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/a47bbe4...8a7b9b6",
+            "first_failure_sha": "8a7b9b6",
+            "last_success_sha": "a47bbe4",
+            "repo": "ros-visualization/qt_gui_core"
           },
           {
             "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
@@ -12118,33 +11490,27 @@ window.DASHBOARD_DATA = {
             "repo": "ros-visualization/rqt"
           },
           {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/2fc5793...798f437",
-            "first_failure_sha": "798f437",
-            "last_success_sha": "2fc5793",
+            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/dedc783...13fe400",
+            "first_failure_sha": "13fe400",
+            "last_success_sha": "dedc783",
             "repo": "ros-visualization/rqt_bag"
           },
           {
-            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...06192c1",
-            "first_failure_sha": "06192c1",
+            "compare_url": "https://github.com/ros/class_loader/compare/9157bdc...c7e19b1",
+            "first_failure_sha": "c7e19b1",
             "last_success_sha": "9157bdc",
             "repo": "ros/class_loader"
           },
           {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...1435db9",
-            "first_failure_sha": "1435db9",
-            "last_success_sha": "1e05af4",
+            "compare_url": "https://github.com/ros/pluginlib/compare/1435db9...917c177",
+            "first_failure_sha": "917c177",
+            "last_success_sha": "1435db9",
             "repo": "ros/pluginlib"
           },
           {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/03929f2...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "03929f2",
-            "repo": "ros/resource_retriever"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
+            "compare_url": "https://github.com/ros2/common_interfaces/compare/832de8e...7d534f0",
             "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
+            "last_success_sha": "832de8e",
             "repo": "ros2/common_interfaces"
           },
           {
@@ -12154,21 +11520,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/demos"
           },
           {
-            "compare_url": "https://github.com/ros2/geometry2/compare/9154e82...dfeb02d",
+            "compare_url": "https://github.com/ros2/geometry2/compare/4c35ce9...dfeb02d",
             "first_failure_sha": "dfeb02d",
-            "last_success_sha": "9154e82",
+            "last_success_sha": "4c35ce9",
             "repo": "ros2/geometry2"
           },
           {
-            "compare_url": "https://github.com/ros2/launch/compare/38756e9...759a2f6",
-            "first_failure_sha": "759a2f6",
+            "compare_url": "https://github.com/ros2/launch/compare/38756e9...879edbd",
+            "first_failure_sha": "879edbd",
             "last_success_sha": "38756e9",
             "repo": "ros2/launch"
           },
           {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
+            "compare_url": "https://github.com/ros2/launch_ros/compare/55a7767...e1a3c17",
             "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
+            "last_success_sha": "55a7767",
             "repo": "ros2/launch_ros"
           },
           {
@@ -12178,21 +11544,21 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/message_filters"
           },
           {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...5f252cf",
-            "first_failure_sha": "5f252cf",
-            "last_success_sha": "24eab4e",
+            "compare_url": "https://github.com/ros2/rcl/compare/60900d2...eb69bbc",
+            "first_failure_sha": "eb69bbc",
+            "last_success_sha": "60900d2",
             "repo": "ros2/rcl"
           },
           {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/8d494e1...697088e",
+            "compare_url": "https://github.com/ros2/rclcpp/compare/3d91c3b...697088e",
             "first_failure_sha": "697088e",
-            "last_success_sha": "8d494e1",
+            "last_success_sha": "3d91c3b",
             "repo": "ros2/rclcpp"
           },
           {
-            "compare_url": "https://github.com/ros2/rclpy/compare/a3b18dd...cc2148f",
+            "compare_url": "https://github.com/ros2/rclpy/compare/70f8721...cc2148f",
             "first_failure_sha": "cc2148f",
-            "last_success_sha": "a3b18dd",
+            "last_success_sha": "70f8721",
             "repo": "ros2/rclpy"
           },
           {
@@ -12202,56 +11568,56 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rcutils"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...3bb9e87",
-            "first_failure_sha": "3bb9e87",
-            "last_success_sha": "52f946e",
+            "compare_url": "https://github.com/ros2/rmw/compare/3bb9e87...1247b0f",
+            "first_failure_sha": "1247b0f",
+            "last_success_sha": "3bb9e87",
             "repo": "ros2/rmw"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...ddf5472",
-            "first_failure_sha": "ddf5472",
-            "last_success_sha": "3d227c5",
+            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/099ec51...2aca2ce",
+            "first_failure_sha": "2aca2ce",
+            "last_success_sha": "099ec51",
             "repo": "ros2/rmw_connextdds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...546bd02",
-            "first_failure_sha": "546bd02",
-            "last_success_sha": "13fc156",
+            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/e6dcc85...5a469bc",
+            "first_failure_sha": "5a469bc",
+            "last_success_sha": "e6dcc85",
             "repo": "ros2/rmw_cyclonedds"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/91b33be...dfb9dfb",
-            "first_failure_sha": "dfb9dfb",
-            "last_success_sha": "91b33be",
+            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/dfb9dfb...7e24ed8",
+            "first_failure_sha": "7e24ed8",
+            "last_success_sha": "dfb9dfb",
             "repo": "ros2/rmw_fastrtps"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...c2d6b68",
-            "first_failure_sha": "c2d6b68",
-            "last_success_sha": "e3fbd05",
+            "compare_url": "https://github.com/ros2/rmw_implementation/compare/773b517...1b9653c",
+            "first_failure_sha": "1b9653c",
+            "last_success_sha": "773b517",
             "repo": "ros2/rmw_implementation"
           },
           {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/5a2ea36...c51b302",
-            "first_failure_sha": "c51b302",
-            "last_success_sha": "5a2ea36",
+            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/c51b302...5ceb831",
+            "first_failure_sha": "5ceb831",
+            "last_success_sha": "c51b302",
             "repo": "ros2/rmw_zenoh"
           },
           {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/562c1eb...1bc6a68",
-            "first_failure_sha": "1bc6a68",
-            "last_success_sha": "562c1eb",
+            "compare_url": "https://github.com/ros2/ros2cli/compare/3fe3eee...2b11ee9",
+            "first_failure_sha": "2b11ee9",
+            "last_success_sha": "3fe3eee",
             "repo": "ros2/ros2cli"
           },
           {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...6af370a",
-            "first_failure_sha": "6af370a",
-            "last_success_sha": "c73ae2d",
+            "compare_url": "https://github.com/ros2/rosbag2/compare/0b73274...8b69733",
+            "first_failure_sha": "8b69733",
+            "last_success_sha": "0b73274",
             "repo": "ros2/rosbag2"
           },
           {
-            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...01e75e0",
-            "first_failure_sha": "01e75e0",
+            "compare_url": "https://github.com/ros2/rosidl/compare/09658f1...bf0a193",
+            "first_failure_sha": "bf0a193",
             "last_success_sha": "09658f1",
             "repo": "ros2/rosidl"
           },
@@ -12268,9 +11634,9 @@ window.DASHBOARD_DATA = {
             "repo": "ros2/rosidl_runtime_py"
           },
           {
-            "compare_url": "https://github.com/ros2/rviz/compare/55f6604...25dc3ab",
+            "compare_url": "https://github.com/ros2/rviz/compare/dc3937f...25dc3ab",
             "first_failure_sha": "25dc3ab",
-            "last_success_sha": "55f6604",
+            "last_success_sha": "dc3937f",
             "repo": "ros2/rviz"
           },
           {
@@ -12296,7 +11662,7 @@ window.DASHBOARD_DATA = {
           }
         ],
         "consecutive_failures": 2,
-        "first_seen_date": "2026-11-29",
+        "first_seen_date": "2026-12-02",
         "group_size": 1,
         "grouped_tests": [
           {
@@ -12304,6 +11670,42 @@ window.DASHBOARD_DATA = {
               {
                 "arch": "amd64",
                 "os": "linux"
+              }
+            ],
+            "consecutive_failures": 2,
+            "first_seen_date": "2026-12-02",
+            "job_name": "gz_gui-ci-main-resolute-amd64",
+            "linked_issue": null,
+            "package": "UNIT_Dialog_TEST",
+            "suspect_commits": null,
+            "test_name": "UNIT_Dialog_TEST.test_ran"
+          }
+        ],
+        "job_name": "gz_gui-ci-main-resolute-amd64",
+        "job_names": [
+          "gz_gui-ci-main-resolute-amd64"
+        ],
+        "linked_issue": null,
+        "package": "UNIT_Dialog_TEST",
+        "suspect_commits": null,
+        "test_name": "UNIT_Dialog_TEST.test_ran"
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "unknown",
+            "os": "unknown"
+          }
+        ],
+        "consecutive_failures": 2,
+        "first_seen_date": "2026-11-29",
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 2,
@@ -12389,8 +11791,8 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           }
         ],
         "consecutive_failures": 2,
@@ -12400,8 +11802,8 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 2,
@@ -12487,8 +11889,8 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           }
         ],
         "consecutive_failures": 2,
@@ -12498,8 +11900,8 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 2,
@@ -12695,8 +12097,8 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           }
         ],
         "consecutive_failures": 2,
@@ -12706,8 +12108,8 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 2,
@@ -12793,8 +12195,8 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           }
         ],
         "consecutive_failures": 2,
@@ -12804,8 +12206,8 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 2,
@@ -12891,514 +12293,8 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "consecutive_failures": 2,
-        "first_seen_date": "2026-12-01",
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "consecutive_failures": 2,
-            "first_seen_date": "2026-12-01",
-            "job_name": "nightly_win_rep",
-            "linked_issue": "https://github.com/ros2/rcl/issues/1364",
-            "package": "rcl",
-            "suspect_commits": [
-              {
-                "compare_url": "https://github.com/ament/ament_index/compare/d189a0e...23dceb0",
-                "first_failure_sha": "23dceb0",
-                "last_success_sha": "d189a0e",
-                "repo": "ament/ament_index"
-              },
-              {
-                "compare_url": "https://github.com/ament/ament_lint/compare/b5d7e0f...4dee501",
-                "first_failure_sha": "4dee501",
-                "last_success_sha": "b5d7e0f",
-                "repo": "ament/ament_lint"
-              },
-              {
-                "compare_url": "https://github.com/eProsima/Fast-CDR/compare/d27228b...6dc3f35",
-                "first_failure_sha": "6dc3f35",
-                "last_success_sha": "d27228b",
-                "repo": "eProsima/Fast-CDR"
-              },
-              {
-                "compare_url": "https://github.com/eProsima/Fast-DDS/compare/3b49667...aebba99",
-                "first_failure_sha": "aebba99",
-                "last_success_sha": "3b49667",
-                "repo": "eProsima/Fast-DDS"
-              },
-              {
-                "compare_url": "https://github.com/eclipse-cyclonedds/cyclonedds/compare/e54e991...c6fbafb",
-                "first_failure_sha": "c6fbafb",
-                "last_success_sha": "e54e991",
-                "repo": "eclipse-cyclonedds/cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/image_common/compare/f43f0cf...05abba5",
-                "first_failure_sha": "05abba5",
-                "last_success_sha": "f43f0cf",
-                "repo": "ros-perception/image_common"
-              },
-              {
-                "compare_url": "https://github.com/ros-perception/laser_geometry/compare/47954dc...05ced07",
-                "first_failure_sha": "05ced07",
-                "last_success_sha": "47954dc",
-                "repo": "ros-perception/laser_geometry"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
-                "first_failure_sha": "b25aff3",
-                "last_success_sha": "c292bd3",
-                "repo": "ros-visualization/python_qt_binding"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/12867af...8a7b9b6",
-                "first_failure_sha": "8a7b9b6",
-                "last_success_sha": "12867af",
-                "repo": "ros-visualization/qt_gui_core"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-                "first_failure_sha": "eacb5e0",
-                "last_success_sha": "bc11056",
-                "repo": "ros-visualization/rqt"
-              },
-              {
-                "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...13fe400",
-                "first_failure_sha": "13fe400",
-                "last_success_sha": "e469bf6",
-                "repo": "ros-visualization/rqt_bag"
-              },
-              {
-                "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-                "first_failure_sha": "7d534f0",
-                "last_success_sha": "05a5c4e",
-                "repo": "ros2/common_interfaces"
-              },
-              {
-                "compare_url": "https://github.com/ros2/demos/compare/40461d6...092e426",
-                "first_failure_sha": "092e426",
-                "last_success_sha": "40461d6",
-                "repo": "ros2/demos"
-              },
-              {
-                "compare_url": "https://github.com/ros2/geometry2/compare/183399c...dfeb02d",
-                "first_failure_sha": "dfeb02d",
-                "last_success_sha": "183399c",
-                "repo": "ros2/geometry2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch/compare/743d8fe...879edbd",
-                "first_failure_sha": "879edbd",
-                "last_success_sha": "743d8fe",
-                "repo": "ros2/launch"
-              },
-              {
-                "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-                "first_failure_sha": "e1a3c17",
-                "last_success_sha": "c0a48e8",
-                "repo": "ros2/launch_ros"
-              },
-              {
-                "compare_url": "https://github.com/ros2/message_filters/compare/e123e17...7f0a818",
-                "first_failure_sha": "7f0a818",
-                "last_success_sha": "e123e17",
-                "repo": "ros2/message_filters"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...69e2ecc",
-                "first_failure_sha": "69e2ecc",
-                "last_success_sha": "24eab4e",
-                "repo": "ros2/rcl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclcpp/compare/917c124...697088e",
-                "first_failure_sha": "697088e",
-                "last_success_sha": "917c124",
-                "repo": "ros2/rclcpp"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rclpy/compare/5cc4d94...cc2148f",
-                "first_failure_sha": "cc2148f",
-                "last_success_sha": "5cc4d94",
-                "repo": "ros2/rclpy"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-                "first_failure_sha": "106ae9c",
-                "last_success_sha": "8b4a13d",
-                "repo": "ros2/rcutils"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw/compare/52f946e...1247b0f",
-                "first_failure_sha": "1247b0f",
-                "last_success_sha": "52f946e",
-                "repo": "ros2/rmw"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...2aca2ce",
-                "first_failure_sha": "2aca2ce",
-                "last_success_sha": "3d227c5",
-                "repo": "ros2/rmw_connextdds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...5a469bc",
-                "first_failure_sha": "5a469bc",
-                "last_success_sha": "13fc156",
-                "repo": "ros2/rmw_cyclonedds"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...7e24ed8",
-                "first_failure_sha": "7e24ed8",
-                "last_success_sha": "06b0549",
-                "repo": "ros2/rmw_fastrtps"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...1b9653c",
-                "first_failure_sha": "1b9653c",
-                "last_success_sha": "e3fbd05",
-                "repo": "ros2/rmw_implementation"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rmw_zenoh/compare/23ac40e...5ceb831",
-                "first_failure_sha": "5ceb831",
-                "last_success_sha": "23ac40e",
-                "repo": "ros2/rmw_zenoh"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2_tracing/compare/2b880a7...9aa6a7f",
-                "first_failure_sha": "9aa6a7f",
-                "last_success_sha": "2b880a7",
-                "repo": "ros2/ros2_tracing"
-              },
-              {
-                "compare_url": "https://github.com/ros2/ros2cli/compare/254072b...2b11ee9",
-                "first_failure_sha": "2b11ee9",
-                "last_success_sha": "254072b",
-                "repo": "ros2/ros2cli"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...8b69733",
-                "first_failure_sha": "8b69733",
-                "last_success_sha": "c73ae2d",
-                "repo": "ros2/rosbag2"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl/compare/b58428d...01e75e0",
-                "first_failure_sha": "01e75e0",
-                "last_success_sha": "b58428d",
-                "repo": "ros2/rosidl"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_python/compare/f0da496...e883f57",
-                "first_failure_sha": "e883f57",
-                "last_success_sha": "f0da496",
-                "repo": "ros2/rosidl_python"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-                "first_failure_sha": "e3460a0",
-                "last_success_sha": "1007b1f",
-                "repo": "ros2/rosidl_runtime_py"
-              },
-              {
-                "compare_url": "https://github.com/ros2/rviz/compare/4018d0e...25dc3ab",
-                "first_failure_sha": "25dc3ab",
-                "last_success_sha": "4018d0e",
-                "repo": "ros2/rviz"
-              },
-              {
-                "compare_url": "https://github.com/ros2/system_tests/compare/99cb43f...cd6ea5d",
-                "first_failure_sha": "cd6ea5d",
-                "last_success_sha": "99cb43f",
-                "repo": "ros2/system_tests"
-              },
-              {
-                "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-                "first_failure_sha": "aefd9a0",
-                "last_success_sha": "50c837e",
-                "repo": "ros2/urdf"
-              },
-              {
-                "compare_url": "https://github.com/ros/class_loader/compare/8ff2b90...c7e19b1",
-                "first_failure_sha": "c7e19b1",
-                "last_success_sha": "8ff2b90",
-                "repo": "ros/class_loader"
-              },
-              {
-                "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...917c177",
-                "first_failure_sha": "917c177",
-                "last_success_sha": "1e05af4",
-                "repo": "ros/pluginlib"
-              },
-              {
-                "compare_url": "https://github.com/ros/resource_retriever/compare/e8bbc19...48dd416",
-                "first_failure_sha": "48dd416",
-                "last_success_sha": "e8bbc19",
-                "repo": "ros/resource_retriever"
-              }
-            ],
-            "test_name": "rcl.WaitSetTestFixture.negative_timeout"
-          }
-        ],
-        "job_name": "nightly_win_rep",
-        "job_names": [
-          "nightly_win_rep"
-        ],
-        "linked_issue": "https://github.com/ros2/rcl/issues/1364",
-        "package": "rcl",
-        "suspect_commits": [
-          {
-            "compare_url": "https://github.com/ament/ament_index/compare/d189a0e...23dceb0",
-            "first_failure_sha": "23dceb0",
-            "last_success_sha": "d189a0e",
-            "repo": "ament/ament_index"
-          },
-          {
-            "compare_url": "https://github.com/ament/ament_lint/compare/b5d7e0f...4dee501",
-            "first_failure_sha": "4dee501",
-            "last_success_sha": "b5d7e0f",
-            "repo": "ament/ament_lint"
-          },
-          {
-            "compare_url": "https://github.com/eProsima/Fast-CDR/compare/d27228b...6dc3f35",
-            "first_failure_sha": "6dc3f35",
-            "last_success_sha": "d27228b",
-            "repo": "eProsima/Fast-CDR"
-          },
-          {
-            "compare_url": "https://github.com/eProsima/Fast-DDS/compare/3b49667...aebba99",
-            "first_failure_sha": "aebba99",
-            "last_success_sha": "3b49667",
-            "repo": "eProsima/Fast-DDS"
-          },
-          {
-            "compare_url": "https://github.com/eclipse-cyclonedds/cyclonedds/compare/e54e991...c6fbafb",
-            "first_failure_sha": "c6fbafb",
-            "last_success_sha": "e54e991",
-            "repo": "eclipse-cyclonedds/cyclonedds"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/image_common/compare/f43f0cf...05abba5",
-            "first_failure_sha": "05abba5",
-            "last_success_sha": "f43f0cf",
-            "repo": "ros-perception/image_common"
-          },
-          {
-            "compare_url": "https://github.com/ros-perception/laser_geometry/compare/47954dc...05ced07",
-            "first_failure_sha": "05ced07",
-            "last_success_sha": "47954dc",
-            "repo": "ros-perception/laser_geometry"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/python_qt_binding/compare/c292bd3...b25aff3",
-            "first_failure_sha": "b25aff3",
-            "last_success_sha": "c292bd3",
-            "repo": "ros-visualization/python_qt_binding"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/qt_gui_core/compare/12867af...8a7b9b6",
-            "first_failure_sha": "8a7b9b6",
-            "last_success_sha": "12867af",
-            "repo": "ros-visualization/qt_gui_core"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt/compare/bc11056...eacb5e0",
-            "first_failure_sha": "eacb5e0",
-            "last_success_sha": "bc11056",
-            "repo": "ros-visualization/rqt"
-          },
-          {
-            "compare_url": "https://github.com/ros-visualization/rqt_bag/compare/e469bf6...13fe400",
-            "first_failure_sha": "13fe400",
-            "last_success_sha": "e469bf6",
-            "repo": "ros-visualization/rqt_bag"
-          },
-          {
-            "compare_url": "https://github.com/ros2/common_interfaces/compare/05a5c4e...7d534f0",
-            "first_failure_sha": "7d534f0",
-            "last_success_sha": "05a5c4e",
-            "repo": "ros2/common_interfaces"
-          },
-          {
-            "compare_url": "https://github.com/ros2/demos/compare/40461d6...092e426",
-            "first_failure_sha": "092e426",
-            "last_success_sha": "40461d6",
-            "repo": "ros2/demos"
-          },
-          {
-            "compare_url": "https://github.com/ros2/geometry2/compare/183399c...dfeb02d",
-            "first_failure_sha": "dfeb02d",
-            "last_success_sha": "183399c",
-            "repo": "ros2/geometry2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch/compare/743d8fe...879edbd",
-            "first_failure_sha": "879edbd",
-            "last_success_sha": "743d8fe",
-            "repo": "ros2/launch"
-          },
-          {
-            "compare_url": "https://github.com/ros2/launch_ros/compare/c0a48e8...e1a3c17",
-            "first_failure_sha": "e1a3c17",
-            "last_success_sha": "c0a48e8",
-            "repo": "ros2/launch_ros"
-          },
-          {
-            "compare_url": "https://github.com/ros2/message_filters/compare/e123e17...7f0a818",
-            "first_failure_sha": "7f0a818",
-            "last_success_sha": "e123e17",
-            "repo": "ros2/message_filters"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcl/compare/24eab4e...69e2ecc",
-            "first_failure_sha": "69e2ecc",
-            "last_success_sha": "24eab4e",
-            "repo": "ros2/rcl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclcpp/compare/917c124...697088e",
-            "first_failure_sha": "697088e",
-            "last_success_sha": "917c124",
-            "repo": "ros2/rclcpp"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rclpy/compare/5cc4d94...cc2148f",
-            "first_failure_sha": "cc2148f",
-            "last_success_sha": "5cc4d94",
-            "repo": "ros2/rclpy"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rcutils/compare/8b4a13d...106ae9c",
-            "first_failure_sha": "106ae9c",
-            "last_success_sha": "8b4a13d",
-            "repo": "ros2/rcutils"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw/compare/52f946e...1247b0f",
-            "first_failure_sha": "1247b0f",
-            "last_success_sha": "52f946e",
-            "repo": "ros2/rmw"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_connextdds/compare/3d227c5...2aca2ce",
-            "first_failure_sha": "2aca2ce",
-            "last_success_sha": "3d227c5",
-            "repo": "ros2/rmw_connextdds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_cyclonedds/compare/13fc156...5a469bc",
-            "first_failure_sha": "5a469bc",
-            "last_success_sha": "13fc156",
-            "repo": "ros2/rmw_cyclonedds"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_fastrtps/compare/06b0549...7e24ed8",
-            "first_failure_sha": "7e24ed8",
-            "last_success_sha": "06b0549",
-            "repo": "ros2/rmw_fastrtps"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_implementation/compare/e3fbd05...1b9653c",
-            "first_failure_sha": "1b9653c",
-            "last_success_sha": "e3fbd05",
-            "repo": "ros2/rmw_implementation"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rmw_zenoh/compare/23ac40e...5ceb831",
-            "first_failure_sha": "5ceb831",
-            "last_success_sha": "23ac40e",
-            "repo": "ros2/rmw_zenoh"
-          },
-          {
-            "compare_url": "https://github.com/ros2/ros2_tracing/compare/2b880a7...9aa6a7f",
-            "first_failure_sha": "9aa6a7f",
-            "last_success_sha": "2b880a7",
-            "repo": "ros2/ros2_tracing"
-          },
-          {
-            "compare_url": "https://github.com/ros2/ros2cli/compare/254072b...2b11ee9",
-            "first_failure_sha": "2b11ee9",
-            "last_success_sha": "254072b",
-            "repo": "ros2/ros2cli"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosbag2/compare/c73ae2d...8b69733",
-            "first_failure_sha": "8b69733",
-            "last_success_sha": "c73ae2d",
-            "repo": "ros2/rosbag2"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl/compare/b58428d...01e75e0",
-            "first_failure_sha": "01e75e0",
-            "last_success_sha": "b58428d",
-            "repo": "ros2/rosidl"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_python/compare/f0da496...e883f57",
-            "first_failure_sha": "e883f57",
-            "last_success_sha": "f0da496",
-            "repo": "ros2/rosidl_python"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rosidl_runtime_py/compare/1007b1f...e3460a0",
-            "first_failure_sha": "e3460a0",
-            "last_success_sha": "1007b1f",
-            "repo": "ros2/rosidl_runtime_py"
-          },
-          {
-            "compare_url": "https://github.com/ros2/rviz/compare/4018d0e...25dc3ab",
-            "first_failure_sha": "25dc3ab",
-            "last_success_sha": "4018d0e",
-            "repo": "ros2/rviz"
-          },
-          {
-            "compare_url": "https://github.com/ros2/system_tests/compare/99cb43f...cd6ea5d",
-            "first_failure_sha": "cd6ea5d",
-            "last_success_sha": "99cb43f",
-            "repo": "ros2/system_tests"
-          },
-          {
-            "compare_url": "https://github.com/ros2/urdf/compare/50c837e...aefd9a0",
-            "first_failure_sha": "aefd9a0",
-            "last_success_sha": "50c837e",
-            "repo": "ros2/urdf"
-          },
-          {
-            "compare_url": "https://github.com/ros/class_loader/compare/8ff2b90...c7e19b1",
-            "first_failure_sha": "c7e19b1",
-            "last_success_sha": "8ff2b90",
-            "repo": "ros/class_loader"
-          },
-          {
-            "compare_url": "https://github.com/ros/pluginlib/compare/1e05af4...917c177",
-            "first_failure_sha": "917c177",
-            "last_success_sha": "1e05af4",
-            "repo": "ros/pluginlib"
-          },
-          {
-            "compare_url": "https://github.com/ros/resource_retriever/compare/e8bbc19...48dd416",
-            "first_failure_sha": "48dd416",
-            "last_success_sha": "e8bbc19",
-            "repo": "ros/resource_retriever"
-          }
-        ],
-        "test_name": "rcl.WaitSetTestFixture.negative_timeout"
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           }
         ],
         "consecutive_failures": 2,
@@ -13408,8 +12304,8 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               }
             ],
             "consecutive_failures": 2,
@@ -13801,6 +12697,10 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
+            "arch": "unknown",
+            "os": "unknown"
+          },
+          {
             "arch": "amd64",
             "os": "linux"
           }
@@ -13808,16 +12708,6 @@ window.DASHBOARD_DATA = {
         "fail_rate_pct": 62.5,
         "failure_count": 5,
         "flakiness_report": [
-          {
-            "build_count": 3,
-            "domain": "https://build.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 66.67,
-            "first_fail": "2026-11-17",
-            "job_name": "Kci__nightly-debug_ubuntu_noble_amd64",
-            "last_fail": "2026-11-21",
-            "project": "ROS"
-          },
           {
             "build_count": 5,
             "domain": "https://build.ros2.org",
@@ -13833,6 +12723,10 @@ window.DASHBOARD_DATA = {
         "grouped_tests": [
           {
             "affected_platforms": [
+              {
+                "arch": null,
+                "os": null
+              },
               {
                 "arch": "amd64",
                 "os": "linux"
@@ -13855,6 +12749,10 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
+            "arch": "unknown",
+            "os": "unknown"
+          },
+          {
             "arch": "amd64",
             "os": "linux"
           }
@@ -13862,16 +12760,6 @@ window.DASHBOARD_DATA = {
         "fail_rate_pct": 62.5,
         "failure_count": 5,
         "flakiness_report": [
-          {
-            "build_count": 3,
-            "domain": "https://build.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 66.67,
-            "first_fail": "2026-11-17",
-            "job_name": "Kci__nightly-debug_ubuntu_noble_amd64",
-            "last_fail": "2026-11-21",
-            "project": "ROS"
-          },
           {
             "build_count": 5,
             "domain": "https://build.ros2.org",
@@ -13887,6 +12775,10 @@ window.DASHBOARD_DATA = {
         "grouped_tests": [
           {
             "affected_platforms": [
+              {
+                "arch": null,
+                "os": null
+              },
               {
                 "arch": "amd64",
                 "os": "linux"
@@ -13913,8 +12805,8 @@ window.DASHBOARD_DATA = {
             "os": "windows"
           }
         ],
-        "fail_rate_pct": 60.0,
-        "failure_count": 12,
+        "fail_rate_pct": 55.0,
+        "failure_count": 11,
         "flakiness_report": [
           {
             "build_count": 20,
@@ -13936,8 +12828,8 @@ window.DASHBOARD_DATA = {
                 "os": "windows"
               }
             ],
-            "fail_rate_pct": 60.0,
-            "failure_count": 12,
+            "fail_rate_pct": 55.0,
+            "failure_count": 11,
             "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/268",
             "package": "projectroot",
             "test_name": "projectroot.test_messages_c__rmw_connextdds",
@@ -13957,59 +12849,15 @@ window.DASHBOARD_DATA = {
             "os": "windows"
           }
         ],
-        "fail_rate_pct": 60.0,
-        "failure_count": 12,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 12,
-            "failure_percentage": 60.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-12-01",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 60.0,
-            "failure_count": 12,
-            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/268",
-            "package": "test_communication",
-            "test_name": "test_communication.test_messages_c__rmw_connextdds.gtest.missing_result",
-            "total_runs": 20
-          }
-        ],
-        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/268",
-        "package": "test_communication",
-        "suspect_commits": null,
-        "test_name": "test_communication.test_messages_c__rmw_connextdds.gtest.missing_result",
-        "total_runs": 20
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
         "fail_rate_pct": 55.0,
         "failure_count": 11,
         "flakiness_report": [
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 12,
-            "failure_percentage": 60.0,
-            "first_fail": "2026-11-11",
+            "failure_count": 11,
+            "failure_percentage": 55.0,
+            "first_fail": "2026-11-14",
             "job_name": "nightly_win_rep",
             "last_fail": "2026-12-01",
             "project": "ROS"
@@ -14036,6 +12884,50 @@ window.DASHBOARD_DATA = {
         "package": "projectroot",
         "suspect_commits": null,
         "test_name": "projectroot.test_play__rmw_cyclonedds_cpp",
+        "total_runs": 20
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 55.0,
+        "failure_count": 11,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 12,
+            "failure_percentage": 60.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-12-01",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "fail_rate_pct": 55.0,
+            "failure_count": 11,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/268",
+            "package": "test_communication",
+            "test_name": "test_communication.test_messages_c__rmw_connextdds.gtest.missing_result",
+            "total_runs": 20
+          }
+        ],
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/268",
+        "package": "test_communication",
+        "suspect_commits": null,
+        "test_name": "test_communication.test_messages_c__rmw_connextdds.gtest.missing_result",
         "total_runs": 20
       },
       {
@@ -14175,50 +13067,6 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 11,
-            "failure_percentage": 55.0,
-            "first_fail": "2026-11-11",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-24",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 50.0,
-            "failure_count": 10,
-            "linked_issue": null,
-            "package": "projectroot",
-            "test_name": "projectroot.test.test_service_event_publisher__rmw_connextdds",
-            "total_runs": 20
-          }
-        ],
-        "linked_issue": null,
-        "package": "projectroot",
-        "suspect_commits": null,
-        "test_name": "projectroot.test.test_service_event_publisher__rmw_connextdds",
-        "total_runs": 20
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "fail_rate_pct": 50.0,
-        "failure_count": 10,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
             "failure_count": 10,
             "failure_percentage": 50.0,
             "first_fail": "2026-11-18",
@@ -14254,22 +13102,104 @@ window.DASHBOARD_DATA = {
         "affected_platforms": [
           {
             "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 50.0,
+        "failure_count": 10,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 10,
+            "failure_percentage": 50.0,
+            "first_fail": "2026-11-17",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-12-02",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "fail_rate_pct": 50.0,
+            "failure_count": 10,
+            "linked_issue": null,
+            "package": "projectroot",
+            "test_name": "projectroot.test_play__rmw_zenoh_cpp",
+            "total_runs": 20
+          }
+        ],
+        "linked_issue": null,
+        "package": "projectroot",
+        "suspect_commits": null,
+        "test_name": "projectroot.test_play__rmw_zenoh_cpp",
+        "total_runs": 20
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 50.0,
+        "failure_count": 10,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 10,
+            "failure_percentage": 50.0,
+            "first_fail": "2026-11-17",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-12-02",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "fail_rate_pct": 50.0,
+            "failure_count": 10,
+            "linked_issue": "https://github.com/ros2/rosbag2/issues/2555",
+            "package": "rosbag2_transport",
+            "test_name": "rosbag2_transport.RosBag2PlayTestFixture.high_freq_topics_does_not_starve_in_multibag_playback",
+            "total_runs": 20
+          }
+        ],
+        "linked_issue": "https://github.com/ros2/rosbag2/issues/2555",
+        "package": "rosbag2_transport",
+        "suspect_commits": null,
+        "test_name": "rosbag2_transport.RosBag2PlayTestFixture.high_freq_topics_does_not_starve_in_multibag_playback",
+        "total_runs": 20
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "unknown",
+            "os": "unknown"
+          },
+          {
+            "arch": "amd64",
             "os": "linux"
           }
         ],
         "fail_rate_pct": 50.0,
         "failure_count": 5,
         "flakiness_report": [
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 60.0,
-            "first_fail": "2026-11-13",
-            "job_name": "Kci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
-            "last_fail": "2026-11-25",
-            "project": "ROS"
-          },
           {
             "build_count": 4,
             "domain": "https://build.ros2.org",
@@ -14285,6 +13215,10 @@ window.DASHBOARD_DATA = {
         "grouped_tests": [
           {
             "affected_platforms": [
+              {
+                "arch": null,
+                "os": null
+              },
               {
                 "arch": "amd64",
                 "os": "linux"
@@ -14308,60 +13242,6 @@ window.DASHBOARD_DATA = {
         "affected_platforms": [
           {
             "arch": "amd64",
-            "os": "linux"
-          }
-        ],
-        "fail_rate_pct": 45.45,
-        "failure_count": 5,
-        "flakiness_report": [
-          {
-            "build_count": 4,
-            "domain": "https://build.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 75.0,
-            "first_fail": "2026-11-11",
-            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
-            "last_fail": "2026-11-23",
-            "project": "ROS"
-          },
-          {
-            "build_count": 4,
-            "domain": "https://build.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 50.0,
-            "first_fail": "2026-11-15",
-            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
-            "last_fail": "2026-11-27",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              }
-            ],
-            "fail_rate_pct": 45.45,
-            "failure_count": 5,
-            "linked_issue": null,
-            "package": "ros2node",
-            "test_name": "ros2node.ros2node.test.test_cli.test_cli",
-            "total_runs": 11
-          }
-        ],
-        "linked_issue": null,
-        "package": "ros2node",
-        "suspect_commits": null,
-        "test_name": "ros2node.ros2node.test.test_cli.test_cli",
-        "total_runs": 11
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
             "os": "windows"
           }
         ],
@@ -14373,9 +13253,9 @@ window.DASHBOARD_DATA = {
             "domain": "https://ci.ros2.org",
             "failure_count": 10,
             "failure_percentage": 50.0,
-            "first_fail": "2026-11-11",
+            "first_fail": "2026-11-12",
             "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-30",
+            "last_fail": "2026-12-02",
             "project": "ROS"
           }
         ],
@@ -14415,11 +13295,11 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 9,
-            "failure_percentage": 45.0,
-            "first_fail": "2026-11-17",
+            "failure_count": 10,
+            "failure_percentage": 50.0,
+            "first_fail": "2026-11-12",
             "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-30",
+            "last_fail": "2026-11-24",
             "project": "ROS"
           }
         ],
@@ -14436,14 +13316,14 @@ window.DASHBOARD_DATA = {
             "failure_count": 9,
             "linked_issue": null,
             "package": "projectroot",
-            "test_name": "projectroot.test_play__rmw_zenoh_cpp",
+            "test_name": "projectroot.test.test_service_event_publisher__rmw_connextdds",
             "total_runs": 20
           }
         ],
         "linked_issue": null,
         "package": "projectroot",
         "suspect_commits": null,
-        "test_name": "projectroot.test_play__rmw_zenoh_cpp",
+        "test_name": "projectroot.test.test_service_event_publisher__rmw_connextdds",
         "total_runs": 20
       },
       {
@@ -14461,9 +13341,9 @@ window.DASHBOARD_DATA = {
             "domain": "https://ci.ros2.org",
             "failure_count": 10,
             "failure_percentage": 50.0,
-            "first_fail": "2026-11-11",
+            "first_fail": "2026-11-12",
             "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-30",
+            "last_fail": "2026-12-02",
             "project": "ROS"
           }
         ],
@@ -14494,20 +13374,30 @@ window.DASHBOARD_DATA = {
         "affected_platforms": [
           {
             "arch": "amd64",
-            "os": "windows"
+            "os": "linux"
           }
         ],
-        "fail_rate_pct": 45.0,
-        "failure_count": 9,
+        "fail_rate_pct": 40.0,
+        "failure_count": 4,
         "flakiness_report": [
           {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 9,
-            "failure_percentage": 45.0,
-            "first_fail": "2026-11-17",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-30",
+            "build_count": 3,
+            "domain": "https://build.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 66.67,
+            "first_fail": "2026-11-19",
+            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
+            "last_fail": "2026-11-23",
+            "project": "ROS"
+          },
+          {
+            "build_count": 4,
+            "domain": "https://build.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 50.0,
+            "first_fail": "2026-11-15",
+            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
+            "last_fail": "2026-11-27",
             "project": "ROS"
           }
         ],
@@ -14517,22 +13407,22 @@ window.DASHBOARD_DATA = {
             "affected_platforms": [
               {
                 "arch": "amd64",
-                "os": "windows"
+                "os": "linux"
               }
             ],
-            "fail_rate_pct": 45.0,
-            "failure_count": 9,
-            "linked_issue": "https://github.com/ros2/rosbag2/issues/2555",
-            "package": "rosbag2_transport",
-            "test_name": "rosbag2_transport.RosBag2PlayTestFixture.high_freq_topics_does_not_starve_in_multibag_playback",
-            "total_runs": 20
+            "fail_rate_pct": 40.0,
+            "failure_count": 4,
+            "linked_issue": null,
+            "package": "ros2node",
+            "test_name": "ros2node.ros2node.test.test_cli.test_cli",
+            "total_runs": 10
           }
         ],
-        "linked_issue": "https://github.com/ros2/rosbag2/issues/2555",
-        "package": "rosbag2_transport",
+        "linked_issue": null,
+        "package": "ros2node",
         "suspect_commits": null,
-        "test_name": "rosbag2_transport.RosBag2PlayTestFixture.high_freq_topics_does_not_starve_in_multibag_playback",
-        "total_runs": 20
+        "test_name": "ros2node.ros2node.test.test_cli.test_cli",
+        "total_runs": 10
       },
       {
         "affected_platforms": [
@@ -14541,8 +13431,8 @@ window.DASHBOARD_DATA = {
             "os": "windows"
           }
         ],
-        "fail_rate_pct": 40.0,
-        "failure_count": 8,
+        "fail_rate_pct": 35.0,
+        "failure_count": 7,
         "flakiness_report": [
           {
             "build_count": 20,
@@ -14564,8 +13454,8 @@ window.DASHBOARD_DATA = {
                 "os": "windows"
               }
             ],
-            "fail_rate_pct": 40.0,
-            "failure_count": 8,
+            "fail_rate_pct": 35.0,
+            "failure_count": 7,
             "linked_issue": null,
             "package": "projectroot",
             "test_name": "projectroot.gtest_timeout_subscriber__rmw_cyclonedds_cpp",
@@ -14585,15 +13475,15 @@ window.DASHBOARD_DATA = {
             "os": "windows"
           }
         ],
-        "fail_rate_pct": 40.0,
-        "failure_count": 8,
+        "fail_rate_pct": 35.0,
+        "failure_count": 7,
         "flakiness_report": [
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 9,
-            "failure_percentage": 45.0,
-            "first_fail": "2026-11-11",
+            "failure_count": 8,
+            "failure_percentage": 40.0,
+            "first_fail": "2026-11-12",
             "job_name": "nightly_win_rep",
             "last_fail": "2026-11-24",
             "project": "ROS"
@@ -14608,8 +13498,8 @@ window.DASHBOARD_DATA = {
                 "os": "windows"
               }
             ],
-            "fail_rate_pct": 40.0,
-            "failure_count": 8,
+            "fail_rate_pct": 35.0,
+            "failure_count": 7,
             "linked_issue": null,
             "package": "rcl",
             "test_name": "rcl.TestServiceEventPublisherWithServicesAndClientsFixture.test_service_event_publisher_with_subscriber",
@@ -14625,290 +13515,34 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "aarch64",
-            "os": "linux"
-          }
-        ],
-        "fail_rate_pct": 31.58,
-        "failure_count": 6,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 6,
-            "failure_percentage": 30.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_linux-aarch64_repeated",
-            "last_fail": "2026-12-01",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "linux"
-              }
-            ],
-            "fail_rate_pct": 31.58,
-            "failure_count": 6,
-            "linked_issue": null,
-            "package": "projectroot",
-            "test_name": "projectroot.test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp",
-            "total_runs": 19
-          }
-        ],
-        "linked_issue": null,
-        "package": "projectroot",
-        "suspect_commits": null,
-        "test_name": "projectroot.test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp",
-        "total_runs": 19
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "linux"
-          }
-        ],
-        "fail_rate_pct": 31.58,
-        "failure_count": 6,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 6,
-            "failure_percentage": 30.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_linux-aarch64_repeated",
-            "last_fail": "2026-12-01",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "linux"
-              }
-            ],
-            "fail_rate_pct": 31.58,
-            "failure_count": 6,
-            "linked_issue": null,
-            "package": "test_communication",
-            "test_name": "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp.test_processes_finished_gracefully[UnboundedSequences]",
-            "total_runs": 19
-          }
-        ],
-        "linked_issue": null,
-        "package": "test_communication",
-        "suspect_commits": null,
-        "test_name": "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp.test_processes_finished_gracefully[UnboundedSequences]",
-        "total_runs": 19
-      },
-      {
-        "affected_platforms": [
+            "arch": "unknown",
+            "os": "unknown"
+          },
           {
             "arch": "amd64",
             "os": "linux"
           }
         ],
-        "fail_rate_pct": 30.77,
-        "failure_count": 8,
+        "fail_rate_pct": 32.26,
+        "failure_count": 10,
         "flakiness_report": [
           {
-            "build_count": 4,
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 4,
+            "failure_percentage": 80.0,
+            "first_fail": "2026-11-14",
+            "job_name": "Lci__nightly-connext_ubuntu_resolute_amd64",
+            "last_fail": "2026-11-26",
+            "project": "ROS"
+          },
+          {
+            "build_count": 21,
             "domain": "https://build.ros2.org",
             "failure_count": 3,
-            "failure_percentage": 75.0,
-            "first_fail": "2026-11-11",
-            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
-            "last_fail": "2026-11-23",
-            "project": "ROS"
-          },
-          {
-            "build_count": 4,
-            "domain": "https://build.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 50.0,
-            "first_fail": "2026-11-15",
-            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
-            "last_fail": "2026-11-27",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-12",
-            "job_name": "Hci__nightly-cyclonedds_ubuntu_jammy_amd64",
-            "last_fail": "2026-11-12",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-20",
-            "job_name": "Hci__nightly-fastrtps-dynamic_ubuntu_jammy_amd64",
-            "last_fail": "2026-11-20",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-12",
-            "job_name": "Hci__nightly-fastrtps_ubuntu_jammy_amd64",
-            "last_fail": "2026-11-12",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              }
-            ],
-            "fail_rate_pct": 30.77,
-            "failure_count": 8,
-            "linked_issue": null,
-            "package": "ros2service",
-            "test_name": "ros2service.ros2service.test.test_cli.test_cli",
-            "total_runs": 26
-          }
-        ],
-        "linked_issue": null,
-        "package": "ros2service",
-        "suspect_commits": null,
-        "test_name": "ros2service.ros2service.test.test_cli.test_cli",
-        "total_runs": 26
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "linux"
-          }
-        ],
-        "fail_rate_pct": 30.77,
-        "failure_count": 8,
-        "flakiness_report": [
-          {
-            "build_count": 4,
-            "domain": "https://build.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 75.0,
-            "first_fail": "2026-11-11",
-            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
-            "last_fail": "2026-11-23",
-            "project": "ROS"
-          },
-          {
-            "build_count": 4,
-            "domain": "https://build.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 50.0,
-            "first_fail": "2026-11-15",
-            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
-            "last_fail": "2026-11-27",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-12",
-            "job_name": "Hci__nightly-cyclonedds_ubuntu_jammy_amd64",
-            "last_fail": "2026-11-12",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-20",
-            "job_name": "Hci__nightly-fastrtps-dynamic_ubuntu_jammy_amd64",
-            "last_fail": "2026-11-20",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-12",
-            "job_name": "Hci__nightly-fastrtps_ubuntu_jammy_amd64",
-            "last_fail": "2026-11-12",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              }
-            ],
-            "fail_rate_pct": 30.77,
-            "failure_count": 8,
-            "linked_issue": null,
-            "package": "ros2topic",
-            "test_name": "ros2topic.ros2topic.test.test_cli.test_cli",
-            "total_runs": 26
-          }
-        ],
-        "linked_issue": null,
-        "package": "ros2topic",
-        "suspect_commits": null,
-        "test_name": "ros2topic.ros2topic.test.test_cli.test_cli",
-        "total_runs": 26
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "linux"
-          },
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "fail_rate_pct": 30.0,
-        "failure_count": 12,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 8,
-            "failure_percentage": 40.0,
-            "first_fail": "2026-11-11",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-30",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 5,
-            "failure_percentage": 25.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_linux_repeated",
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-14",
+            "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
             "last_fail": "2026-11-29",
             "project": "ROS"
           }
@@ -14918,27 +13552,89 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": null,
+                "os": null
               },
               {
                 "arch": "amd64",
-                "os": "windows"
+                "os": "linux"
               }
             ],
-            "fail_rate_pct": 30.0,
-            "failure_count": 12,
-            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/136",
+            "fail_rate_pct": 32.26,
+            "failure_count": 10,
+            "linked_issue": "https://github.com/ros2/geometry2/issues/1014",
             "package": "projectroot",
-            "test_name": "projectroot.gtest_multithreaded__rmw_connextdds",
-            "total_runs": 40
+            "test_name": "projectroot.tf2_ros_test_message_filter",
+            "total_runs": 31
           }
         ],
-        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/136",
+        "linked_issue": "https://github.com/ros2/geometry2/issues/1014",
         "package": "projectroot",
         "suspect_commits": null,
-        "test_name": "projectroot.gtest_multithreaded__rmw_connextdds",
-        "total_runs": 40
+        "test_name": "projectroot.tf2_ros_test_message_filter",
+        "total_runs": 31
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "unknown",
+            "os": "unknown"
+          },
+          {
+            "arch": "amd64",
+            "os": "linux"
+          }
+        ],
+        "fail_rate_pct": 32.26,
+        "failure_count": 10,
+        "flakiness_report": [
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 4,
+            "failure_percentage": 80.0,
+            "first_fail": "2026-11-14",
+            "job_name": "Lci__nightly-connext_ubuntu_resolute_amd64",
+            "last_fail": "2026-11-26",
+            "project": "ROS"
+          },
+          {
+            "build_count": 21,
+            "domain": "https://build.ros2.org",
+            "failure_count": 3,
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-14",
+            "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
+            "last_fail": "2026-11-29",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": null,
+                "os": null
+              },
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 32.26,
+            "failure_count": 10,
+            "linked_issue": "https://github.com/ros2/geometry2/issues/1014",
+            "package": "tf2_ros",
+            "test_name": "tf2_ros.tf2_ros_test_message_filter.gtest.missing_result",
+            "total_runs": 31
+          }
+        ],
+        "linked_issue": "https://github.com/ros2/geometry2/issues/1014",
+        "package": "tf2_ros",
+        "suspect_commits": null,
+        "test_name": "tf2_ros.tf2_ros_test_message_filter.gtest.missing_result",
+        "total_runs": 31
       },
       {
         "affected_platforms": [
@@ -14953,9 +13649,9 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 7,
-            "failure_percentage": 35.0,
-            "first_fail": "2026-11-11",
+            "failure_count": 6,
+            "failure_percentage": 30.0,
+            "first_fail": "2026-11-16",
             "job_name": "nightly_win_rep",
             "last_fail": "2026-12-01",
             "project": "ROS"
@@ -15077,6 +13773,174 @@ window.DASHBOARD_DATA = {
           {
             "arch": "amd64",
             "os": "linux"
+          }
+        ],
+        "fail_rate_pct": 30.0,
+        "failure_count": 6,
+        "flakiness_report": [
+          {
+            "build_count": 3,
+            "domain": "https://build.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 66.67,
+            "first_fail": "2026-11-19",
+            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
+            "last_fail": "2026-11-23",
+            "project": "ROS"
+          },
+          {
+            "build_count": 4,
+            "domain": "https://build.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 50.0,
+            "first_fail": "2026-11-15",
+            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
+            "last_fail": "2026-11-27",
+            "project": "ROS"
+          },
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-12",
+            "job_name": "Hci__nightly-cyclonedds_ubuntu_jammy_amd64",
+            "last_fail": "2026-11-12",
+            "project": "ROS"
+          },
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-20",
+            "job_name": "Hci__nightly-fastrtps-dynamic_ubuntu_jammy_amd64",
+            "last_fail": "2026-11-20",
+            "project": "ROS"
+          },
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-12",
+            "job_name": "Hci__nightly-fastrtps_ubuntu_jammy_amd64",
+            "last_fail": "2026-11-12",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 30.0,
+            "failure_count": 6,
+            "linked_issue": null,
+            "package": "ros2service",
+            "test_name": "ros2service.ros2service.test.test_cli.test_cli",
+            "total_runs": 20
+          }
+        ],
+        "linked_issue": null,
+        "package": "ros2service",
+        "suspect_commits": null,
+        "test_name": "ros2service.ros2service.test.test_cli.test_cli",
+        "total_runs": 20
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
+          }
+        ],
+        "fail_rate_pct": 30.0,
+        "failure_count": 6,
+        "flakiness_report": [
+          {
+            "build_count": 3,
+            "domain": "https://build.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 66.67,
+            "first_fail": "2026-11-19",
+            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
+            "last_fail": "2026-11-23",
+            "project": "ROS"
+          },
+          {
+            "build_count": 4,
+            "domain": "https://build.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 50.0,
+            "first_fail": "2026-11-15",
+            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
+            "last_fail": "2026-11-27",
+            "project": "ROS"
+          },
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-12",
+            "job_name": "Hci__nightly-cyclonedds_ubuntu_jammy_amd64",
+            "last_fail": "2026-11-12",
+            "project": "ROS"
+          },
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-20",
+            "job_name": "Hci__nightly-fastrtps-dynamic_ubuntu_jammy_amd64",
+            "last_fail": "2026-11-20",
+            "project": "ROS"
+          },
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-12",
+            "job_name": "Hci__nightly-fastrtps_ubuntu_jammy_amd64",
+            "last_fail": "2026-11-12",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 30.0,
+            "failure_count": 6,
+            "linked_issue": null,
+            "package": "ros2topic",
+            "test_name": "ros2topic.ros2topic.test.test_cli.test_cli",
+            "total_runs": 20
+          }
+        ],
+        "linked_issue": null,
+        "package": "ros2topic",
+        "suspect_commits": null,
+        "test_name": "ros2topic.ros2topic.test.test_cli.test_cli",
+        "total_runs": 20
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
           },
           {
             "arch": "amd64",
@@ -15087,20 +13951,20 @@ window.DASHBOARD_DATA = {
         "failure_count": 3,
         "flakiness_report": [
           {
-            "build_count": 6,
+            "build_count": 5,
             "domain": "https://build.osrfoundation.org",
             "failure_count": 2,
-            "failure_percentage": 33.33,
+            "failure_percentage": 40.0,
             "first_fail": "2026-11-19",
             "job_name": "gz_sensors-main-cnlwin",
             "last_fail": "2026-11-26",
             "project": "GAZEBO"
           },
           {
-            "build_count": 5,
+            "build_count": 6,
             "domain": "https://build.osrfoundation.org",
             "failure_count": 1,
-            "failure_percentage": 20.0,
+            "failure_percentage": 16.67,
             "first_fail": "2026-11-26",
             "job_name": "gz_sensors-ci-main-resolute-amd64",
             "last_fail": "2026-11-26",
@@ -15149,20 +14013,20 @@ window.DASHBOARD_DATA = {
         "failure_count": 3,
         "flakiness_report": [
           {
-            "build_count": 6,
+            "build_count": 5,
             "domain": "https://build.osrfoundation.org",
             "failure_count": 2,
-            "failure_percentage": 33.33,
+            "failure_percentage": 40.0,
             "first_fail": "2026-11-19",
             "job_name": "gz_sensors-main-cnlwin",
             "last_fail": "2026-11-26",
             "project": "GAZEBO"
           },
           {
-            "build_count": 5,
+            "build_count": 6,
             "domain": "https://build.osrfoundation.org",
             "failure_count": 1,
-            "failure_percentage": 20.0,
+            "failure_percentage": 16.67,
             "first_fail": "2026-11-26",
             "job_name": "gz_sensors-ci-main-resolute-amd64",
             "last_fail": "2026-11-26",
@@ -15215,7 +14079,7 @@ window.DASHBOARD_DATA = {
             "domain": "https://ci.ros2.org",
             "failure_count": 7,
             "failure_percentage": 35.0,
-            "first_fail": "2026-11-11",
+            "first_fail": "2026-11-14",
             "job_name": "nightly_win_rep",
             "last_fail": "2026-11-30",
             "project": "ROS"
@@ -15247,6 +14111,156 @@ window.DASHBOARD_DATA = {
             "fail_rate_pct": 27.5,
             "failure_count": 11,
             "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/136",
+            "package": "projectroot",
+            "test_name": "projectroot.gtest_multithreaded__rmw_connextdds",
+            "total_runs": 40
+          }
+        ],
+        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/136",
+        "package": "projectroot",
+        "suspect_commits": null,
+        "test_name": "projectroot.gtest_multithreaded__rmw_connextdds",
+        "total_runs": 40
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "linux"
+          }
+        ],
+        "fail_rate_pct": 26.32,
+        "failure_count": 5,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 6,
+            "failure_percentage": 30.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_linux-aarch64_repeated",
+            "last_fail": "2026-12-01",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 26.32,
+            "failure_count": 5,
+            "linked_issue": null,
+            "package": "projectroot",
+            "test_name": "projectroot.test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp",
+            "total_runs": 19
+          }
+        ],
+        "linked_issue": null,
+        "package": "projectroot",
+        "suspect_commits": null,
+        "test_name": "projectroot.test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp",
+        "total_runs": 19
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "linux"
+          }
+        ],
+        "fail_rate_pct": 26.32,
+        "failure_count": 5,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 6,
+            "failure_percentage": 30.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_linux-aarch64_repeated",
+            "last_fail": "2026-12-01",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 26.32,
+            "failure_count": 5,
+            "linked_issue": null,
+            "package": "test_communication",
+            "test_name": "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp.test_processes_finished_gracefully[UnboundedSequences]",
+            "total_runs": 19
+          }
+        ],
+        "linked_issue": null,
+        "package": "test_communication",
+        "suspect_commits": null,
+        "test_name": "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp.test_processes_finished_gracefully[UnboundedSequences]",
+        "total_runs": 19
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
+          },
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 25.0,
+        "failure_count": 10,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 6,
+            "failure_percentage": 30.0,
+            "first_fail": "2026-11-15",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-11-30",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 5,
+            "failure_percentage": 25.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_linux_repeated",
+            "last_fail": "2026-11-29",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "fail_rate_pct": 25.0,
+            "failure_count": 10,
+            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/136",
             "package": "test_rclcpp",
             "test_name": "test_rclcpp.gtest_multithreaded__rmw_connextdds.gtest.missing_result",
             "total_runs": 40
@@ -15261,235 +14275,9 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "aarch64",
-            "os": "linux"
+            "arch": "unknown",
+            "os": "unknown"
           },
-          {
-            "arch": "amd64",
-            "os": "linux"
-          },
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "fail_rate_pct": 25.62,
-        "failure_count": 31,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 15,
-            "failure_percentage": 75.0,
-            "first_fail": "2026-11-11",
-            "job_name": "nightly_linux_repeated",
-            "last_fail": "2026-12-01",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 10,
-            "failure_percentage": 50.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_linux-aarch64_repeated",
-            "last_fail": "2026-12-01",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 4,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-30",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 5.0,
-            "first_fail": "2026-11-25",
-            "job_name": "nightly_win_rel",
-            "last_fail": "2026-11-25",
-            "project": "ROS"
-          },
-          {
-            "build_count": 21,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 4.76,
-            "first_fail": "2026-11-24",
-            "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
-            "last_fail": "2026-11-24",
-            "project": "ROS"
-          },
-          {
-            "build_count": 21,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 4.76,
-            "first_fail": "2026-11-19",
-            "job_name": "nightly_linux_release",
-            "last_fail": "2026-11-19",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "linux"
-              },
-              {
-                "arch": "amd64",
-                "os": "linux"
-              },
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 25.62,
-            "failure_count": 31,
-            "linked_issue": "https://github.com/ros2/demos/issues/693",
-            "package": "demo_nodes_cpp",
-            "test_name": "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events__rmw_connextdds.test_processes_output",
-            "total_runs": 121
-          }
-        ],
-        "linked_issue": "https://github.com/ros2/demos/issues/693",
-        "package": "demo_nodes_cpp",
-        "suspect_commits": null,
-        "test_name": "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events__rmw_connextdds.test_processes_output",
-        "total_runs": 121
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "linux"
-          },
-          {
-            "arch": "amd64",
-            "os": "linux"
-          },
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "fail_rate_pct": 25.4,
-        "failure_count": 32,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 15,
-            "failure_percentage": 75.0,
-            "first_fail": "2026-11-11",
-            "job_name": "nightly_linux_repeated",
-            "last_fail": "2026-12-01",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 10,
-            "failure_percentage": 50.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_linux-aarch64_repeated",
-            "last_fail": "2026-12-01",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-18",
-            "job_name": "Lci__nightly-connext_ubuntu_resolute_amd64",
-            "last_fail": "2026-11-18",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 4,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-30",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 5.0,
-            "first_fail": "2026-11-25",
-            "job_name": "nightly_win_rel",
-            "last_fail": "2026-11-25",
-            "project": "ROS"
-          },
-          {
-            "build_count": 21,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 4.76,
-            "first_fail": "2026-11-24",
-            "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
-            "last_fail": "2026-11-24",
-            "project": "ROS"
-          },
-          {
-            "build_count": 21,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 4.76,
-            "first_fail": "2026-11-19",
-            "job_name": "nightly_linux_release",
-            "last_fail": "2026-11-19",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "linux"
-              },
-              {
-                "arch": "amd64",
-                "os": "linux"
-              },
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 25.4,
-            "failure_count": 32,
-            "linked_issue": "https://github.com/ros2/demos/issues/693",
-            "package": "projectroot",
-            "test_name": "projectroot.test_tutorial_parameter_events__rmw_connextdds",
-            "total_runs": 126
-          }
-        ],
-        "linked_issue": "https://github.com/ros2/demos/issues/693",
-        "package": "projectroot",
-        "suspect_commits": null,
-        "test_name": "projectroot.test_tutorial_parameter_events__rmw_connextdds",
-        "total_runs": 126
-      },
-      {
-        "affected_platforms": [
           {
             "arch": "amd64",
             "os": "linux"
@@ -15498,16 +14286,6 @@ window.DASHBOARD_DATA = {
         "fail_rate_pct": 24.64,
         "failure_count": 17,
         "flakiness_report": [
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 40.0,
-            "first_fail": "2026-11-25",
-            "job_name": "Kci__nightly-release_ubuntu_noble_amd64",
-            "last_fail": "2026-11-29",
-            "project": "ROS"
-          },
           {
             "build_count": 5,
             "domain": "https://build.osrfoundation.org",
@@ -15529,16 +14307,6 @@ window.DASHBOARD_DATA = {
             "project": "GAZEBO"
           },
           {
-            "build_count": 3,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 33.33,
-            "first_fail": "2026-11-29",
-            "job_name": "Kci__nightly-debug_ubuntu_noble_amd64",
-            "last_fail": "2026-11-29",
-            "project": "ROS"
-          },
-          {
             "build_count": 4,
             "domain": "https://build.ros2.org",
             "failure_count": 1,
@@ -15549,33 +14317,13 @@ window.DASHBOARD_DATA = {
             "project": "ROS"
           },
           {
-            "build_count": 4,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 25.0,
-            "first_fail": "2026-11-29",
-            "job_name": "Kci__nightly-connext_ubuntu_noble_amd64",
-            "last_fail": "2026-11-29",
-            "project": "ROS"
-          },
-          {
             "build_count": 5,
             "domain": "https://build.ros2.org",
             "failure_count": 1,
             "failure_percentage": 20.0,
-            "first_fail": "2026-11-25",
-            "job_name": "Kci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
-            "last_fail": "2026-11-25",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-25",
-            "job_name": "Kci__nightly-zenoh_ubuntu_noble_amd64",
-            "last_fail": "2026-11-25",
+            "first_fail": "2026-12-01",
+            "job_name": "Jci__nightly-release_ubuntu_noble_amd64",
+            "last_fail": "2026-12-01",
             "project": "ROS"
           },
           {
@@ -15644,6 +14392,10 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
+                "arch": null,
+                "os": null
+              },
+              {
                 "arch": "amd64",
                 "os": "linux"
               }
@@ -15683,11 +14435,11 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 9,
-            "failure_percentage": 45.0,
+            "failure_count": 10,
+            "failure_percentage": 50.0,
             "first_fail": "2026-11-14",
             "job_name": "nightly_win_rep",
-            "last_fail": "2026-12-01",
+            "last_fail": "2026-12-02",
             "project": "ROS"
           },
           {
@@ -15755,209 +14507,89 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
+            "arch": "aarch64",
             "os": "linux"
           },
-          {
-            "arch": "aarch64",
-            "os": "macos"
-          }
-        ],
-        "fail_rate_pct": 23.81,
-        "failure_count": 5,
-        "flakiness_report": [
-          {
-            "build_count": 5,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 2,
-            "failure_percentage": 40.0,
-            "first_fail": "2026-11-12",
-            "job_name": "gz_gui-ci-gz-gui9-noble-amd64",
-            "last_fail": "2026-11-18",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 9,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 2,
-            "failure_percentage": 22.22,
-            "first_fail": "2026-11-27",
-            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
-            "last_fail": "2026-11-28",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 7,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 14.29,
-            "first_fail": "2026-11-30",
-            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
-            "last_fail": "2026-11-30",
-            "project": "GAZEBO"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              },
-              {
-                "arch": "aarch64",
-                "os": "macos"
-              }
-            ],
-            "fail_rate_pct": 23.81,
-            "failure_count": 5,
-            "linked_issue": "https://github.com/gazebo-tooling/release-tools/issues/1572",
-            "package": "UNIT_Dialog_TEST",
-            "test_name": "UNIT_Dialog_TEST.test_ran",
-            "total_runs": 21
-          }
-        ],
-        "linked_issue": "https://github.com/gazebo-tooling/release-tools/issues/1572",
-        "package": "UNIT_Dialog_TEST",
-        "suspect_commits": null,
-        "test_name": "UNIT_Dialog_TEST.test_ran",
-        "total_runs": 21
-      },
-      {
-        "affected_platforms": [
           {
             "arch": "amd64",
             "os": "linux"
           },
           {
-            "arch": "aarch64",
-            "os": "macos"
-          }
-        ],
-        "fail_rate_pct": 23.81,
-        "failure_count": 5,
-        "flakiness_report": [
-          {
-            "build_count": 5,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 2,
-            "failure_percentage": 40.0,
-            "first_fail": "2026-11-12",
-            "job_name": "gz_gui-ci-gz-gui9-noble-amd64",
-            "last_fail": "2026-11-18",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 9,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 2,
-            "failure_percentage": 22.22,
-            "first_fail": "2026-11-27",
-            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
-            "last_fail": "2026-11-28",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 7,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 14.29,
-            "first_fail": "2026-11-30",
-            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
-            "last_fail": "2026-11-30",
-            "project": "GAZEBO"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              },
-              {
-                "arch": "aarch64",
-                "os": "macos"
-              }
-            ],
-            "fail_rate_pct": 23.81,
-            "failure_count": 5,
-            "linked_issue": "https://github.com/gazebo-tooling/release-tools/issues/1572",
-            "package": "UNIT_Helpers_TEST",
-            "test_name": "UNIT_Helpers_TEST.test_ran",
-            "total_runs": 21
-          }
-        ],
-        "linked_issue": "https://github.com/gazebo-tooling/release-tools/issues/1572",
-        "package": "UNIT_Helpers_TEST",
-        "suspect_commits": null,
-        "test_name": "UNIT_Helpers_TEST.test_ran",
-        "total_runs": 21
-      },
-      {
-        "affected_platforms": [
-          {
             "arch": "amd64",
-            "os": "linux"
+            "os": "windows"
           }
         ],
-        "fail_rate_pct": 23.81,
-        "failure_count": 5,
-        "flakiness_report": [
-          {
-            "build_count": 21,
-            "domain": "https://build.ros2.org",
-            "failure_count": 6,
-            "failure_percentage": 28.57,
-            "first_fail": "2026-11-11",
-            "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
-            "last_fail": "2026-11-30",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              }
-            ],
-            "fail_rate_pct": 23.81,
-            "failure_count": 5,
-            "linked_issue": null,
-            "package": "test_tf2",
-            "test_name": "test_tf2.BufferClientTestAfterShutdown__test_static_publisher_launch_py.test_exit_code",
-            "total_runs": 21
-          }
-        ],
-        "linked_issue": null,
-        "package": "test_tf2",
-        "suspect_commits": null,
-        "test_name": "test_tf2.BufferClientTestAfterShutdown__test_static_publisher_launch_py.test_exit_code",
-        "total_runs": 21
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "linux"
-          }
-        ],
-        "fail_rate_pct": 21.05,
-        "failure_count": 4,
+        "fail_rate_pct": 21.58,
+        "failure_count": 30,
         "flakiness_report": [
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 4,
-            "failure_percentage": 20.0,
+            "failure_count": 14,
+            "failure_percentage": 70.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_linux_repeated",
+            "last_fail": "2026-12-01",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 10,
+            "failure_percentage": 50.0,
             "first_fail": "2026-11-12",
             "job_name": "nightly_linux-aarch64_repeated",
-            "last_fail": "2026-11-27",
+            "last_fail": "2026-12-01",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 5,
+            "failure_percentage": 25.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-12-02",
+            "project": "ROS"
+          },
+          {
+            "build_count": 19,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 5.26,
+            "first_fail": "2026-12-01",
+            "job_name": "Rci__nightly-release_ubuntu_resolute_amd64",
+            "last_fail": "2026-12-01",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 5.0,
+            "first_fail": "2026-11-25",
+            "job_name": "nightly_win_rel",
+            "last_fail": "2026-11-25",
+            "project": "ROS"
+          },
+          {
+            "build_count": 21,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 4.76,
+            "first_fail": "2026-11-24",
+            "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
+            "last_fail": "2026-11-24",
+            "project": "ROS"
+          },
+          {
+            "build_count": 21,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 4.76,
+            "first_fail": "2026-11-19",
+            "job_name": "nightly_linux_release",
+            "last_fail": "2026-11-19",
             "project": "ROS"
           }
         ],
@@ -15968,21 +14600,159 @@ window.DASHBOARD_DATA = {
               {
                 "arch": "aarch64",
                 "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "windows"
               }
             ],
-            "fail_rate_pct": 21.05,
-            "failure_count": 4,
-            "linked_issue": null,
-            "package": "test_communication",
-            "test_name": "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds.test_processes_finished_gracefully[UnboundedSequences]",
-            "total_runs": 19
+            "fail_rate_pct": 21.58,
+            "failure_count": 30,
+            "linked_issue": "https://github.com/ros2/demos/issues/693",
+            "package": "demo_nodes_cpp",
+            "test_name": "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events__rmw_connextdds.test_processes_output",
+            "total_runs": 139
           }
         ],
-        "linked_issue": null,
-        "package": "test_communication",
+        "linked_issue": "https://github.com/ros2/demos/issues/693",
+        "package": "demo_nodes_cpp",
         "suspect_commits": null,
-        "test_name": "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds.test_processes_finished_gracefully[UnboundedSequences]",
-        "total_runs": 19
+        "test_name": "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events__rmw_connextdds.test_processes_output",
+        "total_runs": 139
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "linux"
+          },
+          {
+            "arch": "amd64",
+            "os": "linux"
+          },
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 21.38,
+        "failure_count": 31,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 14,
+            "failure_percentage": 70.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_linux_repeated",
+            "last_fail": "2026-12-01",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 10,
+            "failure_percentage": 50.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_linux-aarch64_repeated",
+            "last_fail": "2026-12-01",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 5,
+            "failure_percentage": 25.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-12-02",
+            "project": "ROS"
+          },
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-18",
+            "job_name": "Lci__nightly-connext_ubuntu_resolute_amd64",
+            "last_fail": "2026-11-18",
+            "project": "ROS"
+          },
+          {
+            "build_count": 19,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 5.26,
+            "first_fail": "2026-12-01",
+            "job_name": "Rci__nightly-release_ubuntu_resolute_amd64",
+            "last_fail": "2026-12-01",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 5.0,
+            "first_fail": "2026-11-25",
+            "job_name": "nightly_win_rel",
+            "last_fail": "2026-11-25",
+            "project": "ROS"
+          },
+          {
+            "build_count": 21,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 4.76,
+            "first_fail": "2026-11-24",
+            "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
+            "last_fail": "2026-11-24",
+            "project": "ROS"
+          },
+          {
+            "build_count": 21,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 4.76,
+            "first_fail": "2026-11-19",
+            "job_name": "nightly_linux_release",
+            "last_fail": "2026-11-19",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "fail_rate_pct": 21.38,
+            "failure_count": 31,
+            "linked_issue": "https://github.com/ros2/demos/issues/693",
+            "package": "projectroot",
+            "test_name": "projectroot.test_tutorial_parameter_events__rmw_connextdds",
+            "total_runs": 145
+          }
+        ],
+        "linked_issue": "https://github.com/ros2/demos/issues/693",
+        "package": "projectroot",
+        "suspect_commits": null,
+        "test_name": "projectroot.test_tutorial_parameter_events__rmw_connextdds",
+        "total_runs": 145
       },
       {
         "affected_platforms": [
@@ -15997,9 +14767,9 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 5,
-            "failure_percentage": 25.0,
-            "first_fail": "2026-11-11",
+            "failure_count": 4,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-15",
             "job_name": "nightly_win_rep",
             "last_fail": "2026-11-26",
             "project": "ROS"
@@ -16043,9 +14813,9 @@ window.DASHBOARD_DATA = {
             "domain": "https://ci.ros2.org",
             "failure_count": 4,
             "failure_percentage": 20.0,
-            "first_fail": "2026-11-12",
+            "first_fail": "2026-11-22",
             "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-23",
+            "last_fail": "2026-12-02",
             "project": "ROS"
           }
         ],
@@ -16061,15 +14831,89 @@ window.DASHBOARD_DATA = {
             "fail_rate_pct": 20.0,
             "failure_count": 4,
             "linked_issue": null,
-            "package": "rcl",
-            "test_name": "rcl.TestServiceEventPublisherWithServicesAndClientsFixture.test_service_event_publisher_with_subscriber_disable_service_events",
+            "package": "projectroot",
+            "test_name": "projectroot.gtest_timeout_subscriber__rmw_zenoh_cpp",
             "total_runs": 20
           }
         ],
         "linked_issue": null,
-        "package": "rcl",
+        "package": "projectroot",
         "suspect_commits": null,
-        "test_name": "rcl.TestServiceEventPublisherWithServicesAndClientsFixture.test_service_event_publisher_with_subscriber_disable_service_events",
+        "test_name": "projectroot.gtest_timeout_subscriber__rmw_zenoh_cpp",
+        "total_runs": 20
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
+          }
+        ],
+        "fail_rate_pct": 20.0,
+        "failure_count": 4,
+        "flakiness_report": [
+          {
+            "build_count": 3,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 33.33,
+            "first_fail": "2026-11-23",
+            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
+            "last_fail": "2026-11-23",
+            "project": "ROS"
+          },
+          {
+            "build_count": 4,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 25.0,
+            "first_fail": "2026-11-23",
+            "job_name": "Jci__nightly-debug_ubuntu_noble_amd64",
+            "last_fail": "2026-11-23",
+            "project": "ROS"
+          },
+          {
+            "build_count": 4,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 25.0,
+            "first_fail": "2026-11-23",
+            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
+            "last_fail": "2026-11-23",
+            "project": "ROS"
+          },
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-23",
+            "job_name": "Jci__nightly-release_ubuntu_noble_amd64",
+            "last_fail": "2026-11-23",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 20.0,
+            "failure_count": 4,
+            "linked_issue": null,
+            "package": "rqt_bag",
+            "test_name": "rqt_bag.test.test_rosbag2_compression.test_all_entries_from_compressed_bag",
+            "total_runs": 20
+          }
+        ],
+        "linked_issue": null,
+        "package": "rqt_bag",
+        "suspect_commits": null,
+        "test_name": "rqt_bag.test.test_rosbag2_compression.test_all_entries_from_compressed_bag",
         "total_runs": 20
       },
       {
@@ -16085,9 +14929,9 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 5,
-            "failure_percentage": 25.0,
-            "first_fail": "2026-11-11",
+            "failure_count": 4,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-15",
             "job_name": "nightly_win_rep",
             "last_fail": "2026-11-26",
             "project": "ROS"
@@ -16121,44 +14965,88 @@ window.DASHBOARD_DATA = {
           {
             "arch": "amd64",
             "os": "linux"
-          },
-          {
-            "arch": "amd64",
-            "os": "windows"
           }
         ],
-        "fail_rate_pct": 19.35,
-        "failure_count": 6,
+        "fail_rate_pct": 19.05,
+        "failure_count": 4,
         "flakiness_report": [
           {
-            "build_count": 4,
+            "build_count": 21,
             "domain": "https://build.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 75.0,
-            "first_fail": "2026-11-11",
-            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
-            "last_fail": "2026-11-23",
+            "failure_count": 5,
+            "failure_percentage": 23.81,
+            "first_fail": "2026-11-12",
+            "job_name": "Rci__nightly-connext_ubuntu_resolute_amd64",
+            "last_fail": "2026-11-30",
             "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 19.05,
+            "failure_count": 4,
+            "linked_issue": null,
+            "package": "test_tf2",
+            "test_name": "test_tf2.BufferClientTestAfterShutdown__test_static_publisher_launch_py.test_exit_code",
+            "total_runs": 21
+          }
+        ],
+        "linked_issue": null,
+        "package": "test_tf2",
+        "suspect_commits": null,
+        "test_name": "test_tf2.BufferClientTestAfterShutdown__test_static_publisher_launch_py.test_exit_code",
+        "total_runs": 21
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
           },
           {
-            "build_count": 4,
-            "domain": "https://build.ros2.org",
+            "arch": "aarch64",
+            "os": "macos"
+          }
+        ],
+        "fail_rate_pct": 18.18,
+        "failure_count": 4,
+        "flakiness_report": [
+          {
+            "build_count": 6,
+            "domain": "https://build.osrfoundation.org",
             "failure_count": 2,
-            "failure_percentage": 50.0,
-            "first_fail": "2026-11-15",
-            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
-            "last_fail": "2026-11-27",
-            "project": "ROS"
+            "failure_percentage": 33.33,
+            "first_fail": "2026-11-12",
+            "job_name": "gz_gui-ci-gz-gui9-noble-amd64",
+            "last_fail": "2026-11-18",
+            "project": "GAZEBO"
           },
           {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
+            "build_count": 10,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 2,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-27",
+            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
+            "last_fail": "2026-11-28",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 7,
+            "domain": "https://build.osrfoundation.org",
             "failure_count": 1,
-            "failure_percentage": 5.0,
-            "first_fail": "2026-11-21",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-21",
-            "project": "ROS"
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-30",
+            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
+            "last_fail": "2026-11-30",
+            "project": "GAZEBO"
           }
         ],
         "group_size": 1,
@@ -16170,366 +15058,22 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               },
               {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 19.35,
-            "failure_count": 6,
-            "linked_issue": null,
-            "package": "sros2",
-            "test_name": "sros2.test.sros2.commands.security.verbs.test_generate_policy_no_nodes.test_generate_policy_no_nodes",
-            "total_runs": 31
-          }
-        ],
-        "linked_issue": null,
-        "package": "sros2",
-        "suspect_commits": null,
-        "test_name": "sros2.test.sros2.commands.security.verbs.test_generate_policy_no_nodes.test_generate_policy_no_nodes",
-        "total_runs": 31
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "macos"
-          }
-        ],
-        "fail_rate_pct": 18.75,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 9,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 2,
-            "failure_percentage": 22.22,
-            "first_fail": "2026-11-27",
-            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
-            "last_fail": "2026-11-28",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 7,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 14.29,
-            "first_fail": "2026-11-30",
-            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
-            "last_fail": "2026-11-30",
-            "project": "GAZEBO"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
                 "arch": "aarch64",
                 "os": "macos"
-              }
-            ],
-            "fail_rate_pct": 18.75,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "UNIT_ImageDisplay_TEST",
-            "test_name": "UNIT_ImageDisplay_TEST.test_ran",
-            "total_runs": 16
-          }
-        ],
-        "linked_issue": null,
-        "package": "UNIT_ImageDisplay_TEST",
-        "suspect_commits": null,
-        "test_name": "UNIT_ImageDisplay_TEST.test_ran",
-        "total_runs": 16
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "macos"
-          }
-        ],
-        "fail_rate_pct": 18.75,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 9,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 2,
-            "failure_percentage": 22.22,
-            "first_fail": "2026-11-27",
-            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
-            "last_fail": "2026-11-28",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 7,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 14.29,
-            "first_fail": "2026-11-30",
-            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
-            "last_fail": "2026-11-30",
-            "project": "GAZEBO"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "macos"
-              }
-            ],
-            "fail_rate_pct": 18.75,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "UNIT_KeyPublisher_TEST",
-            "test_name": "UNIT_KeyPublisher_TEST.test_ran",
-            "total_runs": 16
-          }
-        ],
-        "linked_issue": null,
-        "package": "UNIT_KeyPublisher_TEST",
-        "suspect_commits": null,
-        "test_name": "UNIT_KeyPublisher_TEST.test_ran",
-        "total_runs": 16
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "macos"
-          }
-        ],
-        "fail_rate_pct": 18.75,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 9,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 2,
-            "failure_percentage": 22.22,
-            "first_fail": "2026-11-27",
-            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
-            "last_fail": "2026-11-28",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 7,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 14.29,
-            "first_fail": "2026-11-30",
-            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
-            "last_fail": "2026-11-30",
-            "project": "GAZEBO"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "macos"
-              }
-            ],
-            "fail_rate_pct": 18.75,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "UNIT_Plugin_TEST",
-            "test_name": "UNIT_Plugin_TEST.test_ran",
-            "total_runs": 16
-          }
-        ],
-        "linked_issue": null,
-        "package": "UNIT_Plugin_TEST",
-        "suspect_commits": null,
-        "test_name": "UNIT_Plugin_TEST.test_ran",
-        "total_runs": 16
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "macos"
-          }
-        ],
-        "fail_rate_pct": 18.75,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 9,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 2,
-            "failure_percentage": 22.22,
-            "first_fail": "2026-11-27",
-            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
-            "last_fail": "2026-11-28",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 7,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 14.29,
-            "first_fail": "2026-11-30",
-            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
-            "last_fail": "2026-11-30",
-            "project": "GAZEBO"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "macos"
-              }
-            ],
-            "fail_rate_pct": 18.75,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "UNIT_Screenshot_TEST",
-            "test_name": "UNIT_Screenshot_TEST.test_ran",
-            "total_runs": 16
-          }
-        ],
-        "linked_issue": null,
-        "package": "UNIT_Screenshot_TEST",
-        "suspect_commits": null,
-        "test_name": "UNIT_Screenshot_TEST.test_ran",
-        "total_runs": 16
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "macos"
-          }
-        ],
-        "fail_rate_pct": 18.75,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 9,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 2,
-            "failure_percentage": 22.22,
-            "first_fail": "2026-11-27",
-            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
-            "last_fail": "2026-11-28",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 7,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 14.29,
-            "first_fail": "2026-11-30",
-            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
-            "last_fail": "2026-11-30",
-            "project": "GAZEBO"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "macos"
-              }
-            ],
-            "fail_rate_pct": 18.75,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "UNIT_TopicEcho_TEST",
-            "test_name": "UNIT_TopicEcho_TEST.test_ran",
-            "total_runs": 16
-          }
-        ],
-        "linked_issue": null,
-        "package": "UNIT_TopicEcho_TEST",
-        "suspect_commits": null,
-        "test_name": "UNIT_TopicEcho_TEST.test_ran",
-        "total_runs": 16
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "linux"
-          }
-        ],
-        "fail_rate_pct": 18.18,
-        "failure_count": 4,
-        "flakiness_report": [
-          {
-            "build_count": 4,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 25.0,
-            "first_fail": "2026-11-23",
-            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
-            "last_fail": "2026-11-23",
-            "project": "ROS"
-          },
-          {
-            "build_count": 4,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 25.0,
-            "first_fail": "2026-11-23",
-            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
-            "last_fail": "2026-11-23",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-23",
-            "job_name": "Jci__nightly-debug_ubuntu_noble_amd64",
-            "last_fail": "2026-11-23",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-23",
-            "job_name": "Jci__nightly-release_ubuntu_noble_amd64",
-            "last_fail": "2026-11-23",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
               }
             ],
             "fail_rate_pct": 18.18,
             "failure_count": 4,
-            "linked_issue": null,
-            "package": "rqt_bag",
-            "test_name": "rqt_bag.test.test_rosbag2_compression.test_all_entries_from_compressed_bag",
+            "linked_issue": "https://github.com/gazebo-tooling/release-tools/issues/1572",
+            "package": "UNIT_Helpers_TEST",
+            "test_name": "UNIT_Helpers_TEST.test_ran",
             "total_runs": 22
           }
         ],
-        "linked_issue": null,
-        "package": "rqt_bag",
+        "linked_issue": "https://github.com/gazebo-tooling/release-tools/issues/1572",
+        "package": "UNIT_Helpers_TEST",
         "suspect_commits": null,
-        "test_name": "rqt_bag.test.test_rosbag2_compression.test_all_entries_from_compressed_bag",
+        "test_name": "UNIT_Helpers_TEST.test_ran",
         "total_runs": 22
       },
       {
@@ -16593,6 +15137,392 @@ window.DASHBOARD_DATA = {
         "suspect_commits": null,
         "test_name": "projectroot.test_publisher_subscriber__rclpy__rclcpp__rmw_cyclonedds_cpp__rmw_fastrtps_cpp",
         "total_runs": 39
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "macos"
+          }
+        ],
+        "fail_rate_pct": 17.65,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 10,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 2,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-27",
+            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
+            "last_fail": "2026-11-28",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 7,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 1,
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-30",
+            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
+            "last_fail": "2026-11-30",
+            "project": "GAZEBO"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "macos"
+              }
+            ],
+            "fail_rate_pct": 17.65,
+            "failure_count": 3,
+            "linked_issue": null,
+            "package": "UNIT_ImageDisplay_TEST",
+            "test_name": "UNIT_ImageDisplay_TEST.test_ran",
+            "total_runs": 17
+          }
+        ],
+        "linked_issue": null,
+        "package": "UNIT_ImageDisplay_TEST",
+        "suspect_commits": null,
+        "test_name": "UNIT_ImageDisplay_TEST.test_ran",
+        "total_runs": 17
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "macos"
+          }
+        ],
+        "fail_rate_pct": 17.65,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 10,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 2,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-27",
+            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
+            "last_fail": "2026-11-28",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 7,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 1,
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-30",
+            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
+            "last_fail": "2026-11-30",
+            "project": "GAZEBO"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "macos"
+              }
+            ],
+            "fail_rate_pct": 17.65,
+            "failure_count": 3,
+            "linked_issue": null,
+            "package": "UNIT_KeyPublisher_TEST",
+            "test_name": "UNIT_KeyPublisher_TEST.test_ran",
+            "total_runs": 17
+          }
+        ],
+        "linked_issue": null,
+        "package": "UNIT_KeyPublisher_TEST",
+        "suspect_commits": null,
+        "test_name": "UNIT_KeyPublisher_TEST.test_ran",
+        "total_runs": 17
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "macos"
+          }
+        ],
+        "fail_rate_pct": 17.65,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 10,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 2,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-27",
+            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
+            "last_fail": "2026-11-28",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 7,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 1,
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-30",
+            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
+            "last_fail": "2026-11-30",
+            "project": "GAZEBO"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "macos"
+              }
+            ],
+            "fail_rate_pct": 17.65,
+            "failure_count": 3,
+            "linked_issue": null,
+            "package": "UNIT_Plugin_TEST",
+            "test_name": "UNIT_Plugin_TEST.test_ran",
+            "total_runs": 17
+          }
+        ],
+        "linked_issue": null,
+        "package": "UNIT_Plugin_TEST",
+        "suspect_commits": null,
+        "test_name": "UNIT_Plugin_TEST.test_ran",
+        "total_runs": 17
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "macos"
+          }
+        ],
+        "fail_rate_pct": 17.65,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 10,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 2,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-27",
+            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
+            "last_fail": "2026-11-28",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 7,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 1,
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-30",
+            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
+            "last_fail": "2026-11-30",
+            "project": "GAZEBO"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "macos"
+              }
+            ],
+            "fail_rate_pct": 17.65,
+            "failure_count": 3,
+            "linked_issue": null,
+            "package": "UNIT_Screenshot_TEST",
+            "test_name": "UNIT_Screenshot_TEST.test_ran",
+            "total_runs": 17
+          }
+        ],
+        "linked_issue": null,
+        "package": "UNIT_Screenshot_TEST",
+        "suspect_commits": null,
+        "test_name": "UNIT_Screenshot_TEST.test_ran",
+        "total_runs": 17
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "macos"
+          }
+        ],
+        "fail_rate_pct": 17.65,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 10,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 2,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-27",
+            "job_name": "gz_gui-ci-gz-gui10-homebrew-arm64",
+            "last_fail": "2026-11-28",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 7,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 1,
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-30",
+            "job_name": "gz_gui-ci-ign-gui6-homebrew-arm64",
+            "last_fail": "2026-11-30",
+            "project": "GAZEBO"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "macos"
+              }
+            ],
+            "fail_rate_pct": 17.65,
+            "failure_count": 3,
+            "linked_issue": null,
+            "package": "UNIT_TopicEcho_TEST",
+            "test_name": "UNIT_TopicEcho_TEST.test_ran",
+            "total_runs": 17
+          }
+        ],
+        "linked_issue": null,
+        "package": "UNIT_TopicEcho_TEST",
+        "suspect_commits": null,
+        "test_name": "UNIT_TopicEcho_TEST.test_ran",
+        "total_runs": 17
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
+          },
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 16.67,
+        "failure_count": 5,
+        "flakiness_report": [
+          {
+            "build_count": 3,
+            "domain": "https://build.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 66.67,
+            "first_fail": "2026-11-19",
+            "job_name": "Jci__nightly-fastrtps_ubuntu_noble_amd64",
+            "last_fail": "2026-11-23",
+            "project": "ROS"
+          },
+          {
+            "build_count": 4,
+            "domain": "https://build.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 50.0,
+            "first_fail": "2026-11-15",
+            "job_name": "Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64",
+            "last_fail": "2026-11-27",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 5.0,
+            "first_fail": "2026-11-21",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-11-21",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "fail_rate_pct": 16.67,
+            "failure_count": 5,
+            "linked_issue": null,
+            "package": "sros2",
+            "test_name": "sros2.test.sros2.commands.security.verbs.test_generate_policy_no_nodes.test_generate_policy_no_nodes",
+            "total_runs": 30
+          }
+        ],
+        "linked_issue": null,
+        "package": "sros2",
+        "suspect_commits": null,
+        "test_name": "sros2.test.sros2.commands.security.verbs.test_generate_policy_no_nodes.test_generate_policy_no_nodes",
+        "total_runs": 30
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "linux"
+          }
+        ],
+        "fail_rate_pct": 15.79,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 4,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_linux-aarch64_repeated",
+            "last_fail": "2026-11-27",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 15.79,
+            "failure_count": 3,
+            "linked_issue": null,
+            "package": "test_communication",
+            "test_name": "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds.test_processes_finished_gracefully[UnboundedSequences]",
+            "total_runs": 19
+          }
+        ],
+        "linked_issue": null,
+        "package": "test_communication",
+        "suspect_commits": null,
+        "test_name": "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds.test_processes_finished_gracefully[UnboundedSequences]",
+        "total_runs": 19
       },
       {
         "affected_platforms": [
@@ -16675,16 +15605,6 @@ window.DASHBOARD_DATA = {
             "domain": "https://build.osrfoundation.org",
             "failure_count": 1,
             "failure_percentage": 16.67,
-            "first_fail": "2026-11-30",
-            "job_name": "gz_sensors-ci-gz-sensors8-homebrew-arm64",
-            "last_fail": "2026-11-30",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 6,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 16.67,
             "first_fail": "2026-11-29",
             "job_name": "gz_sensors-ci-gz-sensors9-homebrew-arm64",
             "last_fail": "2026-11-29",
@@ -16698,6 +15618,16 @@ window.DASHBOARD_DATA = {
             "first_fail": "2026-11-16",
             "job_name": "gz_sim-ci-main-resolute-amd64",
             "last_fail": "2026-11-19",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 7,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 1,
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-30",
+            "job_name": "gz_sensors-ci-gz-sensors8-homebrew-arm64",
+            "last_fail": "2026-11-30",
             "project": "GAZEBO"
           },
           {
@@ -16772,50 +15702,6 @@ window.DASHBOARD_DATA = {
             "failure_count": 3,
             "linked_issue": null,
             "package": "projectroot",
-            "test_name": "projectroot.gtest_multiple_service_calls__rmw_connextdds",
-            "total_runs": 20
-          }
-        ],
-        "linked_issue": null,
-        "package": "projectroot",
-        "suspect_commits": null,
-        "test_name": "projectroot.gtest_multiple_service_calls__rmw_connextdds",
-        "total_runs": 20
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "fail_rate_pct": 15.0,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 15.0,
-            "first_fail": "2026-11-21",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-30",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 15.0,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "projectroot",
             "test_name": "projectroot.gtest_spin__rmw_cyclonedds_cpp",
             "total_runs": 20
           }
@@ -16824,94 +15710,6 @@ window.DASHBOARD_DATA = {
         "package": "projectroot",
         "suspect_commits": null,
         "test_name": "projectroot.gtest_spin__rmw_cyclonedds_cpp",
-        "total_runs": 20
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "fail_rate_pct": 15.0,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 4,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-11",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-29",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 15.0,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "projectroot",
-            "test_name": "projectroot.gtest_timeout_subscriber__rmw_zenoh_cpp",
-            "total_runs": 20
-          }
-        ],
-        "linked_issue": null,
-        "package": "projectroot",
-        "suspect_commits": null,
-        "test_name": "projectroot.gtest_timeout_subscriber__rmw_zenoh_cpp",
-        "total_runs": 20
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "fail_rate_pct": 15.0,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 15.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-24",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 15.0,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "projectroot",
-            "test_name": "projectroot.test.test_get_type_description_service__rmw_connextdds",
-            "total_runs": 20
-          }
-        ],
-        "linked_issue": null,
-        "package": "projectroot",
-        "suspect_commits": null,
-        "test_name": "projectroot.test.test_get_type_description_service__rmw_connextdds",
         "total_runs": 20
       },
       {
@@ -17059,11 +15857,11 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 15.0,
+            "failure_count": 4,
+            "failure_percentage": 20.0,
             "first_fail": "2026-11-12",
             "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-24",
+            "last_fail": "2026-11-23",
             "project": "ROS"
           }
         ],
@@ -17078,16 +15876,16 @@ window.DASHBOARD_DATA = {
             ],
             "fail_rate_pct": 15.0,
             "failure_count": 3,
-            "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/263",
+            "linked_issue": null,
             "package": "rcl",
-            "test_name": "rcl.test_get_type_description_service__rmw_connextdds.gtest.missing_result",
+            "test_name": "rcl.TestServiceEventPublisherWithServicesAndClientsFixture.test_service_event_publisher_with_subscriber_disable_service_events",
             "total_runs": 20
           }
         ],
-        "linked_issue": "https://github.com/ros2/rmw_connextdds/issues/263",
+        "linked_issue": null,
         "package": "rcl",
         "suspect_commits": null,
-        "test_name": "rcl.test_get_type_description_service__rmw_connextdds.gtest.missing_result",
+        "test_name": "rcl.TestServiceEventPublisherWithServicesAndClientsFixture.test_service_event_publisher_with_subscriber_disable_service_events",
         "total_runs": 20
       },
       {
@@ -17220,50 +16018,6 @@ window.DASHBOARD_DATA = {
         "package": "test_communication",
         "suspect_commits": null,
         "test_name": "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rclcpp__rmw_fastrtps_cpp__rmw_cyclonedds_cpp.test_processes_finished_gracefully[MultiNested]",
-        "total_runs": 20
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "fail_rate_pct": 15.0,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 15.0,
-            "first_fail": "2026-11-21",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-30",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 15.0,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "test_rclcpp",
-            "test_name": "test_rclcpp.gtest_multiple_service_calls__rmw_connextdds.gtest.missing_result",
-            "total_runs": 20
-          }
-        ],
-        "linked_issue": null,
-        "package": "test_rclcpp",
-        "suspect_commits": null,
-        "test_name": "test_rclcpp.gtest_multiple_service_calls__rmw_connextdds.gtest.missing_result",
         "total_runs": 20
       },
       {
@@ -17477,36 +16231,46 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "aarch64",
-            "os": "linux"
-          },
-          {
             "arch": "amd64",
             "os": "linux"
-          }
-        ],
-        "fail_rate_pct": 12.82,
-        "failure_count": 5,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 4,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_linux-aarch64_repeated",
-            "last_fail": "2026-11-27",
-            "project": "ROS"
           },
           {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
+            "arch": "aarch64",
+            "os": "macos"
+          }
+        ],
+        "fail_rate_pct": 13.04,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 7,
+            "domain": "https://build.osrfoundation.org",
             "failure_count": 1,
-            "failure_percentage": 5.0,
-            "first_fail": "2026-11-24",
-            "job_name": "nightly_linux_repeated",
-            "last_fail": "2026-11-24",
-            "project": "ROS"
+            "failure_percentage": 14.29,
+            "first_fail": "2026-11-25",
+            "job_name": "gz_sim-ci-gz-sim8-homebrew-arm64",
+            "last_fail": "2026-11-25",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 8,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 1,
+            "failure_percentage": 12.5,
+            "first_fail": "2026-11-26",
+            "job_name": "gz_sim-ci-gz-sim10-noble-amd64",
+            "last_fail": "2026-11-26",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 9,
+            "domain": "https://build.osrfoundation.org",
+            "failure_count": 1,
+            "failure_percentage": 11.11,
+            "first_fail": "2026-11-25",
+            "job_name": "gz_sim-ci-gz-sim10-homebrew-arm64",
+            "last_fail": "2026-11-25",
+            "project": "GAZEBO"
           }
         ],
         "group_size": 1,
@@ -17514,27 +16278,27 @@ window.DASHBOARD_DATA = {
           {
             "affected_platforms": [
               {
-                "arch": "aarch64",
+                "arch": "amd64",
                 "os": "linux"
               },
               {
-                "arch": "amd64",
-                "os": "linux"
+                "arch": "aarch64",
+                "os": "macos"
               }
             ],
-            "fail_rate_pct": 12.82,
-            "failure_count": 5,
+            "fail_rate_pct": 13.04,
+            "failure_count": 3,
             "linked_issue": null,
-            "package": "projectroot",
-            "test_name": "projectroot.test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds",
-            "total_runs": 39
+            "package": "ResetFixture",
+            "test_name": "ResetFixture.HandleReset",
+            "total_runs": 23
           }
         ],
         "linked_issue": null,
-        "package": "projectroot",
+        "package": "ResetFixture",
         "suspect_commits": null,
-        "test_name": "projectroot.test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds",
-        "total_runs": 39
+        "test_name": "ResetFixture.HandleReset",
+        "total_runs": 23
       },
       {
         "affected_platforms": [
@@ -17615,9 +16379,9 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 5,
-            "failure_percentage": 25.0,
-            "first_fail": "2026-11-11",
+            "failure_count": 4,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-15",
             "job_name": "nightly_linux_repeated",
             "last_fail": "2026-12-01",
             "project": "ROS"
@@ -17725,160 +16489,6 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
-            "arch": "amd64",
-            "os": "linux"
-          },
-          {
-            "arch": "aarch64",
-            "os": "macos"
-          }
-        ],
-        "fail_rate_pct": 12.5,
-        "failure_count": 3,
-        "flakiness_report": [
-          {
-            "build_count": 7,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 14.29,
-            "first_fail": "2026-11-25",
-            "job_name": "gz_sim-ci-gz-sim8-homebrew-arm64",
-            "last_fail": "2026-11-25",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 8,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 12.5,
-            "first_fail": "2026-11-26",
-            "job_name": "gz_sim-ci-gz-sim10-noble-amd64",
-            "last_fail": "2026-11-26",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 9,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 11.11,
-            "first_fail": "2026-11-25",
-            "job_name": "gz_sim-ci-gz-sim10-homebrew-arm64",
-            "last_fail": "2026-11-25",
-            "project": "GAZEBO"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "amd64",
-                "os": "linux"
-              },
-              {
-                "arch": "aarch64",
-                "os": "macos"
-              }
-            ],
-            "fail_rate_pct": 12.5,
-            "failure_count": 3,
-            "linked_issue": null,
-            "package": "ResetFixture",
-            "test_name": "ResetFixture.HandleReset",
-            "total_runs": 24
-          }
-        ],
-        "linked_issue": null,
-        "package": "ResetFixture",
-        "suspect_commits": null,
-        "test_name": "ResetFixture.HandleReset",
-        "total_runs": 24
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "linux"
-          },
-          {
-            "arch": "amd64",
-            "os": "linux"
-          }
-        ],
-        "fail_rate_pct": 11.94,
-        "failure_count": 8,
-        "flakiness_report": [
-          {
-            "build_count": 6,
-            "domain": "https://build.osrfoundation.org",
-            "failure_count": 1,
-            "failure_percentage": 16.67,
-            "first_fail": "2026-11-26",
-            "job_name": "gz_rendering-ci-gz-rendering8-jammy-amd64",
-            "last_fail": "2026-11-26",
-            "project": "GAZEBO"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 15.0,
-            "first_fail": "2026-11-14",
-            "job_name": "nightly_linux-rhel_release",
-            "last_fail": "2026-11-16",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 10.0,
-            "first_fail": "2026-11-24",
-            "job_name": "nightly_linux-aarch64_release",
-            "last_fail": "2026-11-25",
-            "project": "ROS"
-          },
-          {
-            "build_count": 21,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 9.52,
-            "first_fail": "2026-11-24",
-            "job_name": "nightly_linux_release",
-            "last_fail": "2026-11-25",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "linux"
-              },
-              {
-                "arch": "amd64",
-                "os": "linux"
-              }
-            ],
-            "fail_rate_pct": 11.94,
-            "failure_count": 8,
-            "linked_issue": null,
-            "package": "gcc",
-            "test_name": "1 gcc warnings",
-            "total_runs": 67
-          }
-        ],
-        "linked_issue": null,
-        "package": "gcc",
-        "suspect_commits": null,
-        "test_name": "1 gcc warnings",
-        "total_runs": 67
-      },
-      {
-        "affected_platforms": [
-          {
             "arch": "aarch64",
             "os": "linux"
           },
@@ -17967,37 +16577,47 @@ window.DASHBOARD_DATA = {
             "os": "linux"
           }
         ],
-        "fail_rate_pct": 11.86,
-        "failure_count": 7,
+        "fail_rate_pct": 11.76,
+        "failure_count": 8,
         "flakiness_report": [
           {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 15.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_linux-rhel_repeated",
-            "last_fail": "2026-11-18",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 15.0,
-            "first_fail": "2026-11-15",
-            "job_name": "nightly_linux_repeated",
-            "last_fail": "2026-11-18",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
+            "build_count": 6,
+            "domain": "https://build.osrfoundation.org",
             "failure_count": 1,
-            "failure_percentage": 5.0,
-            "first_fail": "2026-11-17",
-            "job_name": "nightly_linux-aarch64_repeated",
-            "last_fail": "2026-11-17",
+            "failure_percentage": 16.67,
+            "first_fail": "2026-11-26",
+            "job_name": "gz_rendering-ci-gz-rendering8-jammy-amd64",
+            "last_fail": "2026-11-26",
+            "project": "GAZEBO"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 3,
+            "failure_percentage": 15.0,
+            "first_fail": "2026-11-14",
+            "job_name": "nightly_linux-rhel_release",
+            "last_fail": "2026-11-16",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 10.0,
+            "first_fail": "2026-11-24",
+            "job_name": "nightly_linux-aarch64_release",
+            "last_fail": "2026-11-25",
+            "project": "ROS"
+          },
+          {
+            "build_count": 21,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 2,
+            "failure_percentage": 9.52,
+            "first_fail": "2026-11-24",
+            "job_name": "nightly_linux_release",
+            "last_fail": "2026-11-25",
             "project": "ROS"
           }
         ],
@@ -18014,19 +16634,19 @@ window.DASHBOARD_DATA = {
                 "os": "linux"
               }
             ],
-            "fail_rate_pct": 11.86,
-            "failure_count": 7,
+            "fail_rate_pct": 11.76,
+            "failure_count": 8,
             "linked_issue": null,
-            "package": "test_launch_ros",
-            "test_name": "test_launch_ros.test.test_launch_ros.actions.test_load_composable_nodes.test_load_node_with_param_file[3-3]",
-            "total_runs": 59
+            "package": "gcc",
+            "test_name": "1 gcc warnings",
+            "total_runs": 68
           }
         ],
         "linked_issue": null,
-        "package": "test_launch_ros",
+        "package": "gcc",
         "suspect_commits": null,
-        "test_name": "test_launch_ros.test.test_launch_ros.actions.test_load_composable_nodes.test_load_node_with_param_file[3-3]",
-        "total_runs": 59
+        "test_name": "1 gcc warnings",
+        "total_runs": 68
       },
       {
         "affected_platforms": [
@@ -18090,7 +16710,7 @@ window.DASHBOARD_DATA = {
           },
           {
             "arch": "amd64",
-            "os": "windows"
+            "os": "linux"
           }
         ],
         "fail_rate_pct": 10.26,
@@ -18099,11 +16719,11 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 15.0,
+            "failure_count": 4,
+            "failure_percentage": 20.0,
             "first_fail": "2026-11-12",
             "job_name": "nightly_linux-aarch64_repeated",
-            "last_fail": "2026-11-25",
+            "last_fail": "2026-11-27",
             "project": "ROS"
           },
           {
@@ -18111,9 +16731,9 @@ window.DASHBOARD_DATA = {
             "domain": "https://ci.ros2.org",
             "failure_count": 1,
             "failure_percentage": 5.0,
-            "first_fail": "2026-11-25",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-25",
+            "first_fail": "2026-11-24",
+            "job_name": "nightly_linux_repeated",
+            "last_fail": "2026-11-24",
             "project": "ROS"
           }
         ],
@@ -18127,83 +16747,21 @@ window.DASHBOARD_DATA = {
               },
               {
                 "arch": "amd64",
-                "os": "windows"
+                "os": "linux"
               }
             ],
             "fail_rate_pct": 10.26,
             "failure_count": 4,
             "linked_issue": null,
             "package": "projectroot",
-            "test_name": "projectroot.gtest_local_parameters__rmw_connextdds",
+            "test_name": "projectroot.test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds",
             "total_runs": 39
           }
         ],
         "linked_issue": null,
         "package": "projectroot",
         "suspect_commits": null,
-        "test_name": "projectroot.gtest_local_parameters__rmw_connextdds",
-        "total_runs": 39
-      },
-      {
-        "affected_platforms": [
-          {
-            "arch": "aarch64",
-            "os": "linux"
-          },
-          {
-            "arch": "amd64",
-            "os": "windows"
-          }
-        ],
-        "fail_rate_pct": 10.26,
-        "failure_count": 4,
-        "flakiness_report": [
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 3,
-            "failure_percentage": 15.0,
-            "first_fail": "2026-11-12",
-            "job_name": "nightly_linux-aarch64_repeated",
-            "last_fail": "2026-11-25",
-            "project": "ROS"
-          },
-          {
-            "build_count": 20,
-            "domain": "https://ci.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 5.0,
-            "first_fail": "2026-11-25",
-            "job_name": "nightly_win_rep",
-            "last_fail": "2026-11-25",
-            "project": "ROS"
-          }
-        ],
-        "group_size": 1,
-        "grouped_tests": [
-          {
-            "affected_platforms": [
-              {
-                "arch": "aarch64",
-                "os": "linux"
-              },
-              {
-                "arch": "amd64",
-                "os": "windows"
-              }
-            ],
-            "fail_rate_pct": 10.26,
-            "failure_count": 4,
-            "linked_issue": null,
-            "package": "test_rclcpp",
-            "test_name": "test_rclcpp.gtest_local_parameters__rmw_connextdds.gtest.missing_result",
-            "total_runs": 39
-          }
-        ],
-        "linked_issue": null,
-        "package": "test_rclcpp",
-        "suspect_commits": null,
-        "test_name": "test_rclcpp.gtest_local_parameters__rmw_connextdds.gtest.missing_result",
+        "test_name": "projectroot.test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds",
         "total_runs": 39
       },
       {
@@ -18289,51 +16847,107 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
+            "arch": "aarch64",
+            "os": "linux"
+          },
+          {
             "arch": "amd64",
             "os": "linux"
           }
         ],
-        "fail_rate_pct": 7.84,
-        "failure_count": 4,
+        "fail_rate_pct": 10.17,
+        "failure_count": 6,
         "flakiness_report": [
           {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 3,
+            "failure_percentage": 15.0,
             "first_fail": "2026-11-12",
-            "job_name": "Hci__nightly-cyclonedds_ubuntu_jammy_amd64",
-            "last_fail": "2026-11-12",
-            "project": "ROS"
-          },
-          {
-            "build_count": 5,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 20.0,
-            "first_fail": "2026-11-12",
-            "job_name": "Hci__nightly-fastrtps_ubuntu_jammy_amd64",
-            "last_fail": "2026-11-12",
+            "job_name": "nightly_linux-rhel_repeated",
+            "last_fail": "2026-11-18",
             "project": "ROS"
           },
           {
             "build_count": 20,
-            "domain": "https://build.ros2.org",
-            "failure_count": 1,
-            "failure_percentage": 5.0,
-            "first_fail": "2026-11-29",
-            "job_name": "Rci__nightly-debug_ubuntu_resolute_amd64",
-            "last_fail": "2026-11-29",
+            "domain": "https://ci.ros2.org",
+            "failure_count": 3,
+            "failure_percentage": 15.0,
+            "first_fail": "2026-11-15",
+            "job_name": "nightly_linux_repeated",
+            "last_fail": "2026-11-18",
             "project": "ROS"
           },
           {
-            "build_count": 21,
+            "build_count": 20,
             "domain": "https://ci.ros2.org",
             "failure_count": 1,
-            "failure_percentage": 4.76,
-            "first_fail": "2026-11-18",
-            "job_name": "nightly_linux_release",
-            "last_fail": "2026-11-18",
+            "failure_percentage": 5.0,
+            "first_fail": "2026-11-17",
+            "job_name": "nightly_linux-aarch64_repeated",
+            "last_fail": "2026-11-17",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 10.17,
+            "failure_count": 6,
+            "linked_issue": null,
+            "package": "test_launch_ros",
+            "test_name": "test_launch_ros.test.test_launch_ros.actions.test_load_composable_nodes.test_load_node_with_param_file[3-3]",
+            "total_runs": 59
+          }
+        ],
+        "linked_issue": null,
+        "package": "test_launch_ros",
+        "suspect_commits": null,
+        "test_name": "test_launch_ros.test.test_launch_ros.actions.test_load_composable_nodes.test_load_node_with_param_file[3-3]",
+        "total_runs": 59
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
+          },
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 10.0,
+        "failure_count": 4,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 3,
+            "failure_percentage": 15.0,
+            "first_fail": "2026-11-21",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-11-30",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 5.0,
+            "first_fail": "2026-12-02",
+            "job_name": "nightly_linux_repeated",
+            "last_fail": "2026-12-02",
             "project": "ROS"
           }
         ],
@@ -18344,21 +16958,87 @@ window.DASHBOARD_DATA = {
               {
                 "arch": "amd64",
                 "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "windows"
               }
             ],
-            "fail_rate_pct": 7.84,
+            "fail_rate_pct": 10.0,
             "failure_count": 4,
             "linked_issue": null,
-            "package": "ros2lifecycle",
-            "test_name": "ros2lifecycle.ros2lifecycle.test.test_cli.test_cli",
-            "total_runs": 51
+            "package": "projectroot",
+            "test_name": "projectroot.gtest_multiple_service_calls__rmw_connextdds",
+            "total_runs": 40
           }
         ],
         "linked_issue": null,
-        "package": "ros2lifecycle",
+        "package": "projectroot",
         "suspect_commits": null,
-        "test_name": "ros2lifecycle.ros2lifecycle.test.test_cli.test_cli",
-        "total_runs": 51
+        "test_name": "projectroot.gtest_multiple_service_calls__rmw_connextdds",
+        "total_runs": 40
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
+          },
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 10.0,
+        "failure_count": 4,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 3,
+            "failure_percentage": 15.0,
+            "first_fail": "2026-11-21",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-11-30",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 5.0,
+            "first_fail": "2026-12-02",
+            "job_name": "nightly_linux_repeated",
+            "last_fail": "2026-12-02",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "fail_rate_pct": 10.0,
+            "failure_count": 4,
+            "linked_issue": null,
+            "package": "test_rclcpp",
+            "test_name": "test_rclcpp.gtest_multiple_service_calls__rmw_connextdds.gtest.missing_result",
+            "total_runs": 40
+          }
+        ],
+        "linked_issue": null,
+        "package": "test_rclcpp",
+        "suspect_commits": null,
+        "test_name": "test_rclcpp.gtest_multiple_service_calls__rmw_connextdds.gtest.missing_result",
+        "total_runs": 40
       },
       {
         "affected_platforms": [
@@ -18420,6 +17100,68 @@ window.DASHBOARD_DATA = {
         "package": "demo_nodes_cpp",
         "suspect_commits": null,
         "test_name": "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_use_logger_service__rmw_connextdds.test_processes_output",
+        "total_runs": 39
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "aarch64",
+            "os": "linux"
+          },
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 7.69,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 3,
+            "failure_percentage": 15.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_linux-aarch64_repeated",
+            "last_fail": "2026-11-25",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 5.0,
+            "first_fail": "2026-11-25",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-11-25",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "fail_rate_pct": 7.69,
+            "failure_count": 3,
+            "linked_issue": null,
+            "package": "projectroot",
+            "test_name": "projectroot.gtest_local_parameters__rmw_connextdds",
+            "total_runs": 39
+          }
+        ],
+        "linked_issue": null,
+        "package": "projectroot",
+        "suspect_commits": null,
+        "test_name": "projectroot.gtest_local_parameters__rmw_connextdds",
         "total_runs": 39
       },
       {
@@ -18549,6 +17291,68 @@ window.DASHBOARD_DATA = {
       {
         "affected_platforms": [
           {
+            "arch": "aarch64",
+            "os": "linux"
+          },
+          {
+            "arch": "amd64",
+            "os": "windows"
+          }
+        ],
+        "fail_rate_pct": 7.69,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 3,
+            "failure_percentage": 15.0,
+            "first_fail": "2026-11-12",
+            "job_name": "nightly_linux-aarch64_repeated",
+            "last_fail": "2026-11-25",
+            "project": "ROS"
+          },
+          {
+            "build_count": 20,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 5.0,
+            "first_fail": "2026-11-25",
+            "job_name": "nightly_win_rep",
+            "last_fail": "2026-11-25",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "aarch64",
+                "os": "linux"
+              },
+              {
+                "arch": "amd64",
+                "os": "windows"
+              }
+            ],
+            "fail_rate_pct": 7.69,
+            "failure_count": 3,
+            "linked_issue": null,
+            "package": "test_rclcpp",
+            "test_name": "test_rclcpp.gtest_local_parameters__rmw_connextdds.gtest.missing_result",
+            "total_runs": 39
+          }
+        ],
+        "linked_issue": null,
+        "package": "test_rclcpp",
+        "suspect_commits": null,
+        "test_name": "test_rclcpp.gtest_local_parameters__rmw_connextdds.gtest.missing_result",
+        "total_runs": 39
+      },
+      {
+        "affected_platforms": [
+          {
             "arch": "amd64",
             "os": "linux"
           }
@@ -18615,19 +17419,19 @@ window.DASHBOARD_DATA = {
             "domain": "https://ci.ros2.org",
             "failure_count": 2,
             "failure_percentage": 10.0,
-            "first_fail": "2026-11-11",
-            "job_name": "nightly_linux-rhel_repeated",
-            "last_fail": "2026-11-15",
+            "first_fail": "2026-11-15",
+            "job_name": "nightly_linux_repeated",
+            "last_fail": "2026-11-18",
             "project": "ROS"
           },
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 10.0,
+            "failure_count": 1,
+            "failure_percentage": 5.0,
             "first_fail": "2026-11-15",
-            "job_name": "nightly_linux_repeated",
-            "last_fail": "2026-11-18",
+            "job_name": "nightly_linux-rhel_repeated",
+            "last_fail": "2026-11-15",
             "project": "ROS"
           }
         ],
@@ -18707,6 +17511,80 @@ window.DASHBOARD_DATA = {
         "suspect_commits": null,
         "test_name": "test_tracetools.test_client__rmw_fastrtps_cpp.xunit.missing_result",
         "total_runs": 40
+      },
+      {
+        "affected_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
+          }
+        ],
+        "fail_rate_pct": 6.38,
+        "failure_count": 3,
+        "flakiness_report": [
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-12",
+            "job_name": "Hci__nightly-cyclonedds_ubuntu_jammy_amd64",
+            "last_fail": "2026-11-12",
+            "project": "ROS"
+          },
+          {
+            "build_count": 5,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 20.0,
+            "first_fail": "2026-11-12",
+            "job_name": "Hci__nightly-fastrtps_ubuntu_jammy_amd64",
+            "last_fail": "2026-11-12",
+            "project": "ROS"
+          },
+          {
+            "build_count": 21,
+            "domain": "https://build.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 4.76,
+            "first_fail": "2026-11-29",
+            "job_name": "Rci__nightly-debug_ubuntu_resolute_amd64",
+            "last_fail": "2026-11-29",
+            "project": "ROS"
+          },
+          {
+            "build_count": 21,
+            "domain": "https://ci.ros2.org",
+            "failure_count": 1,
+            "failure_percentage": 4.76,
+            "first_fail": "2026-11-18",
+            "job_name": "nightly_linux_release",
+            "last_fail": "2026-11-18",
+            "project": "ROS"
+          }
+        ],
+        "group_size": 1,
+        "grouped_tests": [
+          {
+            "affected_platforms": [
+              {
+                "arch": "amd64",
+                "os": "linux"
+              }
+            ],
+            "fail_rate_pct": 6.38,
+            "failure_count": 3,
+            "linked_issue": null,
+            "package": "ros2lifecycle",
+            "test_name": "ros2lifecycle.ros2lifecycle.test.test_cli.test_cli",
+            "total_runs": 47
+          }
+        ],
+        "linked_issue": null,
+        "package": "ros2lifecycle",
+        "suspect_commits": null,
+        "test_name": "ros2lifecycle.ros2lifecycle.test.test_cli.test_cli",
+        "total_runs": 47
       },
       {
         "affected_platforms": [
@@ -18805,9 +17683,9 @@ window.DASHBOARD_DATA = {
           {
             "build_count": 20,
             "domain": "https://ci.ros2.org",
-            "failure_count": 2,
-            "failure_percentage": 10.0,
-            "first_fail": "2026-11-11",
+            "failure_count": 1,
+            "failure_percentage": 5.0,
+            "first_fail": "2026-11-15",
             "job_name": "nightly_linux-aarch64_repeated",
             "last_fail": "2026-11-15",
             "project": "ROS"
@@ -18865,10 +17743,6 @@ window.DASHBOARD_DATA = {
   "test_history": {
     "1 clang warnings::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -19222,15 +18096,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "1 clang-tidy warnings::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -19584,15 +18458,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "1 gcc warnings::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -19946,15 +18820,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "2 gcc warnings::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -20308,15 +19182,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "DepthCameraSensor/DepthCameraSensorTest.ImagesWithBuiltinSDF/ogre2::": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -20670,15 +19544,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "INTEGRATION_triggered_camera.test_ran::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -21032,15 +19906,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "ResetFixture.HandleReset::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -21395,14 +20269,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": null
       }
     ],
     "RgbdCameraSensor/RgbdCameraSensorTest.ImagesWithBuiltinSDF/ogre2::": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -21757,14 +20631,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": null
       }
     ],
     "ServerRepeat/AckermannSteeringTest.TfPublishes/0::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -22119,24 +20993,24 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": null
       }
     ],
-    "UNIT_Dialog_TEST.test_ran::": [
-      {
-        "date": "2026-09-03",
-        "result": 1
-      },
+    "UNIT_Application_TEST.test_ran::gz_gui-ci-main-resolute-amd64": [
       {
         "date": "2026-09-04",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-05",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-06",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-07",
@@ -22144,19 +21018,19 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-08",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-09",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-10",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-11",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-12",
@@ -22164,11 +21038,11 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-13",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-14",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-15",
@@ -22176,11 +21050,11 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-16",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-09-17",
-        "result": 0
+        "result": null
       },
       {
         "date": "2026-09-18",
@@ -22188,15 +21062,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-19",
-        "result": 0
+        "result": 1
       },
       {
         "date": "2026-09-20",
-        "result": 0
+        "result": null
       },
       {
         "date": "2026-09-21",
-        "result": 0
+        "result": null
       },
       {
         "date": "2026-09-22",
@@ -22204,15 +21078,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-23",
-        "result": 0
+        "result": 1
       },
       {
         "date": "2026-09-24",
-        "result": 0
+        "result": null
       },
       {
         "date": "2026-09-25",
-        "result": 0
+        "result": null
       },
       {
         "date": "2026-09-26",
@@ -22220,15 +21094,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-27",
-        "result": 0
+        "result": null
       },
       {
         "date": "2026-09-28",
-        "result": 0
+        "result": 1
       },
       {
         "date": "2026-09-29",
-        "result": 0
+        "result": null
       },
       {
         "date": "2026-09-30",
@@ -22236,7 +21110,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-01",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-02",
@@ -22244,7 +21118,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-03",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-04",
@@ -22252,7 +21126,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-05",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-06",
@@ -22268,15 +21142,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-09",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-10",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-11",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-12",
@@ -22284,31 +21158,31 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-13",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-14",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-15",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-16",
-        "result": 0
+        "result": 1
       },
       {
         "date": "2026-10-17",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-18",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-19",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-20",
@@ -22316,7 +21190,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-21",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-22",
@@ -22332,7 +21206,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-25",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-26",
@@ -22348,7 +21222,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-29",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-10-30",
@@ -22356,7 +21230,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-31",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-01",
@@ -22364,15 +21238,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-02",
-        "result": 0
+        "result": 1
       },
       {
         "date": "2026-11-03",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-04",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-05",
@@ -22380,15 +21254,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-06",
-        "result": 0
+        "result": 1
       },
       {
         "date": "2026-11-07",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-08",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-09",
@@ -22400,11 +21274,11 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-11",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-12",
-        "result": 0
+        "result": null
       },
       {
         "date": "2026-11-13",
@@ -22416,23 +21290,23 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-15",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-16",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-17",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-18",
-        "result": 0
+        "result": 1
       },
       {
         "date": "2026-11-19",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-20",
@@ -22440,15 +21314,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-21",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-22",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-23",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-24",
@@ -22460,15 +21334,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-26",
-        "result": 1
+        "result": null
       },
       {
         "date": "2026-11-27",
-        "result": 0
+        "result": 1
       },
       {
         "date": "2026-11-28",
-        "result": 0
+        "result": 1
       },
       {
         "date": "2026-11-29",
@@ -22476,19 +21350,381 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-30",
-        "result": 0
+        "result": null
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
+      }
+    ],
+    "UNIT_Dialog_TEST.test_ran::gz_gui-ci-main-resolute-amd64": [
+      {
+        "date": "2026-09-04",
+        "result": null
+      },
+      {
+        "date": "2026-09-05",
+        "result": null
+      },
+      {
+        "date": "2026-09-06",
+        "result": null
+      },
+      {
+        "date": "2026-09-07",
         "result": 1
+      },
+      {
+        "date": "2026-09-08",
+        "result": null
+      },
+      {
+        "date": "2026-09-09",
+        "result": null
+      },
+      {
+        "date": "2026-09-10",
+        "result": null
+      },
+      {
+        "date": "2026-09-11",
+        "result": null
+      },
+      {
+        "date": "2026-09-12",
+        "result": 1
+      },
+      {
+        "date": "2026-09-13",
+        "result": null
+      },
+      {
+        "date": "2026-09-14",
+        "result": null
+      },
+      {
+        "date": "2026-09-15",
+        "result": 1
+      },
+      {
+        "date": "2026-09-16",
+        "result": null
+      },
+      {
+        "date": "2026-09-17",
+        "result": null
+      },
+      {
+        "date": "2026-09-18",
+        "result": null
+      },
+      {
+        "date": "2026-09-19",
+        "result": 1
+      },
+      {
+        "date": "2026-09-20",
+        "result": null
+      },
+      {
+        "date": "2026-09-21",
+        "result": null
+      },
+      {
+        "date": "2026-09-22",
+        "result": null
+      },
+      {
+        "date": "2026-09-23",
+        "result": 1
+      },
+      {
+        "date": "2026-09-24",
+        "result": null
+      },
+      {
+        "date": "2026-09-25",
+        "result": null
+      },
+      {
+        "date": "2026-09-26",
+        "result": null
+      },
+      {
+        "date": "2026-09-27",
+        "result": null
+      },
+      {
+        "date": "2026-09-28",
+        "result": 1
+      },
+      {
+        "date": "2026-09-29",
+        "result": null
+      },
+      {
+        "date": "2026-09-30",
+        "result": null
+      },
+      {
+        "date": "2026-10-01",
+        "result": null
+      },
+      {
+        "date": "2026-10-02",
+        "result": 1
+      },
+      {
+        "date": "2026-10-03",
+        "result": null
+      },
+      {
+        "date": "2026-10-04",
+        "result": null
+      },
+      {
+        "date": "2026-10-05",
+        "result": null
+      },
+      {
+        "date": "2026-10-06",
+        "result": 1
+      },
+      {
+        "date": "2026-10-07",
+        "result": null
+      },
+      {
+        "date": "2026-10-08",
+        "result": 1
+      },
+      {
+        "date": "2026-10-09",
+        "result": null
+      },
+      {
+        "date": "2026-10-10",
+        "result": null
+      },
+      {
+        "date": "2026-10-11",
+        "result": null
+      },
+      {
+        "date": "2026-10-12",
+        "result": 1
+      },
+      {
+        "date": "2026-10-13",
+        "result": null
+      },
+      {
+        "date": "2026-10-14",
+        "result": null
+      },
+      {
+        "date": "2026-10-15",
+        "result": null
+      },
+      {
+        "date": "2026-10-16",
+        "result": 1
+      },
+      {
+        "date": "2026-10-17",
+        "result": null
+      },
+      {
+        "date": "2026-10-18",
+        "result": null
+      },
+      {
+        "date": "2026-10-19",
+        "result": null
+      },
+      {
+        "date": "2026-10-20",
+        "result": 1
+      },
+      {
+        "date": "2026-10-21",
+        "result": null
+      },
+      {
+        "date": "2026-10-22",
+        "result": 1
+      },
+      {
+        "date": "2026-10-23",
+        "result": 1
+      },
+      {
+        "date": "2026-10-24",
+        "result": null
+      },
+      {
+        "date": "2026-10-25",
+        "result": null
+      },
+      {
+        "date": "2026-10-26",
+        "result": null
+      },
+      {
+        "date": "2026-10-27",
+        "result": 1
+      },
+      {
+        "date": "2026-10-28",
+        "result": 1
+      },
+      {
+        "date": "2026-10-29",
+        "result": null
+      },
+      {
+        "date": "2026-10-30",
+        "result": null
+      },
+      {
+        "date": "2026-10-31",
+        "result": null
+      },
+      {
+        "date": "2026-11-01",
+        "result": null
+      },
+      {
+        "date": "2026-11-02",
+        "result": 1
+      },
+      {
+        "date": "2026-11-03",
+        "result": null
+      },
+      {
+        "date": "2026-11-04",
+        "result": null
+      },
+      {
+        "date": "2026-11-05",
+        "result": null
+      },
+      {
+        "date": "2026-11-06",
+        "result": 1
+      },
+      {
+        "date": "2026-11-07",
+        "result": null
+      },
+      {
+        "date": "2026-11-08",
+        "result": null
+      },
+      {
+        "date": "2026-11-09",
+        "result": null
+      },
+      {
+        "date": "2026-11-10",
+        "result": 1
+      },
+      {
+        "date": "2026-11-11",
+        "result": null
+      },
+      {
+        "date": "2026-11-12",
+        "result": null
+      },
+      {
+        "date": "2026-11-13",
+        "result": 1
+      },
+      {
+        "date": "2026-11-14",
+        "result": 1
+      },
+      {
+        "date": "2026-11-15",
+        "result": null
+      },
+      {
+        "date": "2026-11-16",
+        "result": null
+      },
+      {
+        "date": "2026-11-17",
+        "result": null
+      },
+      {
+        "date": "2026-11-18",
+        "result": 1
+      },
+      {
+        "date": "2026-11-19",
+        "result": null
+      },
+      {
+        "date": "2026-11-20",
+        "result": 1
+      },
+      {
+        "date": "2026-11-21",
+        "result": null
+      },
+      {
+        "date": "2026-11-22",
+        "result": null
+      },
+      {
+        "date": "2026-11-23",
+        "result": null
+      },
+      {
+        "date": "2026-11-24",
+        "result": 1
+      },
+      {
+        "date": "2026-11-25",
+        "result": 1
+      },
+      {
+        "date": "2026-11-26",
+        "result": null
+      },
+      {
+        "date": "2026-11-27",
+        "result": 1
+      },
+      {
+        "date": "2026-11-28",
+        "result": 1
+      },
+      {
+        "date": "2026-11-29",
+        "result": null
+      },
+      {
+        "date": "2026-11-30",
+        "result": null
+      },
+      {
+        "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "UNIT_Helpers_TEST.test_ran::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -22842,15 +22078,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "UNIT_ImageDisplay_TEST.test_ran::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -23204,15 +22440,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "UNIT_KeyPublisher_TEST.test_ran::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -23566,15 +22802,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "UNIT_Plugin_TEST.test_ran::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -23928,15 +23164,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "UNIT_Screenshot_TEST.test_ran::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -24290,15 +23526,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "UNIT_TopicEcho_TEST.test_ran::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -24652,15 +23888,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "buildfarm_perf_tests.PerformanceTestResults.test_results_CycloneDDS::Kci__nightly-performance_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -25014,15 +24250,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events__rmw_connextdds.test_processes_output::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -25376,15 +24612,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_parameter_events_async__rmw_connextdds.test_processes_output::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -25738,15 +24974,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "demo_nodes_cpp.TestExecutablesTutorial__test_tutorial_use_logger_service__rmw_connextdds.test_processes_output::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -26100,15 +25336,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "pendulum_control.TestPendulumTeleop__test_pendulum_teleop__rmw_connextdds.test_pendulum_demo_output::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -26463,14 +25699,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.gtest_local_parameters__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -26824,15 +26060,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.gtest_multiple_service_calls__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -27187,14 +26423,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "projectroot.gtest_multithreaded__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -27548,15 +26784,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.gtest_spin__rmw_cyclonedds_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -27910,15 +27146,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.gtest_spin__rmw_zenoh_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -28272,15 +27508,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.gtest_timeout_subscriber__rmw_cyclonedds_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -28635,14 +27871,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.gtest_timeout_subscriber__rmw_zenoh_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -28997,14 +28233,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "projectroot.test.benchmark.benchmark_executor::Rci__benchmark_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -29358,15 +28594,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "projectroot.test.benchmark.benchmark_init_shutdown::Rci__benchmark_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -29720,15 +28956,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "projectroot.test.rclcpp.test_events_cbg_executor_reentrant::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -30082,15 +29318,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test.rclcpp.test_qos_event__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -30444,15 +29680,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test.test_events__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -30807,14 +30043,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "projectroot.test.test_get_node_names__rmw_connextdds::Kci__nightly-release_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -31168,15 +30404,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "projectroot.test.test_get_node_names__rmw_fastrtps_cpp::Kci__nightly-release_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -31530,15 +30766,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "projectroot.test.test_get_node_names__rmw_fastrtps_dynamic_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -31893,376 +31129,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": null
-      }
-    ],
-    "projectroot.test.test_get_type_description_service__rmw_connextdds::": [
-      {
-        "date": "2026-09-03",
-        "result": 1
       },
       {
-        "date": "2026-09-04",
-        "result": 1
-      },
-      {
-        "date": "2026-09-05",
-        "result": 1
-      },
-      {
-        "date": "2026-09-06",
+        "date": "2026-12-02",
         "result": null
-      },
-      {
-        "date": "2026-09-07",
-        "result": 1
-      },
-      {
-        "date": "2026-09-08",
-        "result": null
-      },
-      {
-        "date": "2026-09-09",
-        "result": 1
-      },
-      {
-        "date": "2026-09-10",
-        "result": null
-      },
-      {
-        "date": "2026-09-11",
-        "result": null
-      },
-      {
-        "date": "2026-09-12",
-        "result": null
-      },
-      {
-        "date": "2026-09-13",
-        "result": 1
-      },
-      {
-        "date": "2026-09-14",
-        "result": 1
-      },
-      {
-        "date": "2026-09-15",
-        "result": 1
-      },
-      {
-        "date": "2026-09-16",
-        "result": null
-      },
-      {
-        "date": "2026-09-17",
-        "result": 1
-      },
-      {
-        "date": "2026-09-18",
-        "result": null
-      },
-      {
-        "date": "2026-09-19",
-        "result": 1
-      },
-      {
-        "date": "2026-09-20",
-        "result": null
-      },
-      {
-        "date": "2026-09-21",
-        "result": 1
-      },
-      {
-        "date": "2026-09-22",
-        "result": null
-      },
-      {
-        "date": "2026-09-23",
-        "result": 1
-      },
-      {
-        "date": "2026-09-24",
-        "result": 1
-      },
-      {
-        "date": "2026-09-25",
-        "result": 1
-      },
-      {
-        "date": "2026-09-26",
-        "result": 1
-      },
-      {
-        "date": "2026-09-27",
-        "result": 1
-      },
-      {
-        "date": "2026-09-28",
-        "result": 1
-      },
-      {
-        "date": "2026-09-29",
-        "result": 1
-      },
-      {
-        "date": "2026-09-30",
-        "result": 1
-      },
-      {
-        "date": "2026-10-01",
-        "result": 1
-      },
-      {
-        "date": "2026-10-02",
-        "result": 1
-      },
-      {
-        "date": "2026-10-03",
-        "result": null
-      },
-      {
-        "date": "2026-10-04",
-        "result": null
-      },
-      {
-        "date": "2026-10-05",
-        "result": 1
-      },
-      {
-        "date": "2026-10-06",
-        "result": 0
-      },
-      {
-        "date": "2026-10-07",
-        "result": 1
-      },
-      {
-        "date": "2026-10-08",
-        "result": null
-      },
-      {
-        "date": "2026-10-09",
-        "result": 1
-      },
-      {
-        "date": "2026-10-10",
-        "result": 1
-      },
-      {
-        "date": "2026-10-11",
-        "result": 0
-      },
-      {
-        "date": "2026-10-12",
-        "result": 1
-      },
-      {
-        "date": "2026-10-13",
-        "result": null
-      },
-      {
-        "date": "2026-10-14",
-        "result": 1
-      },
-      {
-        "date": "2026-10-15",
-        "result": null
-      },
-      {
-        "date": "2026-10-16",
-        "result": null
-      },
-      {
-        "date": "2026-10-17",
-        "result": 1
-      },
-      {
-        "date": "2026-10-18",
-        "result": null
-      },
-      {
-        "date": "2026-10-19",
-        "result": 0
-      },
-      {
-        "date": "2026-10-20",
-        "result": null
-      },
-      {
-        "date": "2026-10-21",
-        "result": null
-      },
-      {
-        "date": "2026-10-22",
-        "result": 1
-      },
-      {
-        "date": "2026-10-23",
-        "result": null
-      },
-      {
-        "date": "2026-10-24",
-        "result": 1
-      },
-      {
-        "date": "2026-10-25",
-        "result": 1
-      },
-      {
-        "date": "2026-10-26",
-        "result": 1
-      },
-      {
-        "date": "2026-10-27",
-        "result": 1
-      },
-      {
-        "date": "2026-10-28",
-        "result": 1
-      },
-      {
-        "date": "2026-10-29",
-        "result": 1
-      },
-      {
-        "date": "2026-10-30",
-        "result": 1
-      },
-      {
-        "date": "2026-10-31",
-        "result": 1
-      },
-      {
-        "date": "2026-11-01",
-        "result": 1
-      },
-      {
-        "date": "2026-11-02",
-        "result": 1
-      },
-      {
-        "date": "2026-11-03",
-        "result": 1
-      },
-      {
-        "date": "2026-11-04",
-        "result": 1
-      },
-      {
-        "date": "2026-11-05",
-        "result": 1
-      },
-      {
-        "date": "2026-11-06",
-        "result": 1
-      },
-      {
-        "date": "2026-11-07",
-        "result": 1
-      },
-      {
-        "date": "2026-11-08",
-        "result": 0
-      },
-      {
-        "date": "2026-11-09",
-        "result": 1
-      },
-      {
-        "date": "2026-11-10",
-        "result": 1
-      },
-      {
-        "date": "2026-11-11",
-        "result": 1
-      },
-      {
-        "date": "2026-11-12",
-        "result": 0
-      },
-      {
-        "date": "2026-11-13",
-        "result": null
-      },
-      {
-        "date": "2026-11-14",
-        "result": 1
-      },
-      {
-        "date": "2026-11-15",
-        "result": 1
-      },
-      {
-        "date": "2026-11-16",
-        "result": 0
-      },
-      {
-        "date": "2026-11-17",
-        "result": 1
-      },
-      {
-        "date": "2026-11-18",
-        "result": 1
-      },
-      {
-        "date": "2026-11-19",
-        "result": 1
-      },
-      {
-        "date": "2026-11-20",
-        "result": 1
-      },
-      {
-        "date": "2026-11-21",
-        "result": 1
-      },
-      {
-        "date": "2026-11-22",
-        "result": 1
-      },
-      {
-        "date": "2026-11-23",
-        "result": 1
-      },
-      {
-        "date": "2026-11-24",
-        "result": 0
-      },
-      {
-        "date": "2026-11-25",
-        "result": 1
-      },
-      {
-        "date": "2026-11-26",
-        "result": 1
-      },
-      {
-        "date": "2026-11-27",
-        "result": 1
-      },
-      {
-        "date": "2026-11-28",
-        "result": 1
-      },
-      {
-        "date": "2026-11-29",
-        "result": 1
-      },
-      {
-        "date": "2026-11-30",
-        "result": 1
-      },
-      {
-        "date": "2026-12-01",
-        "result": 1
       }
     ],
     "projectroot.test.test_performance_CycloneDDS_sync_PointCloud8m::Kci__nightly-performance_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -32616,15 +31490,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "projectroot.test.test_service_event_publisher__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -32978,15 +31852,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test.test_timer__rmw_cyclonedds_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -33341,14 +32215,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.test.test_wait__rmw_cyclonedds_cpp::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -33702,15 +32576,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_action_communication__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -34064,15 +32938,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test_arrays_service_introspection::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -34426,15 +33300,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test_client__rmw_fastrtps_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -34788,15 +33662,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test_executor::Kci__nightly-debug_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -35150,15 +34024,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "projectroot.test_executor::Lci__nightly-connext_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -35512,15 +34386,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "projectroot.test_executor::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -35874,15 +34748,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_messages_c__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -36237,14 +35111,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.test_pendulum_teleop__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -36599,14 +35473,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.test_play__rmw_cyclonedds_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -36961,14 +35835,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.test_play__rmw_fastrtps_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -37323,14 +36197,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.test_play__rmw_zenoh_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -37685,14 +36559,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "projectroot.test_play_publish_clock__rmw_cyclonedds_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -38047,14 +36921,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -38409,14 +37283,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.test_publisher_subscriber__rclpy__rclcpp__rmw_cyclonedds_cpp__rmw_fastrtps_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -38771,14 +37645,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.test_publisher_subscriber__rclpy__rclcpp__rmw_fastrtps_cpp__rmw_cyclonedds_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -39132,15 +38006,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -39494,15 +38368,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_fastrtps_cpp::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -39856,15 +38730,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test_record_all__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -40218,15 +39092,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test_record_services__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -40580,15 +39454,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_service_req_resp__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -40943,14 +39817,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.test_static_publisher.launch.py::Lci__nightly-connext_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -41304,15 +40178,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "projectroot.test_tutorial_parameter_events__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -41666,15 +40540,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_tutorial_parameter_events_async__rmw_connextdds::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -42028,15 +40902,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_tutorial_use_logger_service__rmw_connextdds::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -42390,15 +41264,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::Rci__nightly-connext_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -42752,15 +41626,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::Rci__nightly-debug_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -43114,15 +41988,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::Rci__nightly-release_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -43476,15 +42350,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::nightly_linux-aarch64_debug": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -43838,15 +42712,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::nightly_linux-aarch64_release": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -44200,15 +43074,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::nightly_linux-aarch64_repeated": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -44562,15 +43436,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::nightly_linux_debug": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -44924,15 +43798,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::nightly_linux_release": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -45286,15 +44160,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::nightly_linux_repeated": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -45648,15 +44522,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::nightly_win_rel": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -46010,15 +44884,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "projectroot.test_wait_set__rmw_connextdds::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -46372,25 +45246,25 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
-    "projectroot.tf2_ros_test_message_filter::Kci__nightly-connext_ubuntu_noble_amd64": [
-      {
-        "date": "2026-09-03",
-        "result": null
-      },
+    "projectroot.tf2_ros_test_message_filter::": [
       {
         "date": "2026-09-04",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-05",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-06",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-07",
@@ -46398,23 +45272,23 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-08",
-        "result": null
-      },
-      {
-        "date": "2026-09-09",
         "result": 1
       },
       {
+        "date": "2026-09-09",
+        "result": 0
+      },
+      {
         "date": "2026-09-10",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-09-11",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-12",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-13",
@@ -46422,15 +45296,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-14",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-15",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-16",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-17",
@@ -46438,31 +45312,31 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-18",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-09-19",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-20",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-21",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-22",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-23",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-24",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-25",
@@ -46470,15 +45344,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-26",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-09-27",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-09-28",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-29",
@@ -46486,23 +45360,23 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-30",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-01",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-02",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-03",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-04",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-05",
@@ -46510,15 +45384,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-06",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-07",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-08",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-09",
@@ -46526,15 +45400,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-10",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-11",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-12",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-13",
@@ -46542,15 +45416,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-14",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-15",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-16",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-17",
@@ -46558,15 +45432,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-18",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-19",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-20",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-21",
@@ -46574,31 +45448,31 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-22",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-23",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-24",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-25",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-26",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-27",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-28",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-29",
@@ -46606,27 +45480,27 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-30",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-31",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-01",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-02",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-03",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-04",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-05",
@@ -46634,47 +45508,47 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-06",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-07",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-08",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-09",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-10",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-11",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-12",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-13",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-14",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-15",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-16",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-17",
@@ -46682,15 +45556,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-18",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-19",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-20",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-21",
@@ -46698,15 +45572,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-22",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-23",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-24",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-25",
@@ -46714,15 +45588,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-26",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-27",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-28",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-29",
@@ -46730,19 +45604,19 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-30",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "projectroot.tf2_ros_test_time_reset::Lci__nightly-connext_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -47096,15 +45970,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "rcl.TestEventFixture.test_pubsub_liveliness_kill_pub::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -47459,14 +46333,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "rcl.TestGetNodeNames.test_rcl_get_node_names::Kci__nightly-release_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -47820,15 +46694,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "rcl.TestGetNodeNames.test_rcl_get_node_names_with_enclave::Kci__nightly-release_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -48182,15 +47056,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "rcl.TestServiceEventPublisherWithServicesAndClientsFixture.test_service_event_publisher_with_subscriber::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -48544,15 +47418,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "rcl.TestServiceEventPublisherWithServicesAndClientsFixture.test_service_event_publisher_with_subscriber_disable_service_events::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -48906,15 +47780,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "rcl.TestTimerFixture.test_two_timers::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -49269,14 +48143,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "rcl.TestTimerFixture.test_two_timers_ready_before_timeout::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -49631,14 +48505,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "rcl.WaitSetTestFixture.negative_timeout::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -49993,376 +48867,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
-      }
-    ],
-    "rcl.test_get_type_description_service__rmw_connextdds.gtest.missing_result::": [
-      {
-        "date": "2026-09-03",
-        "result": 1
       },
       {
-        "date": "2026-09-04",
-        "result": 1
-      },
-      {
-        "date": "2026-09-05",
-        "result": 1
-      },
-      {
-        "date": "2026-09-06",
-        "result": null
-      },
-      {
-        "date": "2026-09-07",
-        "result": 1
-      },
-      {
-        "date": "2026-09-08",
-        "result": null
-      },
-      {
-        "date": "2026-09-09",
-        "result": 1
-      },
-      {
-        "date": "2026-09-10",
-        "result": null
-      },
-      {
-        "date": "2026-09-11",
-        "result": null
-      },
-      {
-        "date": "2026-09-12",
-        "result": null
-      },
-      {
-        "date": "2026-09-13",
-        "result": 1
-      },
-      {
-        "date": "2026-09-14",
-        "result": 1
-      },
-      {
-        "date": "2026-09-15",
-        "result": 1
-      },
-      {
-        "date": "2026-09-16",
-        "result": null
-      },
-      {
-        "date": "2026-09-17",
-        "result": 1
-      },
-      {
-        "date": "2026-09-18",
-        "result": null
-      },
-      {
-        "date": "2026-09-19",
-        "result": 1
-      },
-      {
-        "date": "2026-09-20",
-        "result": null
-      },
-      {
-        "date": "2026-09-21",
-        "result": 1
-      },
-      {
-        "date": "2026-09-22",
-        "result": null
-      },
-      {
-        "date": "2026-09-23",
-        "result": 1
-      },
-      {
-        "date": "2026-09-24",
-        "result": 1
-      },
-      {
-        "date": "2026-09-25",
-        "result": 1
-      },
-      {
-        "date": "2026-09-26",
-        "result": 1
-      },
-      {
-        "date": "2026-09-27",
-        "result": 1
-      },
-      {
-        "date": "2026-09-28",
-        "result": 1
-      },
-      {
-        "date": "2026-09-29",
-        "result": 1
-      },
-      {
-        "date": "2026-09-30",
-        "result": 1
-      },
-      {
-        "date": "2026-10-01",
-        "result": 1
-      },
-      {
-        "date": "2026-10-02",
-        "result": 1
-      },
-      {
-        "date": "2026-10-03",
-        "result": null
-      },
-      {
-        "date": "2026-10-04",
-        "result": null
-      },
-      {
-        "date": "2026-10-05",
-        "result": 1
-      },
-      {
-        "date": "2026-10-06",
+        "date": "2026-12-02",
         "result": 0
-      },
-      {
-        "date": "2026-10-07",
-        "result": 1
-      },
-      {
-        "date": "2026-10-08",
-        "result": null
-      },
-      {
-        "date": "2026-10-09",
-        "result": 1
-      },
-      {
-        "date": "2026-10-10",
-        "result": 1
-      },
-      {
-        "date": "2026-10-11",
-        "result": 0
-      },
-      {
-        "date": "2026-10-12",
-        "result": 1
-      },
-      {
-        "date": "2026-10-13",
-        "result": null
-      },
-      {
-        "date": "2026-10-14",
-        "result": 1
-      },
-      {
-        "date": "2026-10-15",
-        "result": null
-      },
-      {
-        "date": "2026-10-16",
-        "result": null
-      },
-      {
-        "date": "2026-10-17",
-        "result": 1
-      },
-      {
-        "date": "2026-10-18",
-        "result": null
-      },
-      {
-        "date": "2026-10-19",
-        "result": 0
-      },
-      {
-        "date": "2026-10-20",
-        "result": null
-      },
-      {
-        "date": "2026-10-21",
-        "result": null
-      },
-      {
-        "date": "2026-10-22",
-        "result": 1
-      },
-      {
-        "date": "2026-10-23",
-        "result": null
-      },
-      {
-        "date": "2026-10-24",
-        "result": 1
-      },
-      {
-        "date": "2026-10-25",
-        "result": 1
-      },
-      {
-        "date": "2026-10-26",
-        "result": 1
-      },
-      {
-        "date": "2026-10-27",
-        "result": 1
-      },
-      {
-        "date": "2026-10-28",
-        "result": 1
-      },
-      {
-        "date": "2026-10-29",
-        "result": 1
-      },
-      {
-        "date": "2026-10-30",
-        "result": 1
-      },
-      {
-        "date": "2026-10-31",
-        "result": 1
-      },
-      {
-        "date": "2026-11-01",
-        "result": 1
-      },
-      {
-        "date": "2026-11-02",
-        "result": 1
-      },
-      {
-        "date": "2026-11-03",
-        "result": 1
-      },
-      {
-        "date": "2026-11-04",
-        "result": 1
-      },
-      {
-        "date": "2026-11-05",
-        "result": 1
-      },
-      {
-        "date": "2026-11-06",
-        "result": 1
-      },
-      {
-        "date": "2026-11-07",
-        "result": 1
-      },
-      {
-        "date": "2026-11-08",
-        "result": 0
-      },
-      {
-        "date": "2026-11-09",
-        "result": 1
-      },
-      {
-        "date": "2026-11-10",
-        "result": 1
-      },
-      {
-        "date": "2026-11-11",
-        "result": 1
-      },
-      {
-        "date": "2026-11-12",
-        "result": 0
-      },
-      {
-        "date": "2026-11-13",
-        "result": null
-      },
-      {
-        "date": "2026-11-14",
-        "result": 1
-      },
-      {
-        "date": "2026-11-15",
-        "result": 1
-      },
-      {
-        "date": "2026-11-16",
-        "result": 0
-      },
-      {
-        "date": "2026-11-17",
-        "result": 1
-      },
-      {
-        "date": "2026-11-18",
-        "result": 1
-      },
-      {
-        "date": "2026-11-19",
-        "result": 1
-      },
-      {
-        "date": "2026-11-20",
-        "result": 1
-      },
-      {
-        "date": "2026-11-21",
-        "result": 1
-      },
-      {
-        "date": "2026-11-22",
-        "result": 1
-      },
-      {
-        "date": "2026-11-23",
-        "result": 1
-      },
-      {
-        "date": "2026-11-24",
-        "result": 0
-      },
-      {
-        "date": "2026-11-25",
-        "result": 1
-      },
-      {
-        "date": "2026-11-26",
-        "result": 1
-      },
-      {
-        "date": "2026-11-27",
-        "result": 1
-      },
-      {
-        "date": "2026-11-28",
-        "result": 1
-      },
-      {
-        "date": "2026-11-29",
-        "result": 1
-      },
-      {
-        "date": "2026-11-30",
-        "result": 1
-      },
-      {
-        "date": "2026-12-01",
-        "result": 1
       }
     ],
     "rcl_action.TestActionIntrospection.test_action_client_valid_get_result_service_event::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -50716,15 +49228,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "rclcpp.TestEventsCBGExecutorReentrant.reentract_callback_group_runs_concurrently::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -51078,15 +49590,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "rclpy.rclpy.test.test_executor.TestExecutor.test_coroutine_exception_after_await::Kci__nightly-debug_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -51440,15 +49952,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "rclpy.rclpy.test.test_executor.TestExecutor.test_coroutine_exception_after_await::Lci__nightly-connext_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -51802,15 +50314,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "rclpy.test_executor.xunit.missing_result::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -52164,15 +50676,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "ros2doctor.ros2doctor.test.test_api.test_api::Lci__nightly-fastrtps_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -52526,15 +51038,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "ros2lifecycle.ros2lifecycle.test.test_cli.test_cli::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -52888,15 +51400,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "ros2node.ros2node.test.test_cli.test_cli::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -53250,15 +51762,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "ros2service.ros2service.test.test_cli.test_cli::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -53613,376 +52125,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
-      }
-    ],
-    "ros2topic.pytest.missing_result::Kci__nightly-connext_ubuntu_noble_amd64": [
-      {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
-        "date": "2026-09-04",
-        "result": null
-      },
-      {
-        "date": "2026-09-05",
-        "result": null
-      },
-      {
-        "date": "2026-09-06",
-        "result": null
-      },
-      {
-        "date": "2026-09-07",
-        "result": 0
-      },
-      {
-        "date": "2026-09-08",
-        "result": null
-      },
-      {
-        "date": "2026-09-09",
-        "result": 0
-      },
-      {
-        "date": "2026-09-10",
-        "result": null
-      },
-      {
-        "date": "2026-09-11",
-        "result": null
-      },
-      {
-        "date": "2026-09-12",
-        "result": null
-      },
-      {
-        "date": "2026-09-13",
-        "result": 0
-      },
-      {
-        "date": "2026-09-14",
-        "result": null
-      },
-      {
-        "date": "2026-09-15",
-        "result": null
-      },
-      {
-        "date": "2026-09-16",
-        "result": null
-      },
-      {
-        "date": "2026-09-17",
-        "result": 0
-      },
-      {
-        "date": "2026-09-18",
-        "result": null
-      },
-      {
-        "date": "2026-09-19",
-        "result": null
-      },
-      {
-        "date": "2026-09-20",
-        "result": null
-      },
-      {
-        "date": "2026-09-21",
-        "result": null
-      },
-      {
-        "date": "2026-09-22",
-        "result": null
-      },
-      {
-        "date": "2026-09-23",
-        "result": null
-      },
-      {
-        "date": "2026-09-24",
-        "result": null
-      },
-      {
-        "date": "2026-09-25",
-        "result": 0
-      },
-      {
-        "date": "2026-09-26",
-        "result": null
-      },
-      {
-        "date": "2026-09-27",
-        "result": null
-      },
-      {
-        "date": "2026-09-28",
-        "result": null
-      },
-      {
-        "date": "2026-09-29",
-        "result": 0
-      },
-      {
-        "date": "2026-09-30",
-        "result": null
-      },
-      {
-        "date": "2026-10-01",
-        "result": null
-      },
-      {
-        "date": "2026-10-02",
-        "result": null
-      },
-      {
-        "date": "2026-10-03",
-        "result": null
-      },
-      {
-        "date": "2026-10-04",
-        "result": null
-      },
-      {
-        "date": "2026-10-05",
-        "result": 0
-      },
-      {
-        "date": "2026-10-06",
-        "result": null
-      },
-      {
-        "date": "2026-10-07",
-        "result": null
-      },
-      {
-        "date": "2026-10-08",
-        "result": null
-      },
-      {
-        "date": "2026-10-09",
-        "result": 0
-      },
-      {
-        "date": "2026-10-10",
-        "result": null
-      },
-      {
-        "date": "2026-10-11",
-        "result": null
-      },
-      {
-        "date": "2026-10-12",
-        "result": null
-      },
-      {
-        "date": "2026-10-13",
-        "result": 0
-      },
-      {
-        "date": "2026-10-14",
-        "result": null
-      },
-      {
-        "date": "2026-10-15",
-        "result": null
-      },
-      {
-        "date": "2026-10-16",
-        "result": null
-      },
-      {
-        "date": "2026-10-17",
-        "result": 0
-      },
-      {
-        "date": "2026-10-18",
-        "result": null
-      },
-      {
-        "date": "2026-10-19",
-        "result": null
-      },
-      {
-        "date": "2026-10-20",
-        "result": null
-      },
-      {
-        "date": "2026-10-21",
-        "result": 0
-      },
-      {
-        "date": "2026-10-22",
-        "result": null
-      },
-      {
-        "date": "2026-10-23",
-        "result": null
-      },
-      {
-        "date": "2026-10-24",
-        "result": null
-      },
-      {
-        "date": "2026-10-25",
-        "result": null
-      },
-      {
-        "date": "2026-10-26",
-        "result": null
-      },
-      {
-        "date": "2026-10-27",
-        "result": null
-      },
-      {
-        "date": "2026-10-28",
-        "result": null
-      },
-      {
-        "date": "2026-10-29",
-        "result": 0
-      },
-      {
-        "date": "2026-10-30",
-        "result": null
-      },
-      {
-        "date": "2026-10-31",
-        "result": null
-      },
-      {
-        "date": "2026-11-01",
-        "result": null
-      },
-      {
-        "date": "2026-11-02",
-        "result": null
-      },
-      {
-        "date": "2026-11-03",
-        "result": null
-      },
-      {
-        "date": "2026-11-04",
-        "result": null
-      },
-      {
-        "date": "2026-11-05",
-        "result": 0
-      },
-      {
-        "date": "2026-11-06",
-        "result": null
-      },
-      {
-        "date": "2026-11-07",
-        "result": null
-      },
-      {
-        "date": "2026-11-08",
-        "result": null
-      },
-      {
-        "date": "2026-11-09",
-        "result": null
-      },
-      {
-        "date": "2026-11-10",
-        "result": null
-      },
-      {
-        "date": "2026-11-11",
-        "result": null
-      },
-      {
-        "date": "2026-11-12",
-        "result": null
-      },
-      {
-        "date": "2026-11-13",
-        "result": null
-      },
-      {
-        "date": "2026-11-14",
-        "result": null
-      },
-      {
-        "date": "2026-11-15",
-        "result": null
-      },
-      {
-        "date": "2026-11-16",
-        "result": null
-      },
-      {
-        "date": "2026-11-17",
-        "result": 0
-      },
-      {
-        "date": "2026-11-18",
-        "result": null
-      },
-      {
-        "date": "2026-11-19",
-        "result": null
-      },
-      {
-        "date": "2026-11-20",
-        "result": null
-      },
-      {
-        "date": "2026-11-21",
-        "result": 0
-      },
-      {
-        "date": "2026-11-22",
-        "result": null
-      },
-      {
-        "date": "2026-11-23",
-        "result": null
-      },
-      {
-        "date": "2026-11-24",
-        "result": null
-      },
-      {
-        "date": "2026-11-25",
-        "result": 0
-      },
-      {
-        "date": "2026-11-26",
-        "result": null
-      },
-      {
-        "date": "2026-11-27",
-        "result": null
-      },
-      {
-        "date": "2026-11-28",
-        "result": null
-      },
-      {
-        "date": "2026-11-29",
-        "result": 0
-      },
-      {
-        "date": "2026-11-30",
-        "result": null
       },
       {
-        "date": "2026-12-01",
-        "result": null
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "ros2topic.pytest.missing_result::Kci__nightly-debug_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -54336,15 +52486,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "ros2topic.pytest.missing_result::Kci__nightly-release_ubuntu_noble_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -54698,15 +52848,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "ros2topic.ros2topic.test.test_cli.test_cli::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -55060,15 +53210,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "rosbag2_transport.RosBag2PlayTestFixture.high_freq_topics_does_not_starve_in_multibag_playback::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -55423,14 +53573,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "rosidl_typesupport_introspection_tests.ArraysServiceIntrospectionTest/0.CanReadTypeErasedRequestMessage::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -55784,15 +53934,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "rosidl_typesupport_introspection_tests.ArraysServiceIntrospectionTest/0.CanReadTypeErasedResponseMessage::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -56146,15 +54296,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "rqt_bag.test.test_rosbag2_compression.test_all_entries_from_compressed_bag::": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -56508,15 +54658,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "sros2.test.sros2.commands.security.verbs.test_generate_policy_no_nodes.test_generate_policy_no_nodes::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -56870,15 +55020,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rclcpp__rmw_connextdds__rmw_fastrtps_cpp.test_processes_finished_gracefully[UnboundedSequences]::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -57233,14 +55383,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rclcpp__rmw_cyclonedds_cpp__rmw_fastrtps_cpp.test_processes_finished_gracefully[UnboundedSequences]::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -57595,14 +55745,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rclcpp__rmw_fastrtps_cpp__rmw_cyclonedds_cpp.test_processes_finished_gracefully[MultiNested]::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -57956,15 +56106,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_communication.TestPublisherSubscriberAfterShutdown__test_publisher_subscriber__rclpy__rmw_cyclonedds_cpp__rmw_connextdds.test_processes_finished_gracefully[UnboundedSequences]::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -58318,15 +56468,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_communication.test_messages_c__rmw_connextdds.gtest.missing_result::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -58681,14 +56831,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "test_launch_ros.test.test_launch_ros.actions.test_load_composable_nodes.test_load_node_with_param_file[1-3]::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -59042,15 +57192,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_launch_ros.test.test_launch_ros.actions.test_load_composable_nodes.test_load_node_with_param_file[2-3]::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -59404,15 +57554,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_launch_ros.test.test_launch_ros.actions.test_load_composable_nodes.test_load_node_with_param_file[3-3]::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -59766,15 +57916,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_rclcpp.gtest_local_parameters__rmw_connextdds.gtest.missing_result::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -60128,15 +58278,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_rclcpp.gtest_multiple_service_calls__rmw_connextdds.gtest.missing_result::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -60491,14 +58641,14 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "test_rclcpp.gtest_multithreaded__rmw_connextdds.gtest.missing_result::": [
       {
-        "date": "2026-09-03",
-        "result": 0
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -60852,15 +59002,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_rclcpp.test_executor.notify::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -61214,15 +59364,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_rclcpp.test_spin.spin_until_future_complete_interrupted::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -61576,15 +59726,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_rclcpp.test_timeout_subscriber.timeout_subscriber::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 0
       },
@@ -61938,15 +60088,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::Rci__nightly-connext_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -62300,15 +60450,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::Rci__nightly-debug_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -62662,15 +60812,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::Rci__nightly-release_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -63024,15 +61174,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::nightly_linux-aarch64_debug": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -63386,15 +61536,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::nightly_linux-aarch64_release": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -63748,15 +61898,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::nightly_linux-aarch64_repeated": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -64110,15 +62260,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::nightly_linux_debug": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -64472,15 +62622,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::nightly_linux_repeated": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -64834,15 +62984,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::nightly_win_rel": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -65196,15 +63346,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.guard_condition_in_two_wait_sets::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -65558,15 +63708,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::Rci__nightly-connext_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -65920,15 +64070,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::Rci__nightly-debug_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -66282,15 +64432,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::Rci__nightly-release_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -66644,15 +64794,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::nightly_linux-aarch64_debug": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -67006,15 +65156,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::nightly_linux-aarch64_release": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -67368,15 +65518,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::nightly_linux-aarch64_repeated": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -67730,15 +65880,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::nightly_linux_debug": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -68092,15 +66242,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::nightly_linux_repeated": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -68454,15 +66604,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::nightly_win_rel": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -68816,15 +66966,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_rmw_implementation.TestWaitSetSharedEntity.subscription_in_two_wait_sets::nightly_win_rep": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -69178,15 +67328,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 0
+      },
+      {
+        "date": "2026-12-02",
         "result": 0
       }
     ],
     "test_tf2.BufferClientTestAfterShutdown.test_exit_code::Lci__nightly-connext_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -69540,15 +67690,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ],
     "test_tf2.BufferClientTestAfterShutdown__test_static_publisher_launch_py.test_exit_code::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -69902,15 +68052,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_tracetools.test_client__rmw_fastrtps_cpp.xunit.missing_result::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -70264,15 +68414,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
         "result": 1
       }
     ],
     "test_tracetools.test_tracetools.test.test_service_req_resp.TestServiceReqResp.test_all::": [
       {
-        "date": "2026-09-03",
-        "result": 1
-      },
-      {
         "date": "2026-09-04",
         "result": 1
       },
@@ -70627,13 +68777,13 @@ window.DASHBOARD_DATA = {
       {
         "date": "2026-12-01",
         "result": 0
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
-    "tf2_ros.tf2_ros_test_message_filter.gtest.missing_result::Kci__nightly-connext_ubuntu_noble_amd64": [
-      {
-        "date": "2026-09-03",
-        "result": null
-      },
+    "tf2_ros.tf2_ros_test_message_filter.gtest.missing_result::": [
       {
         "date": "2026-09-04",
         "result": null
@@ -70652,23 +68802,23 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-08",
-        "result": null
-      },
-      {
-        "date": "2026-09-09",
         "result": 1
       },
       {
+        "date": "2026-09-09",
+        "result": 0
+      },
+      {
         "date": "2026-09-10",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-09-11",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-12",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-13",
@@ -70676,15 +68826,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-14",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-15",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-16",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-17",
@@ -70692,31 +68842,31 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-18",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-09-19",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-20",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-21",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-22",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-23",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-24",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-25",
@@ -70724,15 +68874,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-26",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-09-27",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-09-28",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-09-29",
@@ -70740,7 +68890,7 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-09-30",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-01",
@@ -70748,15 +68898,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-02",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-03",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-04",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-05",
@@ -70764,11 +68914,11 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-06",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-07",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-08",
@@ -70780,15 +68930,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-10",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-11",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-12",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-13",
@@ -70796,15 +68946,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-14",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-15",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-16",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-17",
@@ -70812,15 +68962,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-18",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-19",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-20",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-21",
@@ -70828,15 +68978,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-22",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-23",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-24",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-25",
@@ -70844,15 +68994,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-26",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-27",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-28",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-10-29",
@@ -70860,27 +69010,27 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-10-30",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-10-31",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-01",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-02",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-03",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-04",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-05",
@@ -70888,15 +69038,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-06",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-07",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-08",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-09",
@@ -70904,31 +69054,31 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-10",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-11",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-12",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-13",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-14",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-15",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-16",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-17",
@@ -70936,15 +69086,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-18",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-19",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-20",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-21",
@@ -70952,15 +69102,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-22",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-23",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-24",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-25",
@@ -70968,15 +69118,15 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-26",
-        "result": null
+        "result": 0
       },
       {
         "date": "2026-11-27",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-28",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-11-29",
@@ -70984,19 +69134,19 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-11-30",
-        "result": null
+        "result": 1
       },
       {
         "date": "2026-12-01",
-        "result": null
+        "result": 1
+      },
+      {
+        "date": "2026-12-02",
+        "result": 1
       }
     ],
     "tf2_ros_time_reset_test.time_backwards_deprecated::Lci__nightly-connext_ubuntu_resolute_amd64": [
       {
-        "date": "2026-09-03",
-        "result": null
-      },
-      {
         "date": "2026-09-04",
         "result": null
       },
@@ -71350,6 +69500,10 @@ window.DASHBOARD_DATA = {
       },
       {
         "date": "2026-12-01",
+        "result": null
+      },
+      {
+        "date": "2026-12-02",
         "result": null
       }
     ]

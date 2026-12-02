@@ -14,15 +14,6 @@ Jci__nightly-fastrtps-dynamic_ubuntu_noble_amd64,0.25
 Jci__nightly-fastrtps_ubuntu_noble_amd64,0.8
 Jci__nightly-performance_ubuntu_noble_amd64,0.25
 Jci__nightly-release_ubuntu_noble_amd64,1.0
-Kci__benchmark_ubuntu_noble_amd64,0.25
-Kci__nightly-connext_ubuntu_noble_amd64,0.8
-Kci__nightly-cyclonedds_ubuntu_noble_amd64,0.8
-Kci__nightly-debug_ubuntu_noble_amd64,1.0
-Kci__nightly-fastrtps-dynamic_ubuntu_noble_amd64,0.25
-Kci__nightly-fastrtps_ubuntu_noble_amd64,0.8
-Kci__nightly-performance_ubuntu_noble_amd64,0.25
-Kci__nightly-release_ubuntu_noble_amd64,1.0
-Kci__nightly-zenoh_ubuntu_noble_amd64,0.8
 Lci__benchmark_ubuntu_resolute_amd64,0.25
 Lci__nightly-connext_ubuntu_resolute_amd64,0.8
 Lci__nightly-cyclonedds_ubuntu_resolute_amd64,0.8
