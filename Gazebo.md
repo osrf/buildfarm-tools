@@ -37,10 +37,6 @@
 | [utils-4][utils-4-repo] | [![Ubuntu CI][utils-4-gh-actions-badge]][utils-4-gh-actions] | [![Build Status][utils-4-Linux Noble-badge]][utils-4-Linux Noble] | [![Build Status][utils-4-Linux-badge]][utils-4-Linux] | [![Build Status][utils-4-Windows-badge]][utils-4-Windows] | [![Build Status][utils-4-Brew Arm64-badge]][utils-4-Brew Arm64] |
 | [sdformat-16][sdformat-16-repo] | [![Ubuntu CI][sdformat-16-gh-actions-badge]][sdformat-16-gh-actions] | [![Build Status][sdformat-16-Linux Noble-badge]][sdformat-16-Linux Noble] | [![Build Status][sdformat-16-Linux-badge]][sdformat-16-Linux] | [![Build Status][sdformat-16-Windows-badge]][sdformat-16-Windows] | [![Build Status][sdformat-16-Brew Arm64-badge]][sdformat-16-Brew Arm64] |
 
-## gz-ionic
-| | Linux GH | Linux | Windows | Brew Arm64 |
-|-|-|-|-|-|
-
 ## gz-harmonic
 | | Linux GH | Linux Noble | Linux | Windows | Brew Arm64 |
 |-|-|-|-|-|-|
