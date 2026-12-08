@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - 'health/**'
+      - '.github/workflows/health-collect.yml'
+      - '.github/workflows/deploy-reports-site.yml'
       - '.github/workflows/health-ci.yml'
   workflow_dispatch:
 

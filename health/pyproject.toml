@@ -18,8 +18,12 @@ build-backend = "setuptools.build_meta"
 [tool.setuptools.packages.find]
 include = ["buildfarm_health*"]
 
+[tool.setuptools.package-data]
+"buildfarm_health.site" = ["template.html"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = [".", "tests"]
 
 [tool.mypy]
 packages = ["buildfarm_health"]

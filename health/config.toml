@@ -80,3 +80,31 @@ distro = "jazzy"
 [[collectors]]
 type = "release_status"
 distro = "humble"
+
+# Distro tabs of the rendered page, in order of importance.
+[[site.distros]]
+name = "rolling"
+view = "Rci"
+label = "Rolling"
+
+[[site.distros]]
+name = "lyrical"
+view = "Lci"
+label = "Lyrical"
+
+[[site.distros]]
+name = "jazzy"
+view = "Jci"
+label = "Jazzy"
+
+[[site.distros]]
+name = "humble"
+view = "Hci"
+label = "Humble"
+
+# Alert thresholds, all optional (defaults shown).
+[alerts]
+rosdistro_days_since_merge_warn = 1.0
+rosdistro_days_since_merge_bad = 3.0
+nightly_consecutive_failures_warn = 2
+nightly_consecutive_failures_bad = 4

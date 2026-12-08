@@ -1,0 +1,42 @@
+name: Health collect
+
+# Off until the repository variable HEALTH_ENABLED is 'true'. See health/README.md.
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Overlapping runs would each save a database missing the other's data.
+concurrency:
+  group: health-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: vars.HEALTH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      JENKINS_CI_USER: ${{ secrets.JENKINS_CI_USER }}
+      JENKINS_CI_TOKEN: ${{ secrets.JENKINS_CI_TOKEN }}
+      JENKINS_BUILD_USER: ${{ secrets.JENKINS_BUILD_USER }}
+      JENKINS_BUILD_TOKEN: ${{ secrets.JENKINS_BUILD_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install ./health
+      - uses: actions/cache/restore@v4
+        with:
+          path: health.db
+          key: health-db-${{ github.run_id }}
+          restore-keys: health-db-
+      - run: buildfarm-health collect --db health.db
+      - uses: actions/cache/save@v4
+        with:
+          path: health.db
+          key: health-db-${{ github.run_id }}

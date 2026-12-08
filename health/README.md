@@ -1,6 +1,6 @@
-# ROS health collectors
+# ROS health
 
-Collects top-line health data about the ROS 2 project into SQLite.
+Collects top-line health data about the ROS 2 project into SQLite and renders it as one page.
 
 | Collector        | What it records | Credentials |
 |------------------|-----------------|-------------|
@@ -20,6 +20,8 @@ Jenkins credentials are `JENKINS_CI_USER`/`JENKINS_CI_TOKEN` (ci.ros2.org) and
 cd health
 python3 -m pip install -e '.[test]'
 GITHUB_TOKEN=$(gh auth token) buildfarm-health collect --only github_repo
+buildfarm-health render --out site   # then open site/index.html
+buildfarm-health alerts              # exit status 2 if any are bad
 buildfarm-health list
 pytest
 mypy
@@ -27,6 +29,18 @@ mypy
 
 Data goes to `health.db` unless `--db` says otherwise. A collector that fails does not stop the
 others; each outcome is recorded in `health_run`.
+
+## Publishing
+
+`Health collect` runs hourly and the dashboard's Pages deployment renders the page to
+`dashboard/health/`. Both stay off until a maintainer:
+
+1. adds the secrets `JENKINS_CI_USER`, `JENKINS_CI_TOKEN`, `JENKINS_BUILD_USER` and
+   `JENKINS_BUILD_TOKEN`;
+2. sets the repository variable `HEALTH_ENABLED` to `true`.
+
+The database is kept in the GitHub Actions cache, not in git. The cache is best-effort: if it is
+evicted, history starts again.
 
 ## Adding a collector
 
@@ -57,7 +71,7 @@ type = "widgets"
 url = "https://example.org/widgets"
 ```
 
-That is all; there is nothing to register. CI runs `mypy --strict`, so annotate it, and add
+That is all; there is nothing to register, and the page shows its metrics in a tab of their own. CI runs `mypy --strict`, so annotate it, and add
 `tests/test_<module>.py` with stubbed clients (no network). When needed:
 
 * Override `name` if the type can be configured more than once.
