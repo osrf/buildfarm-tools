@@ -1,0 +1,22 @@
+[project]
+name = "buildfarm-health"
+version = "0.1.0"
+description = "Collectors for ROS project health data"
+requires-python = ">=3.10"
+dependencies = ["tomli; python_version < '3.11'"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+buildfarm-health = "buildfarm_health.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["buildfarm_health*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
