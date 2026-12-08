@@ -2,6 +2,7 @@
 alongside the buildfarmer tables without colliding with them."""
 
 import sqlite3
+from typing import Any
 
 from .records import Statement
 
@@ -41,11 +42,14 @@ class Store:
         """Apply idempotent (`IF NOT EXISTS`) DDL."""
         self.db.executescript(schema)
 
+    def close(self) -> None:
+        self.db.close()
+
     def execute(self, stmts: list[Statement]) -> None:
         """Run statements in one transaction."""
         with self.db:
             for sql, params in stmts:
                 self.db.execute(sql, params)
 
-    def query(self, sql: str, params: list | None = None) -> list[dict]:
+    def query(self, sql: str, params: list[Any] | None = None) -> list[dict[str, Any]]:
         return [dict(r) for r in self.db.execute(sql, params or [])]

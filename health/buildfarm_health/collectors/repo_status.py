@@ -13,10 +13,13 @@ import re
 import urllib.request
 from dataclasses import dataclass
 from datetime import datetime
+from collections.abc import Callable
+from typing import TypedDict
 
-from ..clients.jenkins import Jenkins
+from ..clients.jenkins import Jenkins, JsonClient
 from ..collector import Collector, Retention
-from ..records import Observation, Record
+from ..records import Observation, Record, Statement
+from ..store import Store
 
 
 @dataclass(frozen=True)
@@ -34,7 +37,7 @@ class PkgFailure:
         return (self.distro, self.col, self.pkg)
 
     @property
-    def detail(self) -> tuple:
+    def detail(self) -> tuple[str, str | None, str | None, str]:
         return (self.state, self.jenkins, self.version, self.url)
 
 
@@ -46,7 +49,7 @@ class FailureSnapshot(Record):
     scope: str
     failures: list[PkgFailure]
 
-    def statements(self, store, ts):
+    def statements(self, store: Store, ts: int) -> list[Statement]:
         """Insert new failures, update changed ones, close ones that disappeared."""
         open_rows = {
             (r["distro"], r["col"], r["pkg"]): r
@@ -54,7 +57,7 @@ class FailureSnapshot(Record):
                 "SELECT distro, col, pkg, state, jenkins, version, url, first_seen "
                 "FROM health_pkg_failure WHERE distro = ? AND resolved IS NULL", [self.scope])
         }
-        stmts: list[tuple[str, list]] = []
+        stmts: list[Statement] = []
         current = {f.key: f for f in self.failures}
         for key, f in current.items():
             old = open_rows.get(key)
@@ -104,7 +107,14 @@ COLOR = {
 
 def fetch(url: str) -> str:
     with urllib.request.urlopen(url, timeout=120) as resp:
-        return resp.read().decode("utf-8", "replace")
+        body: bytes = resp.read()
+    return body.decode("utf-8", "replace")
+
+
+class Package(TypedDict):
+    pkg: str
+    version: str | None
+    cells: list[list[str]]  # [building, testing, main] class letters per column
 
 
 def page_time(page: str) -> float | None:
@@ -116,9 +126,9 @@ def page_time(page: str) -> float | None:
     return datetime.strptime(m.group(1), "%Y-%m-%d %H:%M:%S %z").timestamp() if m else None
 
 
-def parse(page: str) -> tuple[list[tuple[str, str]], list[str], list[dict]]:
+def parse(page: str) -> tuple[list[tuple[str, str]], list[str], list[Package]]:
     """-> (columns [(short, title)], job url templates, packages).
-    Each package: {pkg, version, cells: [[building, testing, main] class letters per column]}."""
+    """
     head = page[: page.index("<tbody")]
     columns = [
         (short, html.unescape(title))
@@ -127,13 +137,15 @@ def parse(page: str) -> tuple[list[tuple[str, str]], list[str], list[dict]]:
     templates = re.findall(r"'(https://[^']*\{pkg\}[^']*)'", head)
     meta = head.count('<th class="sortable">')
 
-    packages = []
+    packages: list[Package] = []
     body = page[page.index("<tbody"):]
     for row in re.findall(r"<tr><td>.*?</tr>", body, re.S):
         tds = re.findall(r"<td\b.*?</td>", row, re.S)
         if len(tds) != meta + len(columns):
             continue
         name = re.search(r">([^<]+)</a>", tds[0])
+        if not name:
+            continue
         version = re.search(r"<span>([^<]*)</span>", tds[2])
         packages.append({
             "pkg": html.unescape(name.group(1)),
@@ -149,12 +161,13 @@ class RepoStatusCollector(Collector):
     retention = (Retention("health_pkg_failure", "resolved", 120),)
 
     @property
-    def name(self):
+    def name(self) -> str:
         return f"repo_status:{self.distro}"
 
-    def __init__(self, distro, base_url="https://repo.ros2.org/status_page",
-                 jenkins_url="https://build.ros2.org", user_env="JENKINS_BUILD_USER",
-                 token_env="JENKINS_BUILD_TOKEN", client=None, page_fetch=fetch):
+    def __init__(self, distro: str, base_url: str = "https://repo.ros2.org/status_page",
+                 jenkins_url: str = "https://build.ros2.org", user_env: str = "JENKINS_BUILD_USER",
+                 token_env: str = "JENKINS_BUILD_TOKEN", client: JsonClient | None = None,
+                 page_fetch: Callable[[str], str] = fetch):
         self.distro = distro
         self.url = f"{base_url}/ros_{distro}_default.html"
         self.jenkins_url = jenkins_url
@@ -163,7 +176,7 @@ class RepoStatusCollector(Collector):
         self.page_fetch = page_fetch
 
     @property
-    def client(self):
+    def client(self) -> JsonClient:
         if self._client is None:
             self._client = Jenkins(self.jenkins_url, self.user_env, self.token_env)
         return self._client
@@ -179,18 +192,19 @@ class RepoStatusCollector(Collector):
             for j in data.get("jobs", [])
         }
 
-    def collect(self):
+    def collect(self) -> list[Record]:
         page = self.page_fetch(self.url)
         columns, templates, packages = parse(page)
         if not columns or len(templates) != len(columns) or not packages:
             raise RuntimeError(f"unexpected status page layout at {self.url}")
 
-        obs, failures = [], []
+        obs: list[Record] = []
+        failures: list[PkgFailure] = []
         generated = page_time(page)
         if generated is not None:  # page-level, so no platform column
             obs.append(Observation("repo_status", "page_generated_ts", generated,
                                    {"distro": self.distro, "column": ""}))
-        for idx, (short, title) in enumerate(columns):
+        for idx, (short, _title) in enumerate(columns):
             results = self._job_results(templates[idx])
             total = unbuilt = failed = 0
             for p in packages:

@@ -1,6 +1,6 @@
 import time
 
-from buildfarm_health.collectors.jenkins_builds import BuildClass, JenkinsCollector, breadcrumb
+from buildfarm_health.collectors.jenkins_builds import BuildClass, JenkinsCollector, TestFailures, breadcrumb
 from buildfarm_health.runner import run
 from buildfarm_health.store import Store
 
@@ -220,3 +220,61 @@ def test_builds_and_test_failures_are_stored(tmp_path):
     assert [r["number"] for r in store.query("SELECT number FROM health_build")] == [2]
     assert [r["name"] for r in store.query("SELECT name FROM health_test_failure")] == ["does_a_thing"]
     assert c.fetched == {("ci.example", "nightly_a", 2)}
+
+
+def unstable_job(report):
+    client = StubClient({
+        "/api/json": {"jobs": [{"name": "nightly_a"}]},
+        "/job/nightly_a/api/json": {"builds": [
+            build_json(n, "UNSTABLE", 0.1 * (4 - n), fail=1, total=10) for n in (3, 2, 1)]},
+    })
+    client.requests = []
+
+    def text(path):
+        client.requests.append(path)
+        return report
+
+    client.text = text
+    return client
+
+
+def report_collector(client, **kw):
+    return JenkinsCollector(label="ci.example", base_url="x", user_env="U", token_env="T",
+                            match="^nightly_", tests=True, client=client, **kw)
+
+
+def test_a_login_page_instead_of_a_report_stops_further_requests(capsys):
+    client = unstable_job("<!DOCTYPE html><p>challenge")
+    records = report_collector(client).collect()
+    assert len(client.requests) == 1
+    assert not any(isinstance(r, TestFailures) for r in records)
+    assert "skipping test reports this run" in capsys.readouterr().out
+
+
+def test_report_fetches_are_capped_newest_first(capsys):
+    client = unstable_job("<cases/>")
+    report_collector(client, max_test_fetches=2).collect()
+    assert [p.split("/")[3] for p in client.requests] == ["3", "2"]
+    assert "1 test reports still to fetch" in capsys.readouterr().out
+
+
+def test_missing_report_is_not_recorded_as_fetched():
+    records = report_collector(unstable_job(None)).collect()
+    assert not any(isinstance(r, TestFailures) for r in records)
+
+
+def test_one_unreadable_console_does_not_lose_the_others(capsys):
+    client = failing_job_client({4: "build failed"})
+    original = client.console_tail
+
+    def console_tail(job, number):
+        if number == 5:
+            raise OSError("reset")
+        return original(job, number)
+
+    client.console_tail = console_tail
+    c = JenkinsCollector(label="ci.example", base_url="x", user_env="U", token_env="T", match="^nightly_",
+                         classify_console=True, client=client)
+    got = classes(c.collect())
+    assert 5 not in got and got[4][0] == "code"
+    assert "could not classify nightly_a #5: reset" in capsys.readouterr().out

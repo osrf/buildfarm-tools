@@ -1,11 +1,13 @@
 import json
 import os
 import urllib.request
+from collections.abc import Mapping
+from typing import Any
 
 API = "https://api.github.com/graphql"
 
 
-def graphql(query: str, variables: dict, token: str | None = None) -> dict:
+def graphql(query: str, variables: Mapping[str, Any], token: str | None = None) -> dict[str, Any]:
     token = token or os.environ.get("GITHUB_TOKEN")
     if not token:
         raise RuntimeError("GITHUB_TOKEN is required for the GitHub GraphQL API")
@@ -18,4 +20,5 @@ def graphql(query: str, variables: dict, token: str | None = None) -> dict:
         body = json.load(resp)
     if "errors" in body:
         raise RuntimeError(f"GraphQL errors: {body['errors']}")
-    return body["data"]
+    data: dict[str, Any] = body["data"]
+    return data

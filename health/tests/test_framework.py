@@ -135,3 +135,22 @@ def test_exit_code_and_ci_warnings(monkeypatch, tmp_path, capsys, collectors, co
     monkeypatch.setattr(cli, "load_config", lambda path: {"collectors": [{"type": "x"}]})
     assert cli.collect("unused", str(tmp_path / "t.db")) == code
     assert "::warning title=collector broken failed::HTTP Error 500" in capsys.readouterr().out
+
+
+def test_list_describes_every_type(capsys):
+    assert cli.main(["list"]) == 0
+    lines = capsys.readouterr().out.splitlines()
+    assert {line.split()[0] for line in lines} == set(discover())
+    assert all(len(line.split()) > 1 for line in lines)
+
+
+def test_only_selects_types_from_the_config(tmp_path, monkeypatch):
+    built = []
+    monkeypatch.setattr(cli, "build", lambda entries: built.extend(entries) or [Ok()])
+    config = tmp_path / "c.toml"
+    config.write_text('[[collectors]]\ntype = "a"\n[[collectors]]\ntype = "b"\n')
+    db = str(tmp_path / "t.db")
+    assert cli.main(["collect", "--config", str(config), "--db", db, "--only", "b"]) == 0
+    assert built == [{"type": "b"}]
+    with pytest.raises(SystemExit, match="no collectors configured of type"):
+        cli.main(["collect", "--config", str(config), "--db", db, "--only", "zzz"])

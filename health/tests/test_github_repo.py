@@ -86,3 +86,23 @@ def test_summarize():
 def test_empty_queue():
     v = values(GithubRepoCollector("ros/rosdistro").summarize_prs([], [], NOW))
     assert v == {"open_prs": 0, "open_prs_unreviewed": 0, "merged_7d": 0, "merged_30d": 0}
+
+
+def test_follows_pages_and_stops_after_a_long_run_of_old_merges(monkeypatch):
+    cursors = []
+
+    def fake_graphql(query, variables, token=None):
+        if "states: OPEN" in query:
+            return {"repository": {"pullRequests": {"pageInfo": {"hasNextPage": False, "endCursor": None},
+                                                    "nodes": []}}}
+        cursors.append(variables["after"])
+        age = 1 if variables["after"] is None else 90
+        # collect() uses the real clock, unlike the summarize tests
+        stamp = (datetime.now(timezone.utc) - timedelta(days=age)).isoformat()
+        nodes = [{"createdAt": stamp, "mergedAt": stamp}] * 100
+        return {"repository": {"pullRequests": {"pageInfo": {"hasNextPage": True, "endCursor": f"c{len(cursors)}"},
+                                                "nodes": nodes}}}
+
+    monkeypatch.setattr(github_repo, "graphql", fake_graphql)
+    GithubRepoCollector("a/b", issues=False).collect()
+    assert cursors == [None, "c1"]

@@ -9,7 +9,10 @@ Both record once a day (the first run that finds nothing recent), to keep the da
 import re
 import sys
 import urllib.request
+from abc import ABC, abstractmethod
+from collections.abc import Callable
 from datetime import datetime, timedelta, timezone
+from typing import TypedDict
 
 from ..clients.github import graphql
 from ..collector import Collector
@@ -42,9 +45,29 @@ query($owner: String!, $name: String!, $branch: String!, $count: Int!) {
 }"""
 
 
+class CommitTarget(TypedDict, total=False):
+    committedDate: str
+
+
+class TagTarget(CommitTarget, total=False):
+    target: CommitTarget  # set for annotated tags, which point at a commit
+
+
+class Comparison(TypedDict):
+    status: str
+    aheadBy: int
+
+
+class Tag(TypedDict):
+    name: str
+    target: TagTarget
+    compare: Comparison | None
+
+
 def fetch(url: str) -> str:
     with urllib.request.urlopen(url, timeout=60) as resp:
-        return resp.read().decode()
+        body: bytes = resp.read()
+    return body.decode()
 
 
 def parse_repos(text: str) -> list[tuple[str, str]]:
@@ -52,17 +75,23 @@ def parse_repos(text: str) -> list[tuple[str, str]]:
     return re.findall(r"url: https://github\.com/([\w.\-]+/[\w.\-]+?)(?:\.git)?\s*\n\s*version: (\S+)", text)
 
 
-class _PerRepo(Collector):
+class _PerRepo(Collector, ABC):
     """Runs `one` for every repository in ros2.repos at `ref`."""
 
     interval_s = MIN_INTERVAL_S
-    labels: dict = {}
+    def __init__(self, ref: str, page_fetch: Callable[[str], str]):
+        self.ref, self.page_fetch = ref, page_fetch
+
+    @abstractmethod
+    def one(self, slug: str, branch: str) -> list[Observation]:
+        """Observations for one repository, whose release branch for `ref` is `branch`."""
 
     def collect(self) -> list[Observation]:
         repos = parse_repos(self.page_fetch(REPOS_URL.format(self.ref)))
         if not repos:
             raise RuntimeError(f"no repositories found in ros2.repos at {self.ref}")
-        out, errors = [], []
+        out: list[Observation] = []
+        errors: list[str] = []
         for slug, branch in repos:
             try:
                 out += self.one(slug, branch)
@@ -79,10 +108,10 @@ class Ros2ReposCollector(_PerRepo):
     type = source = "ros2_repos"
     summary = "Open and recently closed PRs and issues of every repo in ros2.repos"
 
-    def __init__(self, ref: str = "rolling", page_fetch=fetch):
-        self.ref, self.page_fetch = ref, page_fetch
+    def __init__(self, ref: str = "rolling", page_fetch: Callable[[str], str] = fetch):
+        super().__init__(ref, page_fetch)
 
-    def one(self, slug, branch):
+    def one(self, slug: str, branch: str) -> list[Observation]:
         owner, name = slug.split("/")
         since = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%d")
         data = graphql(STATE_QUERY, {
@@ -104,24 +133,25 @@ class ReleaseStatusCollector(_PerRepo):
     summary = "Latest tag and unreleased commits per repo for one distro"
 
     @property
-    def name(self):
+    def name(self) -> str:
         return f"release_status:{self.ref}"
 
-    def __init__(self, distro: str, page_fetch=fetch):
-        self.ref, self.page_fetch = distro, page_fetch
+    def __init__(self, distro: str, page_fetch: Callable[[str], str] = fetch):
+        super().__init__(distro, page_fetch)
         self.labels = {"distro": distro}
 
-    def one(self, slug, branch):
+    def one(self, slug: str, branch: str) -> list[Observation]:
         owner, name = slug.split("/")
         # Newest first; a tag belongs to this branch when the branch is at or ahead of it.
         # Comparing is slow, so look further back only when the newest tags are all elsewhere.
         for count in (20, 100):
             data = graphql(TAG_QUERY, {"owner": owner, "name": name, "branch": branch, "count": count})
-            tag = next((t for t in data["repository"]["refs"]["nodes"]
+            nodes: list[Tag] = data["repository"]["refs"]["nodes"]
+            tag = next((t for t in nodes
                         if t["compare"] and t["compare"]["status"] in ("AHEAD", "IDENTICAL")), None)
             if tag:
                 break
-        if tag:
+        if tag and tag["compare"]:
             target = tag["target"]
             date = target.get("committedDate") or target["target"]["committedDate"]
             age = datetime.now(timezone.utc) - datetime.fromisoformat(date.replace("Z", "+00:00"))

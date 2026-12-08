@@ -5,7 +5,9 @@ are filed under (default: the repo slug).
 """
 
 import statistics
+from collections.abc import Iterator, Sequence
 from datetime import datetime, timedelta, timezone
+from typing import Any, TypedDict
 
 from ..clients.github import graphql
 from ..collector import Collector
@@ -35,11 +37,37 @@ query($owner: String!, $name: String!, $after: String) {
 MERGED_WINDOW_DAYS = 30
 
 
+class Count(TypedDict):
+    totalCount: int
+
+
+class OpenPr(TypedDict):
+    createdAt: str
+    isDraft: bool
+    reviews: Count
+    comments: Count
+
+
+class MergedPr(TypedDict):
+    createdAt: str
+    mergedAt: str
+
+
+class OpenIssue(TypedDict):
+    createdAt: str
+    comments: Count
+
+
+class ClosedIssue(TypedDict):
+    createdAt: str
+    closedAt: str
+
+
 def _ts(s: str) -> datetime:
     return datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
-def _pages(query: str, owner: str, name: str):
+def _pages(query: str, owner: str, name: str) -> Iterator[Any]:
     after = None
     while True:
         repository = graphql(query, {"owner": owner, "name": name, "after": after})["repository"]
@@ -84,7 +112,7 @@ class GithubRepoCollector(Collector):
         self.issues = issues
 
     @property
-    def name(self):
+    def name(self) -> str:
         return f"github_repo:{self.source}"
 
     def collect(self) -> list[Observation]:
@@ -92,9 +120,9 @@ class GithubRepoCollector(Collector):
 
     def _pull_requests(self) -> list[Observation]:
         now = datetime.now(timezone.utc)
-        open_prs = list(_pages(OPEN_QUERY, self.owner, self.repo_name))
+        open_prs: list[OpenPr] = list(_pages(OPEN_QUERY, self.owner, self.repo_name))
         cutoff = now - timedelta(days=MERGED_WINDOW_DAYS)
-        merged = []
+        merged: list[MergedPr] = []
         # Ordered by update time, not merge time, so an old merge can sit among
         # newer ones; stop only after a long run of consecutive old merges.
         old_run = 0
@@ -107,9 +135,10 @@ class GithubRepoCollector(Collector):
 
     def _issues(self) -> list[Observation]:
         now = datetime.now(timezone.utc)
-        open_issues = list(_pages(ISSUES_OPEN, self.owner, self.repo_name))
+        open_issues: list[OpenIssue] = list(_pages(ISSUES_OPEN, self.owner, self.repo_name))
         cutoff = now - timedelta(days=MERGED_WINDOW_DAYS)
-        closed, old_run = [], 0
+        closed: list[ClosedIssue] = []
+        old_run = 0
         for issue in _pages(ISSUES_CLOSED, self.owner, self.repo_name):
             closed.append(issue)
             old_run = old_run + 1 if _ts(issue["closedAt"]) < cutoff else 0
@@ -117,7 +146,7 @@ class GithubRepoCollector(Collector):
                 break
         return self.summarize_issues(open_issues, closed, now)
 
-    def summarize_prs(self, open_prs: list[dict], merged: list[dict], now: datetime) -> list[Observation]:
+    def summarize_prs(self, open_prs: Sequence[OpenPr], merged: Sequence[MergedPr], now: datetime) -> list[Observation]:
         def obs(metric: str, value: float) -> Observation:
             return Observation(self.source, metric, float(value))
 
@@ -152,16 +181,19 @@ class GithubRepoCollector(Collector):
             out += [obs("days_since_last_merge", (now - merge_times[-1]).total_seconds() / 86400)]
         return out
 
-    def summarize_issues(self, open_issues: list[dict], closed: list[dict], now: datetime) -> list[Observation]:
+    def summarize_issues(self, open_issues: Sequence[OpenIssue], closed: Sequence[ClosedIssue], now: datetime) -> list[Observation]:
         def obs(metric: str, value: float) -> Observation:
             return Observation(self.source, metric, float(value))
 
-        within = lambda stamp, days: now - _ts(stamp) <= timedelta(days=days)
+        def within(stamp: str, days: int) -> bool:
+            return now - _ts(stamp) <= timedelta(days=days)
+
         ages = sorted((now - _ts(i["createdAt"])).total_seconds() / 86400 for i in open_issues)
+        created = [i["createdAt"] for i in open_issues] + [i["createdAt"] for i in closed]
         out = [
             obs("open_issues", len(open_issues)),
             obs("open_issues_no_reply", sum(1 for i in open_issues if i["comments"]["totalCount"] == 0)),
-            obs("issues_opened_7d", sum(1 for i in [*open_issues, *closed] if within(i["createdAt"], 7))),
+            obs("issues_opened_7d", sum(1 for stamp in created if within(stamp, 7))),
             obs("issues_closed_7d", sum(1 for i in closed if within(i["closedAt"], 7))),
             obs("issues_closed_30d", sum(1 for i in closed if within(i["closedAt"], 30))),
         ]

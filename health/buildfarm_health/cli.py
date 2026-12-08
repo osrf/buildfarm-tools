@@ -3,9 +3,11 @@ import os
 import sys
 from pathlib import Path
 
-try:
+from typing import Any
+
+if sys.version_info >= (3, 11):
     import tomllib
-except ImportError:  # Python 3.10
+else:
     import tomli as tomllib
 
 from .collector import build, discover
@@ -15,12 +17,12 @@ from .store import Store
 DEFAULT_CONFIG = Path(__file__).resolve().parents[1] / "config.toml"
 
 
-def load_config(path) -> dict:
+def load_config(path: str | Path) -> dict[str, Any]:
     with open(path, "rb") as f:
         return tomllib.load(f)
 
 
-def collect(config, db: str, only: list[str] | None = None) -> int:
+def collect(config: str | Path, db: str, only: list[str] | None = None) -> int:
     """Exit non-zero only when every collector that was asked for failed."""
     entries = load_config(config).get("collectors", [])
     if only:
@@ -28,7 +30,11 @@ def collect(config, db: str, only: list[str] | None = None) -> int:
     if not entries:
         raise SystemExit(f"no collectors configured{f' of type {only}' if only else ''}")
     collectors = build(entries)
-    failed = run(Store(db), collectors)
+    store = Store(db)
+    try:
+        failed = run(store, collectors)
+    finally:
+        store.close()
     if os.environ.get("GITHUB_ACTIONS"):
         for name, error in failed.items():
             print(f"::warning title=collector {name} failed::{error}")

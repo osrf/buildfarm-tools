@@ -3,7 +3,8 @@
 import importlib
 import pkgutil
 from dataclasses import dataclass
-from typing import ClassVar
+from collections.abc import Sequence
+from typing import Any, ClassVar
 
 from .records import Record
 from .store import DAY, Store
@@ -33,7 +34,7 @@ class Collector:
     retention: ClassVar[tuple[Retention, ...]] = ()      # how long those tables are kept
     interval_s: ClassVar[int] = 0                        # minimum time between successful runs
 
-    def __init_subclass__(cls, **kwargs):
+    def __init_subclass__(cls, **kwargs: Any) -> None:
         super().__init_subclass__(**kwargs)
         kind = cls.__dict__.get("type")
         if kind:  # classes without their own `type` are shared base classes
@@ -50,7 +51,7 @@ class Collector:
     def prepare(self, store: Store) -> None:
         """Called before `collect`, to look up what is already stored and need not be refetched."""
 
-    def collect(self) -> list[Record]:
+    def collect(self) -> Sequence[Record]:
         raise NotImplementedError
 
 
@@ -63,7 +64,7 @@ def discover() -> dict[str, type[Collector]]:
     return REGISTRY
 
 
-def build(entries: list[dict]) -> list[Collector]:
+def build(entries: list[dict[str, Any]]) -> list[Collector]:
     registry = discover()
     out = []
     for entry in entries:

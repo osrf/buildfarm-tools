@@ -22,6 +22,7 @@ python3 -m pip install -e '.[test]'
 GITHUB_TOKEN=$(gh auth token) buildfarm-health collect --only github_repo
 buildfarm-health list
 pytest
+mypy
 ```
 
 Data goes to `health.db` unless `--db` says otherwise. A collector that fails does not stop the
@@ -41,10 +42,10 @@ from ..records import Observation
 class WidgetCollector(Collector):
     type = "widgets"
 
-    def __init__(self, url):
+    def __init__(self, url: str):
         self.url = url
 
-    def collect(self):
+    def collect(self) -> list[Observation]:
         return [Observation("widgets", "count", fetch_count(self.url))]
 ```
 
@@ -56,7 +57,8 @@ type = "widgets"
 url = "https://example.org/widgets"
 ```
 
-That is all; there is nothing to register. When needed:
+That is all; there is nothing to register. CI runs `mypy --strict`, so annotate it, and add
+`tests/test_<module>.py` with stubbed clients (no network). When needed:
 
 * Override `name` if the type can be configured more than once.
 * Set `interval_s` to run less often than the schedule.

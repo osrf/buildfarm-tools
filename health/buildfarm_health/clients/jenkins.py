@@ -7,6 +7,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from typing import Any, Protocol
 
 MIN_INTERVAL = 0.3
 MAX_ATTEMPTS = 5
@@ -25,6 +26,16 @@ def quote(path: str) -> str:
     return urllib.parse.quote(path, safe="/:?&=,[]{}.*'")
 
 
+class JsonClient(Protocol):
+    def json(self, path: str) -> dict[str, Any] | None: ...
+
+
+class JenkinsClient(JsonClient, Protocol):
+    def text(self, path: str) -> str | None: ...
+
+    def console_tail(self, job: str, number: int) -> str | None: ...
+
+
 class Jenkins:
     def __init__(self, base_url: str, user_env: str, token_env: str):
         user, token = os.environ.get(user_env), os.environ.get(token_env)
@@ -34,10 +45,13 @@ class Jenkins:
         self._auth = "Basic " + base64.b64encode(f"{user}:{token}".encode()).decode()
         self._last = 0.0
 
-    def json(self, path: str) -> dict | None:
+    def json(self, path: str) -> dict[str, Any] | None:
         """GET a JSON API path; None on 404."""
         text = self.text(path)
-        return None if text is None else json.loads(text)
+        if text is None:
+            return None
+        data: dict[str, Any] = json.loads(text)
+        return data
 
     def text(self, path: str, method: str = "GET") -> str | None:
         """GET a path as text; None on 404."""

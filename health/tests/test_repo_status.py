@@ -1,3 +1,5 @@
+import pytest
+
 from buildfarm_health.collectors.repo_status import (
     FailureSnapshot, PkgFailure, RepoStatusCollector, page_time, parse)
 from buildfarm_health.records import Observation
@@ -101,3 +103,23 @@ def test_page_generation_time_is_recorded():
 
     obs = [o for o in collector().collect() if isinstance(o, Observation) and o.metric == "page_generated_ts"]
     assert [(o.labels, o.value) for o in obs] == [({"distro": "x", "column": ""}, 1793281084.6251733)]
+
+
+@pytest.mark.parametrize("page", [PAGE % "", (PAGE % ROWS).replace("{pkg}", "pkg")])
+def test_unexpected_layout_is_an_error_not_an_all_clear(page):
+    """An empty snapshot would mark every open failure as fixed."""
+    c = RepoStatusCollector("x", base_url="u", client=Client(), page_fetch=lambda url: page)
+    with pytest.raises(RuntimeError, match="unexpected status page layout"):
+        c.collect()
+
+
+def test_rows_without_a_package_link_are_skipped():
+    nameless = row("ghost", "eem", "mmm").replace('<a href="https://index/ghost">ghost</a>', "ghost")
+    _, _, packages = parse(PAGE % (ROWS + "\n" + nameless))
+    assert len(packages) == 5
+
+
+def test_templates_outside_a_view_have_no_job_results():
+    page = (PAGE % ROWS).replace("/view/Xbin/", "/").replace("/view/Xsrc/", "/")
+    records = RepoStatusCollector("x", base_url="u", client=Client(), page_fetch=lambda url: page).collect()
+    assert {f.jenkins for f in records[-1].failures} == {None}

@@ -3,11 +3,14 @@
 import re
 import time
 import xml.etree.ElementTree as ET
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
+from typing import Any, TypedDict
 
-from ..clients.jenkins import Jenkins
+from ..clients.jenkins import Jenkins, JenkinsClient
 from ..collector import Collector, Retention
-from ..records import Record
+from ..records import Record, Statement
+from ..store import Store
 
 @dataclass(frozen=True)
 class Build(Record):
@@ -27,7 +30,7 @@ class Build(Record):
     def key(self) -> tuple[str, str, int]:
         return (self.server, self.job, self.number)
 
-    def statements(self, store, ts):
+    def statements(self, store: Store, ts: int) -> list[Statement]:
         return [("INSERT OR REPLACE INTO health_build (server, grp, job, number, ts, result, duration_s, "
                  "fail, skip, total, url) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                  [self.server, self.grp, self.job, self.number, self.ts, self.result, self.duration_s,
@@ -46,7 +49,7 @@ class TestFailures(Record):
     ts: int
     cases: list[tuple[str, str, int | None, int | None]]  # (class, name, age, since)
 
-    def statements(self, store, ts):
+    def statements(self, store: Store, ts: int) -> list[Statement]:
         fetch = ("INSERT OR REPLACE INTO health_test_fetch (server, job, number, ts) VALUES (?, ?, ?, ?)",
                  [self.server, self.job, self.number, self.ts])
         return [fetch] + [
@@ -67,7 +70,7 @@ class BuildClass(Record):
     kind: str  # 'infra' | 'code' | 'unknown'
     reason: str = ""
 
-    def statements(self, store, ts):
+    def statements(self, store: Store, ts: int) -> list[Statement]:
         return [("INSERT OR REPLACE INTO health_build_class (server, job, number, ts, kind, reason) "
                  "VALUES (?, ?, ?, ?, ?, ?)",
                  [self.server, self.job, self.number, self.ts, self.kind, self.reason])]
@@ -132,7 +135,26 @@ BUILD_TREE = (
 )
 
 
-def _tests(actions: list[dict]) -> tuple[int | None, int | None, int | None]:
+class Action(TypedDict, total=False):
+    failCount: int
+    skipCount: int
+    totalCount: int
+    executingTimeMillis: int
+
+
+class BuildJson(TypedDict):
+    number: int
+    result: str | None  # None while running
+    timestamp: int  # milliseconds
+    duration: int  # milliseconds
+    url: str
+    actions: list[Action]
+
+
+BuildKey = tuple[str, str, int]  # (server, job, number)
+
+
+def _tests(actions: list[Action]) -> tuple[int | None, int | None, int | None]:
     for a in actions:
         if "totalCount" in a:
             return a.get("failCount"), a.get("skipCount"), a["totalCount"]
@@ -184,14 +206,14 @@ def breadcrumb(console_tail: str) -> str:
     return f"build failed: {', '.join(names[:3])}{more}"
 
 
-def _executing_ms(actions: list[dict]) -> int | None:
+def _executing_ms(actions: list[Action]) -> int | None:
     for a in actions:
         if "executingTimeMillis" in a:
             return a["executingTimeMillis"]
     return None
 
 
-def _int(el, tag):
+def _int(el: ET.Element, tag: str) -> int | None:
     text = el.findtext(tag)
     return int(text) if text and text.lstrip("-").isdigit() else None
 
@@ -227,13 +249,15 @@ class JenkinsCollector(Collector):
                       for table in ("build", "build_class", "test_failure", "test_fetch"))
 
     @property
-    def name(self):
+    def name(self) -> str:
         return f"jenkins_builds:{self.label}"
 
-    def __init__(self, label, base_url, user_env, token_env, views=None, group="nightly",
-                 match="nightly", days=30, history=40, tests=False, test_days=1,
-                 max_test_fetches=20, classify_console=False, classify_days=1, max_classify=10,
-                 infra_patterns=(), infra_builds=None, client=None):
+    def __init__(self, label: str, base_url: str, user_env: str, token_env: str,
+                 views: list[str] | None = None, group: str = "nightly", match: str = "nightly",
+                 days: float = 30, history: int = 40, tests: bool = False, test_days: float = 1,
+                 max_test_fetches: int = 20, classify_console: bool = False, classify_days: float = 1,
+                 max_classify: int = 10, infra_patterns: Sequence[str] = (),
+                 infra_builds: Mapping[str, str] | None = None, client: JenkinsClient | None = None):
         self.label = label
         self.views = views
         self.group = group
@@ -243,20 +267,20 @@ class JenkinsCollector(Collector):
         self._client = client
         self._connect = (base_url, user_env, token_env)
         self.tests, self.test_days, self.max_test_fetches = tests, test_days, max_test_fetches
-        self.fetched: set[tuple] = set()
+        self.fetched: set[BuildKey] = set()
         self.classify_console, self.classify_days, self.max_classify = classify_console, classify_days, max_classify
         self.patterns = [(re.compile(p), r) for p, r in INFRA_PATTERNS] + [
             (re.compile(p), "matched a custom infra pattern") for p in infra_patterns]
-        self.classified: set[tuple] = set()
+        self.classified: set[BuildKey] = set()
         self.infra_builds = dict(infra_builds or {})
 
     @property
-    def client(self):
+    def client(self) -> JenkinsClient:
         if self._client is None:
             self._client = Jenkins(*self._connect)
         return self._client
 
-    def prepare(self, store) -> None:
+    def prepare(self, store: Store) -> None:
         """Learn which builds already have their test report stored."""
         if self.tests:
             self.fetched = {(r["server"], r["job"], r["number"]) for r in store.query(
@@ -300,12 +324,15 @@ class JenkinsCollector(Collector):
             raise RuntimeError(f"{self.label}: no jobs matched {self.match.pattern!r} (credentials rejected?)")
         return out
 
-    def collect(self) -> list[Build | BuildClass | TestFailures]:
+    def collect(self) -> list[Record]:
         cutoff = time.time() - self.days * 86400
-        builds, classes = [], []
+        builds: list[Build] = []
+        classes: list[BuildClass] = []
         for section, job in self._jobs():
             path = f"/job/{job}/api/json?tree=" + BUILD_TREE.format(n=self.history)
-            for b in (self.client.json(path) or {}).get("builds", []):
+            data: dict[str, Any] = self.client.json(path) or {}
+            found: list[BuildJson] = data.get("builds", [])
+            for b in found:
                 ts = b["timestamp"] // 1000
                 if ts < cutoff:
                     continue
@@ -321,7 +348,7 @@ class JenkinsCollector(Collector):
         # Hand-diagnosed builds come last so they win over any automatic classification.
         classes += [BuildClass(b.server, b.job, b.number, b.ts, "infra", reason) for b in builds
                     if (reason := self.infra_builds.get(f"{b.job}#{b.number}"))]
-        return builds + classes + self._classify(builds, classes) + self._collect_tests(builds)
+        return [*builds, *classes, *self._classify(builds, classes), *self._collect_tests(builds)]
 
     def _classify(self, builds: list[Build], known: list[BuildClass]) -> list[BuildClass]:
         if not self.classify_console:

@@ -4,6 +4,7 @@ import sys
 import time
 
 from .collector import Collector, prune
+from .records import Statement
 from .store import Store
 
 
@@ -14,7 +15,7 @@ def _due(store: Store, collector: Collector, ts: int) -> bool:
                            [collector.name, ts - collector.interval_s])
 
 
-def _record_run(ts: int, name: str, ok: bool, error: str | None = None):
+def _record_run(ts: int, name: str, ok: bool, error: str | None = None) -> Statement:
     return ("INSERT OR REPLACE INTO health_run (ts, collector, ok, error) VALUES (?, ?, ?, ?)",
             [ts, name, int(ok), error])
 

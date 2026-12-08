@@ -1,3 +1,5 @@
+import pytest
+
 from buildfarm_health.collectors.build_queue import BuildQueueCollector
 
 NOW = 1_800_000_000.0
@@ -34,3 +36,12 @@ def test_counts_per_distro():
     # distros with nothing queued still report 0, and unattributable jobs are ignored
     assert m[("humble", "queue_total")] == 0 and m[("humble", "queue_oldest_s")] == 0
     assert {d for d, _ in m} == {"rolling", "lyrical", "jazzy", "humble"}
+
+
+def test_missing_queue_is_an_error():
+    class Gone:
+        def json(self, path):
+            return None
+
+    with pytest.raises(RuntimeError, match="no build queue"):
+        BuildQueueCollector(DISTROS, client=Gone()).collect()

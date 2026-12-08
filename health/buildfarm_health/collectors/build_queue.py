@@ -7,12 +7,25 @@ items wait for an upstream job, which is what a large release cascade looks like
 
 import re
 import time
+from collections.abc import Callable, Mapping
+from typing import TypedDict
 
-from ..clients.jenkins import Jenkins
+from ..clients.jenkins import Jenkins, JsonClient
 from ..collector import Collector
 from ..records import Observation
 
 PREFIX = re.compile(r"^([A-Z])[a-z]+_")
+
+
+class Task(TypedDict, total=False):
+    name: str
+
+
+class QueueItem(TypedDict, total=False):
+    task: Task
+    inQueueSince: int  # milliseconds
+    buildable: bool
+    blocked: bool
 
 
 class BuildQueueCollector(Collector):
@@ -20,8 +33,9 @@ class BuildQueueCollector(Collector):
 
     type = "build_queue"
 
-    def __init__(self, distros, base_url="https://build.ros2.org", user_env="JENKINS_BUILD_USER",
-                 token_env="JENKINS_BUILD_TOKEN", client=None, clock=time.time):
+    def __init__(self, distros: Mapping[str, str], base_url: str = "https://build.ros2.org",
+                 user_env: str = "JENKINS_BUILD_USER", token_env: str = "JENKINS_BUILD_TOKEN",
+                 client: JsonClient | None = None, clock: Callable[[], float] = time.time):
         self.distros = dict(distros)
         self.base_url = base_url
         self.user_env, self.token_env = user_env, token_env
@@ -29,12 +43,12 @@ class BuildQueueCollector(Collector):
         self.clock = clock
 
     @property
-    def client(self):
+    def client(self) -> JsonClient:
         if self._client is None:
             self._client = Jenkins(self.base_url, self.user_env, self.token_env)
         return self._client
 
-    def collect(self):
+    def collect(self) -> list[Observation]:
         data = self.client.json("/queue/api/json?tree=items[task[name],inQueueSince,buildable,blocked]")
         if data is None:
             raise RuntimeError(f"no build queue at {self.base_url}")
@@ -43,7 +57,8 @@ class BuildQueueCollector(Collector):
         counts = {d: {"queue_total": 0, "queue_buildable": 0, "queue_blocked": 0} for d in distro_of.values()}
         oldest = {d: 0.0 for d in distro_of.values()}
         now = self.clock()
-        for item in data.get("items", []):
+        items: list[QueueItem] = data.get("items", [])
+        for item in items:
             m = PREFIX.match((item.get("task") or {}).get("name", ""))
             distro = distro_of.get(m.group(1)) if m else None
             if distro is None:
@@ -56,7 +71,7 @@ class BuildQueueCollector(Collector):
                 c["queue_blocked"] += 1
             if since := item.get("inQueueSince"):
                 oldest[distro] = max(oldest[distro], now - since / 1000)
-        obs = []
+        obs: list[Observation] = []
         for distro, c in counts.items():
             labels = {"distro": distro}
             obs += [Observation("build_queue", metric, value, labels) for metric, value in c.items()]
