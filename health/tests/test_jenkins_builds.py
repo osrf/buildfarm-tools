@@ -30,7 +30,7 @@ def collector(**kw):
         "/api/json": {"jobs": [{"name": "nightly_a"}, {"name": "ci_linux"}]},
         "/job/nightly_a/api/json": {"builds": [
             build_json(3, None, 0.1),
-            build_json(2, "UNSTABLE", 1, fail=5, total=100),
+            build_json(2, "UNSTABLE", 2, fail=5, total=100),  # 2: never the same UTC day as 3
             build_json(1, "SUCCESS", 90),  # outside the retention window
         ]},
     })

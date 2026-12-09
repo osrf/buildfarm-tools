@@ -6,8 +6,9 @@ on:
     - cron: '17 * * * *'
   workflow_dispatch:
 
+# Write access is for saving the database as a release asset.
 permissions:
-  contents: read
+  contents: write
 
 # Overlapping runs would each save a database missing the other's data.
 concurrency:
@@ -30,13 +31,6 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install ./health
-      - uses: actions/cache/restore@v4
-        with:
-          path: health.db
-          key: health-db-${{ github.run_id }}
-          restore-keys: health-db-
+      - run: health/db_release.sh download health.db
       - run: buildfarm-health collect --db health.db
-      - uses: actions/cache/save@v4
-        with:
-          path: health.db
-          key: health-db-${{ github.run_id }}
+      - run: health/db_release.sh upload health.db

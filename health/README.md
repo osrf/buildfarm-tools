@@ -39,8 +39,9 @@ others; each outcome is recorded in `health_run`.
    `JENKINS_BUILD_TOKEN`;
 2. sets the repository variable `HEALTH_ENABLED` to `true`.
 
-The database is kept in the GitHub Actions cache, not in git. The cache is best-effort: if it is
-evicted, history starts again.
+The database is not in git. Each run saves it as a new asset on the `health-data` prerelease
+(created on the first run) and keeps the newest 24, so `Health collect` needs `contents: write`.
+To look at the live data, download the newest asset, or run `health/db_release.sh download health.db`.
 
 ## Adding a collector
 

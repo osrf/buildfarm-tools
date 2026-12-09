@@ -39,18 +39,14 @@ jobs:
           cp -r reports/dashboard/. .pages/dashboard/
 
       # Health page, generated here rather than committed. Never blocks the rest of the site.
-      - uses: actions/cache/restore@v4
-        if: vars.HEALTH_ENABLED == 'true'
-        continue-on-error: true
-        with:
-          path: health.db
-          key: health-db-${{ github.run_id }}
-          restore-keys: health-db-
       - name: Render health page
         if: vars.HEALTH_ENABLED == 'true'
         continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           pip install ./health
+          health/db_release.sh download health.db
           buildfarm-health render --db health.db --out .pages/dashboard/health
       - name: Generate greenness directory index using tree
         run: |
