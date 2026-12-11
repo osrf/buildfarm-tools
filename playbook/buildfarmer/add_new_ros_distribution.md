@@ -10,3 +10,4 @@ In buildfarm-tools adding a ROS ditribution implies:
     4. Fix the format of pasted elements to be in the same format as the csv file
         * Run `awk '{print $1 "," $NF}' job_priorities.csv > job_priorities_new.csv`
         * Check that `job_priorities_new.csv` has the correct format and then replace original file with `mv job_priorities_new.csv job_priorities.csv`
+4. Add the distribution to [`health/config.toml`](../../health/config.toml): a `repo_status` and a `release_status` entry, its view in the `jenkins_builds` entry for build.ros2.org, and its letter in `build_queue`.
