@@ -7,6 +7,10 @@ on:
     paths:
       - 'reports/greenness_reports/**/*'
       - 'reports/dashboard/**/*'
+  workflow_run:
+    workflows: ['Health collect']
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -16,6 +20,8 @@ permissions:
 
 jobs:
   deploy:
+    # A collect run that was skipped (health disabled) or failed has nothing new to publish.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -32,6 +38,16 @@ jobs:
           # Expose dashboard under /dashboard
           cp -r reports/dashboard/. .pages/dashboard/
 
+      # Health page, generated here rather than committed. Never blocks the rest of the site.
+      - name: Render health page
+        if: vars.HEALTH_ENABLED == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install ./health
+          health/db_release.sh download health.db
+          buildfarm-health render --db health.db --out .pages/dashboard/health
       - name: Generate greenness directory index using tree
         run: |
           # Tree is installed by default on gh runners.

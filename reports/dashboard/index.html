@@ -160,6 +160,10 @@
       transition: color 160ms ease, border-color 160ms ease;
     }
 
+    .tab-btn[hidden] {
+      display: none;
+    }
+
     .tab-icon {
       display: inline-flex;
       align-items: center;
@@ -947,6 +951,10 @@
           <span class="tab-icon" aria-hidden="true"></span>
           Known Issues
         </button>
+        <a class="tab-btn" id="health-link" href="health/index.html" style="text-decoration: none" hidden>
+          <span class="tab-icon" aria-hidden="true"></span>
+          ROS Health
+        </a>
       </div>
     </nav>
   </header>
@@ -2240,7 +2248,12 @@
     }
 
     function setupTabs() {
-      const tabs = document.querySelectorAll('.tab-btn');
+      const tabs = document.querySelectorAll('button.tab-btn');
+
+      // The health page is generated at deploy time and may not exist; only link to it if it does.
+      fetch('health/index.html', { method: 'HEAD' }).then((response) => {
+        document.getElementById('health-link').hidden = !response.ok;
+      }).catch(() => {});
       const regressionView = document.getElementById('view-regressions');
       const issuesView = document.getElementById('view-known-issues');
 
