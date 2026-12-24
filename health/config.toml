@@ -1,0 +1,110 @@
+# Each [[collectors]] entry runs one collector. `type` selects it (`buildfarm-health list`);
+# the other keys are its options.
+
+[[collectors]]
+type = "github_repo"
+repo = "ros/rosdistro"
+name = "rosdistro"
+issues = false
+
+[[collectors]]
+type = "github_repo"
+repo = "ros2-gbp/ros2-gbp-github-org"
+
+[[collectors]]
+type = "jenkins_builds"
+label = "ci.ros2.org"
+base_url = "https://ci.ros2.org"
+user_env = "JENKINS_CI_USER"
+token_env = "JENKINS_CI_TOKEN"
+group = "nightly"
+match = "^nightly_"
+# Look back only a couple of days each run; history builds up run over run.
+days = 2
+history = 6
+classify_console = true
+# Failing-test details. build.ros2.org puts test reports behind a bot challenge, so only here.
+tests = true
+test_days = 1
+max_test_fetches = 20
+
+[[collectors]]
+type = "jenkins_builds"
+label = "build.ros2.org"
+base_url = "https://build.ros2.org"
+user_env = "JENKINS_BUILD_USER"
+token_env = "JENKINS_BUILD_TOKEN"
+views = ["Rci", "Lci", "Jci", "Hci"]
+match = "nightly"
+days = 2
+history = 6
+# Infrastructure failures diagnosed by hand can be listed here:
+# [collectors.infra_builds]
+# "Rci__nightly-release_ubuntu_resolute_amd64#123" = "source checkout failed"
+
+[[collectors]]
+type = "repo_status"
+distro = "rolling"
+
+[[collectors]]
+type = "repo_status"
+distro = "lyrical"
+
+[[collectors]]
+type = "repo_status"
+distro = "jazzy"
+
+[[collectors]]
+type = "repo_status"
+distro = "humble"
+
+[[collectors]]
+type = "build_queue"
+distros = { R = "rolling", L = "lyrical", J = "jazzy", H = "humble" }
+
+[[collectors]]
+type = "ros2_repos"
+
+[[collectors]]
+type = "release_status"
+distro = "rolling"
+
+[[collectors]]
+type = "release_status"
+distro = "lyrical"
+
+[[collectors]]
+type = "release_status"
+distro = "jazzy"
+
+[[collectors]]
+type = "release_status"
+distro = "humble"
+
+# Distro tabs of the rendered page, in order of importance.
+[[site.distros]]
+name = "rolling"
+view = "Rci"
+label = "Rolling"
+
+[[site.distros]]
+name = "lyrical"
+view = "Lci"
+label = "Lyrical"
+
+[[site.distros]]
+name = "jazzy"
+view = "Jci"
+label = "Jazzy"
+
+[[site.distros]]
+name = "humble"
+view = "Hci"
+label = "Humble"
+
+# Alert thresholds, all optional (defaults shown).
+[alerts]
+rosdistro_days_since_merge_warn = 1.0
+rosdistro_days_since_merge_bad = 3.0
+nightly_consecutive_failures_warn = 2
+nightly_consecutive_failures_bad = 4
