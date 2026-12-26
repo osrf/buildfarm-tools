@@ -185,10 +185,11 @@ module ReportFormatter
     regressions.each_pair do |job, errors_hash|
 
       errors = errors_hash.map { |o| [o['error_name'], o['age']] }
-      errors_str = ""
+      errors_str = "<ul>"
       errors.each do |e|
-        errors_str = "<ul><li>#{e.first} (age: #{e.last})</li><ul>"
+        errors_str += "<li>#{e.first} (age: #{e.last})</li>"
       end
+      errors_str += "</ul>"
       errors_str = "<details><summary>#{errors.size} errors</summary>#{errors_str}</details>" if errors.size > 9
 
       table += "| #{format_reference_build errors_hash[0]} | #{errors_str} |\n"
