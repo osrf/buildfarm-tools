@@ -66,7 +66,11 @@ module BuildfarmToolsLib
     out = report_regressions.clone(freeze: false) # Clone because we return a modified version
     out = test_regressions_all(filter_known: filter_known) if out.empty?
     if only_consistent
-      out.filter! { |tr| tr['age'].to_i >= CONSECUTIVE_THRESHOLD || tr['age'].to_i == WARNING_AGE_CONSTANT }
+      out.filter! do |tr|
+        age = tr['age'].to_i
+        age == WARNING_AGE_CONSTANT ||
+          (age >= CONSECUTIVE_THRESHOLD && consecutive_failure?(tr['error_name'], tr['job_name'], tr['build_number']))
+      end
       out.sort_by! { |tr| -tr['age'].to_i }
     end
     out.each do |e|
@@ -86,7 +90,9 @@ module BuildfarmToolsLib
     today_regressions = report_regressions
     today_regressions = test_regressions_all(filter_known: filter_known) if today_regressions.empty?
     today_regressions.each do |tr|
-      next if !tr['age'].to_i.nil? && (tr['age'].to_i >= CONSECUTIVE_THRESHOLD || tr['age'].to_i == WARNING_AGE_CONSTANT)
+      age = tr['age'].to_i
+      next if age == WARNING_AGE_CONSTANT ||
+              (age >= CONSECUTIVE_THRESHOLD && consecutive_failure?(tr['error_name'], tr['job_name'], tr['build_number']))
 
       tr_flakiness = test_regression_flakiness(tr['error_name'], time_range: time_range)
       if tr_flakiness.nil?
@@ -103,6 +109,37 @@ module BuildfarmToolsLib
       out = out.group_by { |o| o['flakiness'] }.values
     end
     out
+  end
+
+  def self.consecutive_failure?(error_name, job_name, build_number, threshold: CONSECUTIVE_THRESHOLD)
+    return false if error_name.to_s.empty? || job_name.to_s.empty? || build_number.to_i <= 0 || threshold.to_i <= 0
+
+    escaped_error = error_name.to_s.gsub("'", "''")
+    escaped_job = job_name.to_s.gsub("'", "''")
+    builds_sql = <<~SQL
+      SELECT build_number
+      FROM build_status
+      WHERE job_name = '#{escaped_job}'
+        AND build_number <= #{build_number.to_i}
+        AND (COALESCE(passed, 0) + COALESCE(failures, 0) + COALESCE(skipped, 0)) > 0
+      ORDER BY build_number DESC
+      LIMIT #{threshold.to_i};
+    SQL
+    builds_out, _stderr, status = Open3.capture3('sqlite3', '-readonly', '../buildfarmer.db', builds_sql)
+    return false unless status.success?
+
+    recent_builds = builds_out.lines.map(&:to_i).select(&:positive?)
+    return false if recent_builds.size < threshold
+
+    failures_sql = <<~SQL
+      SELECT COUNT(DISTINCT build_number)
+      FROM test_failures
+      WHERE job_name = '#{escaped_job}'
+        AND error_name = '#{escaped_error}'
+        AND build_number IN (#{recent_builds.join(',')});
+    SQL
+    failures_out, _stderr, status = Open3.capture3('sqlite3', '-readonly', '../buildfarmer.db', failures_sql)
+    status.success? && failures_out.strip.to_i >= threshold
   end
 
   def self.test_regression_flakiness(error_name, time_range: FLAKY_BUILDS_DEFAULT_RANGE)
